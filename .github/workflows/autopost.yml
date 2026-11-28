@@ -1,7 +1,7 @@
 name: autopost
 on:
   schedule:
-    - cron: "7,37 * * * *"      # каждые полчаса
+    - cron: "7 * * * *"      # каждый час
   workflow_dispatch:
 concurrency: autopost
 permissions:
