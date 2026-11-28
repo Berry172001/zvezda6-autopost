@@ -17,9 +17,9 @@ MODELS = ["baidu/ernie-5.5-flash-preview:free", "particle-ai/particle-1:free", "
           "nvidia/nemotron-3.5-super-vl:free", "recursive/flint-v1.0:free"]
 MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 6))   # старее — не берём (страховка от завалов)
 REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
-SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
+SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда · Sixth Star</a> • '
         '<a href="https://www.youtube.com/@6zvezda6">YouTube</a> • '
-        '<a href="https://t.me/+O8kdG43IFwoxMjIy">Чат</a>')
+        '<a href="https://t.me/+O8kdG43IFwoxMjIy">Чат · Chat</a>')
 KEY = re.compile(r"gta|гта|rockstar|рокстар|leonida|леонид|vice city|вайс|jason|джейсон|lucia|люси|take-two", re.I)
 BAD = re.compile(r"erid|реклам|розыгрыш|разыгрыва|промокод|скидк|купить|магазин|бот @|подпишись на|"
                  r"голы[йе]|обнаж|18\+|секс|порн|nsfw|казино|ставк", re.I)
@@ -87,7 +87,8 @@ def is_dup(text, recent, key):
     if not recent: return False
     lst = "\n".join(f"{i+1}. {r['title']}" for i, r in enumerate(recent[-40:]))
     ans, _ = llm(f"Вот заголовки новостей, которые уже вышли в нашем канале:\n{lst}\n\nНовая новость:\n{text[:800]}\n\n"
-                 "Это та же самая новость (то же событие, даже если написано иначе)? Ответь одним словом: ДА или НЕТ.", key)
+                 "Это ТО ЖЕ САМОЕ событие, что одна из них (тот же факт, просто другими словами)? Похожая тема "
+                 "(тоже про ПК-порт, тоже про FPS и т.п.), но другой факт или другие цифры — это НЕТ. Ответь одним словом: ДА или НЕТ.", key)
     return bool(ans) and ans.strip().upper().startswith("ДА")
 
 
@@ -98,7 +99,9 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 - Одна строка своей шутки или мнения (без кринжа и мата).
 - В конце <blockquote> с двумя строками «эмодзи — вариант», эмодзи ТОЛЬКО из списка: {r}
 - Не упоминай другие каналы, «подписаться», чаты, ссылки, торренты и где скачать.
-- Абзацы разделяй пустой строкой. Пиши по-русски, до 650 символов, без хештегов.
+- Абзацы разделяй пустой строкой. Пиши по-русски, до 500 символов, без хештегов.
+- После поста отдельной строкой напиши EN: и ниже коротко то же по-английски для иностранцев:
+  заголовок и 1–2 предложения, до 280 символов, без голосования и без тегов.
 Если новость — реклама, розыгрыш, не про игры GTA, или про обнажёнку/18+, ответь одним словом SKIP.
 Выведи только текст поста.
 
@@ -108,6 +111,12 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 
 def clean(post):
     post = re.sub(r"```\w*", "", post).strip()
+    en = ""
+    m = re.search(r"(?im)^\s*(?:\*\*)?EN\s*:(?:\*\*)?\s*", post)
+    if m:
+        en = re.sub(r"<[^>]+>", "", post[m.end():]).strip()
+        en = re.sub(r"🌴.*$", "", en, flags=re.S).strip()
+        post = post[:m.start()].strip()
     post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
     post = re.sub(r"🌴.*$", "", post, flags=re.S).strip()                             # чужая подпись
     for tag in ("b", "blockquote"):                                                   # незакрытые теги
@@ -119,7 +128,20 @@ def clean(post):
         ok = all(any(l.replace("️", "").startswith(e) for e in REACTIONS) for l in lines)
         if not ok or len(lines) != 2: post = post.replace(bq.group(0), "").strip()
         else: post = post.replace(bq.group(0), "<blockquote>" + "\n".join(lines) + "</blockquote>")
-    return post + "\n\n" + SIGN
+    # абзацы через пустую строку (пункты ▫️ подряд)
+    body, _, quote = post.partition("<blockquote>")
+    parts, buf = [], []
+    for ln in [l.strip() for l in body.splitlines() if l.strip()]:
+        if ln.startswith("▫") and buf and (buf[-1].startswith("▫") or buf[-1].endswith(":")): buf.append(ln); continue
+        if buf: parts.append("\n".join(buf))
+        buf = [ln]
+    if buf: parts.append("\n".join(buf))
+    ru = "\n\n".join(parts)
+    poll = ("<blockquote>" + quote).strip() if quote else ""
+    full = lambda e: "\n\n".join(x for x in (ru, e, poll, SIGN) if x)
+    en_block = f"<blockquote expandable>🇬🇧 {html.escape(en)}</blockquote>" if 40 < len(en) < 450 else ""
+    out = full(en_block)
+    return out if len(out) <= 1024 else full("")
 
 
 # ---------- публикация ----------
