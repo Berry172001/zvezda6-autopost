@@ -1,0 +1,207 @@
+"""Автопостинг в телеграм-канал «Шестая Звезда» (GitHub Actions, раз в час).
+Смотрит каналы-источники → новые посты про GTA → отсев рекламы/18+/дублей → переписывает
+бесплатной моделью OpenRouter в нашем стиле → публикует с видео/фото через бота.
+Ключи из окружения: TG_BOT_TOKEN, TG_CHANNEL, OPENROUTER_KEY.
+  python autopost.py            # обычный запуск
+  python autopost.py --dry      # ничего не публикует, печатает, что бы вышло
+  python autopost.py --seed     # пометить всё текущее как уже виденное
+"""
+import datetime, html, json, mimetypes, os, re, sys, time, urllib.request, uuid
+from bs4 import BeautifulSoup
+
+SOURCES = ["cybers", "GTA6_6", "gta6deluxe", "viceloot", "igry_na_pk_onlayn"]  # по приоритету
+MODELS = ["baidu/ernie-5.5-flash-preview:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "nvidia/nemotron-3.5-super-vl:free"]
+MAX_PER_RUN, MAX_PER_DAY = 2, 8
+MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 8))
+QUIET = range(1, 8)          # часы по Москве, когда не публикуем
+REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
+SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
+        '<a href="https://www.youtube.com/@6zvezda6">YouTube</a> • '
+        '<a href="https://t.me/+O8kdG43IFwoxMjIy">Чат</a>')
+KEY = re.compile(r"gta|гта|rockstar|рокстар|leonida|леонид|vice city|вайс|jason|джейсон|lucia|люси|take-two", re.I)
+BAD = re.compile(r"erid|реклам|розыгрыш|разыгрыва|промокод|скидк|купить|магазин|бот @|подпишись на|"
+                 r"голы[йе]|обнаж|18\+|секс|порн|nsfw|казино|ставк", re.I)
+STATE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state.json")
+MSK = datetime.timezone(datetime.timedelta(hours=3))
+DRY, SEED = "--dry" in sys.argv, "--seed" in sys.argv
+UA = {"User-Agent": "Mozilla/5.0"}
+
+
+def log(*a): print(*a, flush=True)
+
+
+def get(url, t=30):
+    return urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=t).read()
+
+
+# ---------- источники ----------
+def scrape(ch):
+    soup = BeautifulSoup(get(f"https://t.me/s/{ch}").decode("utf-8", "ignore"), "html.parser")
+    out = []
+    for m in soup.select(".tgme_widget_message[data-post]"):
+        pid = m["data-post"]
+        tm = m.select_one(".tgme_widget_message_date time")
+        if not tm or not tm.get("datetime"): continue
+        txt_el = m.select_one(".tgme_widget_message_text")
+        text = txt_el.get_text("\n", strip=True) if txt_el else ""
+        vids = [v["src"] for v in m.select("video[src]")]
+        photos = []
+        for a in m.select(".tgme_widget_message_photo_wrap"):
+            s = re.search(r"url\('([^']+)'\)", a.get("style", ""))
+            if s: photos.append(s.group(1))
+        big_video = bool(m.select(".message_video_play, .tgme_widget_message_video_player")) and not vids
+        out.append(dict(id=pid, ch=ch, date=tm["datetime"], text=text, videos=vids, photos=photos, big=big_video))
+    return out
+
+
+def words(t):
+    return {w for w in re.findall(r"[a-zа-яё0-9]{4,}", t.lower())}
+
+
+def similar(a, b):
+    A, B = words(a), words(b)
+    return len(A & B) / max(1, min(len(A), len(B))) if A and B else 0
+
+
+# ---------- нейросеть ----------
+def llm(prompt, key):
+    for m in MODELS:
+        for _ in range(2):
+            try:
+                body = json.dumps({"model": m, "messages": [{"role": "user", "content": prompt}], "temperature": 0.7}).encode()
+                r = json.load(urllib.request.urlopen(urllib.request.Request(
+                    "https://openrouter.ai/api/v1/chat/completions", body,
+                    {"Authorization": "Bearer " + key, "Content-Type": "application/json"}), timeout=180))
+                out = (r["choices"][0]["message"].get("content") or "").strip()
+                if out: return out, m
+            except Exception as e:
+                log("  модель", m, "→", e); time.sleep(5)
+    return None, None
+
+
+def is_dup(text, recent, key):
+    if any(similar(text, r["src"]) > 0.5 for r in recent): return True
+    if not recent: return False
+    lst = "\n".join(f"{i+1}. {r['title']}" for i, r in enumerate(recent[-40:]))
+    ans, _ = llm(f"Вот заголовки новостей, которые уже вышли в нашем канале:\n{lst}\n\nНовая новость:\n{text[:800]}\n\n"
+                 "Это та же самая новость (то же событие, даже если написано иначе)? Ответь одним словом: ДА или НЕТ.", key)
+    return bool(ans) and ans.strip().upper().startswith("ДА")
+
+
+PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шестая Звезда». Перепиши новость своими словами — не копируй фразы.
+Формат Telegram HTML, разрешены только теги <b> и <blockquote>.
+- Первая строка: один эмодзи + <b>заголовок</b> до 70 символов.
+- 1–3 коротких абзаца, ключевые цифры в <b>. Если есть перечисление — пункты со значком ▫️.
+- Одна строка своей шутки или мнения (без кринжа и мата).
+- В конце <blockquote> с двумя строками «эмодзи — вариант», эмодзи ТОЛЬКО из списка: {r}
+- Не упоминай другие каналы, «подписаться», чаты, ссылки, торренты и где скачать.
+- Абзацы разделяй пустой строкой. Пиши по-русски, до 650 символов, без хештегов.
+Если новость — реклама, розыгрыш, не про игры GTA, или про обнажёнку/18+, ответь одним словом SKIP.
+Выведи только текст поста.
+
+НОВОСТЬ:
+{t}"""
+
+
+def clean(post):
+    post = re.sub(r"```\w*", "", post).strip()
+    post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
+    post = re.sub(r"🌴.*$", "", post, flags=re.S).strip()                             # чужая подпись
+    for tag in ("b", "blockquote"):                                                   # незакрытые теги
+        if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
+    # голосование: эмодзи только разрешённые
+    bq = re.search(r"<blockquote>(.*?)</blockquote>", post, re.S)
+    if bq:
+        lines = [l.strip() for l in bq.group(1).strip().splitlines() if l.strip()]
+        ok = all(any(l.replace("️", "").startswith(e) for e in REACTIONS) for l in lines)
+        if not ok or len(lines) != 2: post = post.replace(bq.group(0), "").strip()
+        else: post = post.replace(bq.group(0), "<blockquote>" + "\n".join(lines) + "</blockquote>")
+    return post + "\n\n" + SIGN
+
+
+# ---------- публикация ----------
+def tg(method, fields, files=None):
+    b = uuid.uuid4().hex; body = b""
+    for k, v in fields.items():
+        body += f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode()
+    for k, (name, data) in (files or {}).items():
+        body += (f'--{b}\r\nContent-Disposition: form-data; name="{k}"; filename="{name}"\r\n'
+                 f'Content-Type: {mimetypes.guess_type(name)[0] or "application/octet-stream"}\r\n\r\n').encode() + data + b"\r\n"
+    body += f"--{b}--\r\n".encode()
+    req = urllib.request.Request(f"https://api.telegram.org/bot{os.environ['TG_BOT_TOKEN']}/{method}", body,
+                                 {"Content-Type": f"multipart/form-data; boundary={b}"})
+    try: return json.load(urllib.request.urlopen(req, timeout=300))
+    except urllib.error.HTTPError as e: return json.load(e)
+
+
+def publish(text, media):
+    ch = os.environ["TG_CHANNEL"]
+    files = {}
+    items = []
+    for i, (kind, url) in enumerate(media[:6]):
+        data = get(url, 120)
+        if len(data) > 48 * 1024 * 1024: continue
+        name = f"f{i}.mp4" if kind == "video" else f"f{i}.jpg"
+        files[f"f{i}"] = (name, data)
+        items.append(dict(type=kind, media=f"attach://f{i}"))
+    if not items: return None
+    if len(items) == 1:
+        k = items[0]["type"]
+        return tg("send" + k.capitalize(), {"chat_id": ch, "caption": text, "parse_mode": "HTML"}, {k: files["f0"]})
+    items[0].update(caption=text, parse_mode="HTML")
+    return tg("sendMediaGroup", {"chat_id": ch, "media": json.dumps(items)}, files)
+
+
+def main():
+    st = json.load(open(STATE, encoding="utf-8")) if os.path.exists(STATE) else {"seen": [], "posted": []}
+    seen = set(st["seen"]); now = datetime.datetime.now(MSK)
+    posts = []
+    for ch in SOURCES:
+        try: posts += scrape(ch)
+        except Exception as e: log("источник", ch, "→", e)
+    new = [p for p in posts if p["id"] not in seen]
+    if SEED:
+        st["seen"] = sorted(seen | {p["id"] for p in posts})[-3000:]
+        json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        return log("помечено как виденное:", len(posts))
+    today = [p for p in st["posted"] if p["at"][:10] == now.date().isoformat()]
+    log(f"новых постов: {len(new)}, сегодня опубликовано: {len(today)}")
+    if now.hour in QUIET and not DRY: log("тихие часы"); new_ok = []
+    else: new_ok = new
+    key = os.environ["OPENROUTER_KEY"]
+    done = 0
+    order = sorted(new_ok, key=lambda p: (SOURCES.index(p["ch"]), p["date"]))
+    for p in order:
+        seen.add(p["id"])
+        if done >= MAX_PER_RUN or len(today) + done >= MAX_PER_DAY: break
+        age = (now - datetime.datetime.fromisoformat(p["date"])).total_seconds() / 3600
+        t = p["text"]
+        why = ("старый" if age > MAX_AGE_H else "короткий" if len(t) < 60 else "не про GTA" if not KEY.search(t)
+               else "реклама/18+" if BAD.search(t) else "")
+        media = [("video", u) for u in p["videos"]] or [("photo", u) for u in p["photos"]]
+        if not why and not media: why = "без медиа" + (" (видео большое)" if p["big"] else "")
+        if why: log("  мимо", p["id"], "—", why); continue
+        recent = st["posted"][-60:]
+        if is_dup(t, recent, key): log("дубль:", p["id"]); continue
+        out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500]), key)
+        if not out or out.strip().upper().startswith("SKIP") or len(out) < 80: log("пропуск:", p["id"]); continue
+        text = clean(out)
+        if len(text) > 1024: log("слишком длинно:", p["id"]); continue
+        title = re.sub(r"<[^>]+>", "", text.splitlines()[0])[:120]
+        log(f"\n=== {p['id']} [{model}] медиа {len(media)}\n{text}\n")
+        if DRY: done += 1; continue
+        r = publish(text, media)
+        if r and r.get("ok"):
+            done += 1
+            st["posted"].append(dict(src=t[:600], title=title, id=p["id"], at=now.isoformat(timespec="minutes")))
+            log("опубликовано")
+        else: log("ошибка публикации:", r and r.get("description"))
+        time.sleep(3)
+    if not DRY:
+        st["seen"] = sorted(seen)[-3000:]; st["posted"] = st["posted"][-300:]
+        json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+if __name__ == "__main__":
+    main()
