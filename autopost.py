@@ -17,9 +17,9 @@ MODELS = ["baidu/ernie-5.5-flash-preview:free", "particle-ai/particle-1:free", "
           "nvidia/nemotron-3.5-super-vl:free", "recursive/flint-v1.0:free"]
 MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 6))   # старее — не берём (страховка от завалов)
 REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
-SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда · Sixth Star</a> • '
+SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
         '<a href="https://www.youtube.com/@6zvezda6">YouTube</a> • '
-        '<a href="https://t.me/+O8kdG43IFwoxMjIy">Чат · Chat</a>')
+        '<a href="https://t.me/+O8kdG43IFwoxMjIy">Чат</a>')
 KEY = re.compile(r"gta|гта|rockstar|рокстар|leonida|леонид|vice city|вайс|jason|джейсон|lucia|люси|take-two", re.I)
 BAD = re.compile(r"erid|реклам|розыгрыш|разыгрыва|промокод|скидк|купить|магазин|бот @|подпишись на|"
                  r"голы[йе]|обнаж|18\+|секс|порн|nsfw|казино|ставк", re.I)
@@ -139,7 +139,7 @@ def clean(post):
     ru = "\n\n".join(parts)
     poll = ("<blockquote>" + quote).strip() if quote else ""
     full = lambda e: "\n\n".join(x for x in (ru, e, poll, SIGN) if x)
-    en_block = f"<blockquote expandable>🇬🇧 {html.escape(en)}</blockquote>" if 40 < len(en) < 450 else ""
+    en_block = f"<blockquote expandable>🇺🇸 {html.escape(en)}</blockquote>" if 40 < len(en) < 450 else ""
     out = full(en_block)
     return out if len(out) <= 1024 else full("")
 
