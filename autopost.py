@@ -9,12 +9,13 @@
 import datetime, html, json, mimetypes, os, re, sys, time, urllib.request, uuid
 from bs4 import BeautifulSoup
 
-SOURCES = ["cybers", "GTA6_6", "gta6deluxe", "viceloot", "igry_na_pk_onlayn"]  # по приоритету
-MODELS = ["baidu/ernie-5.5-flash-preview:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
-          "nvidia/nemotron-3.5-super-vl:free"]
-MAX_PER_RUN, MAX_PER_DAY = 2, 8
-MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 8))
-QUIET = range(1, 8)          # часы по Москве, когда не публикуем
+SOURCES = ["cybers", "GTA6_6", "gta6deluxe", "viceloot", "igry_na_pk_onlayn", "mir_gta6", "gta6news",
+           "gta6info", "igromania", "dtfru", "vgtimes", "kanobu_ru", "iXBTgames"]  # по приоритету; англ./итал. тоже ок — пишем по-русски
+# все бесплатные модели OpenRouter, сравнены 29.11 — от лучшей к худшей; openrouter/free сам берёт любую живую
+MODELS = ["baidu/ernie-5.5-flash-preview:free", "particle-ai/particle-1:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
+          "google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free", "openrouter/free",
+          "nvidia/nemotron-3.5-super-vl:free", "recursive/flint-v1.0:free"]
+MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 6))   # старее — не берём (страховка от завалов)
 REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
 SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
         '<a href="https://www.youtube.com/@6zvezda6">YouTube</a> • '
@@ -65,7 +66,7 @@ def similar(a, b):
 
 
 # ---------- нейросеть ----------
-def llm(prompt, key):
+def llm(prompt, key, check=None):
     for m in MODELS:
         for _ in range(2):
             try:
@@ -74,7 +75,8 @@ def llm(prompt, key):
                     "https://openrouter.ai/api/v1/chat/completions", body,
                     {"Authorization": "Bearer " + key, "Content-Type": "application/json"}), timeout=180))
                 out = (r["choices"][0]["message"].get("content") or "").strip()
-                if out: return out, m
+                if out and (check is None or check(out)): return out, m
+                if out: log("  модель", m, "→ плохой текст, следующая"); break
             except Exception as e:
                 log("  модель", m, "→", e); time.sleep(5)
     return None, None
@@ -165,16 +167,13 @@ def main():
         st["seen"] = sorted(seen | {p["id"] for p in posts})[-3000:]
         json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         return log("помечено как виденное:", len(posts))
-    today = [p for p in st["posted"] if p["at"][:10] == now.date().isoformat()]
-    log(f"новых постов: {len(new)}, сегодня опубликовано: {len(today)}")
-    if now.hour in QUIET and not DRY: log("тихие часы"); new_ok = []
-    else: new_ok = new
+    log(f"новых постов: {len(new)}")
+    new_ok = new
     key = os.environ["OPENROUTER_KEY"]
     done = 0
     order = sorted(new_ok, key=lambda p: (SOURCES.index(p["ch"]), p["date"]))
     for p in order:
         seen.add(p["id"])
-        if done >= MAX_PER_RUN or len(today) + done >= MAX_PER_DAY: break
         age = (now - datetime.datetime.fromisoformat(p["date"])).total_seconds() / 3600
         t = p["text"]
         why = ("старый" if age > MAX_AGE_H else "короткий" if len(t) < 60 else "не про GTA" if not KEY.search(t)
@@ -184,7 +183,9 @@ def main():
         if why: log("  мимо", p["id"], "—", why); continue
         recent = st["posted"][-60:]
         if is_dup(t, recent, key): log("дубль:", p["id"]); continue
-        out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500]), key)
+        good = lambda o: o.strip().upper().startswith("SKIP") or (
+            "<b>" in o and "вариант" not in o.lower() and similar(o, t) < 0.75 and 80 < len(o) < 1400)
+        out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500]), key, good)
         if not out or out.strip().upper().startswith("SKIP") or len(out) < 80: log("пропуск:", p["id"]); continue
         text = clean(out)
         if len(text) > 1024: log("слишком длинно:", p["id"]); continue
