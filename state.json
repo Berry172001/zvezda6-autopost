@@ -150,6 +150,7 @@
   "igry_na_pk_onlayn/23564",
   "igry_na_pk_onlayn/23565",
   "igry_na_pk_onlayn/23566",
+  "igry_na_pk_onlayn/23567",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -483,6 +484,12 @@
    "title": "📱 Телефон в GTA 6 подстраивает яркость",
    "id": "gta6news/3357",
    "at": "2026-11-29T17:28+03:00"
+  },
+  {
+   "src": "❗️\nПК-порты упёрлись в стену\n— унифицированная память стала главной проблемой\n❇️\nНеофициальные ПК-порты GTA 6 не могут преодолеть архитектурную стену — на консолях\nединая память\nу CPU и GPU\n➖\nНа ПК память раздельная — RAM и VRAM\n➖\nЭта принципиальная разница в использовании памяти не даёт портам работать на, казалось бы, мощном железе даже в стабильные 30 FPS\n➖\nПо сути \"костыль\" в виде моста памяти в этих портах\nтратит 100 мс на кадр\n— это невероятно много\n❇️\nПока не найдется способ обойти эту стену, нормальной производительности даже на мощных компах ждать не стоит\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🧠 ПК-порты GTA 6 застряли на памяти",
+   "id": "GTA6_6/1103",
+   "at": "2026-11-29T17:44+03:00"
   }
  ],
  "queue": [
@@ -498,19 +505,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "GTA6_6/1103",
-   "text": "🧠 <b>ПК-порты GTA 6 застряли на памяти</b>\n\nНеофициальные ПК-порты GTA 6 упираются в разную память: на консолях она общая для CPU и GPU, а на ПК RAM и VRAM разделены.\n\nМост памяти в портах тратит <b>100 мс</b> на кадр, поэтому даже мощные ПК не дают стабильные <b>30 FPS</b>.\n\nЯ смотрю на эти 100 мс и понимаю: мой ПК не слабый, просто вредный.\n\n<blockquote>🤔 - Обход найдут\n🔥 - Так и останется костыль</blockquote>\n\n🇺🇸 🧠 <b>GTA 6 PC ports hit memory wall</b>\n\nUnofficial PC ports struggle: consoles use shared CPU/GPU memory, PCs split RAM and VRAM.\n\nTheir memory bridge burns <b>100 ms</b> per frame, so even strong PCs can't hold <b>30 FPS</b>.\n\nI see 100 ms and think my PC is just petty.\n\n<blockquote>🤔 - Workaround found\n🔥 - Stays a crutch</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/LSag8EPYy5IMJ-pxH-bzzHzgKBIAKqTDASqXaDM5Iz2SA1jYTW8BPHd-G6_cJACQN63BEPhNRvvNB4CPuGJWaYaSG41dNGAqr7KhSfPiZP4W9lhzRJSpL_wg3xWW0y2t-aMEPdjdhtNQ7o-ItrKWx5SA-ISzcZSfWOZmw94vh2Z2dgggWISMNR436HygwABculBbTEEbfdPM1M4Z5_Ld8USd15yTZPML1vAHFwvy2QmEIWDj-YLWekmtiNn3T90cKQh2gctjH518imCJ1hREFPLSJVxB_k45nKCGO0WMNjsL7_CITDJTmk7ki9II0IPqKRruu5OtbeSVU0bbSoMPYg.jpg"
-    ]
-   ],
-   "src": "❗️\nПК-порты упёрлись в стену\n— унифицированная память стала главной проблемой\n❇️\nНеофициальные ПК-порты GTA 6 не могут преодолеть архитектурную стену — на консолях\nединая память\nу CPU и GPU\n➖\nНа ПК память раздельная — RAM и VRAM\n➖\nЭта принципиальная разница в использовании памяти не даёт портам работать на, казалось бы, мощном железе даже в стабильные 30 FPS\n➖\nПо сути \"костыль\" в виде моста памяти в этих портах\nтратит 100 мс на кадр\n— это невероятно много\n❇️\nПока не найдется способ обойти эту стену, нормальной производительности даже на мощных компах ждать не стоит\n🌴\nGTA 6\n•\nНавигатор",
-   "title": "🧠 ПК-порты GTA 6 застряли на памяти",
-   "big": false
   }
  ]
 }
