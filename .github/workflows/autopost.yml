@@ -1,16 +1,18 @@
 name: autopost
 on:
   schedule:
-    - cron: "4,19,34,49 * * * *"   # каждые 15 минут, по 1 посту (4 в час)
+    - cron: "4,19,34,49 * * * *"   # запасной запуск (расписание GitHub ненадёжно)
   workflow_dispatch:
 concurrency: autopost
 permissions:
   contents: write
+  actions: write
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
+      - run: echo "T0=$(date +%s)" >> $GITHUB_ENV
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
@@ -22,9 +24,20 @@ jobs:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
           PYTHONUTF8: "1"
       - name: save state
+        if: always()
         run: |
           git config user.name autopost
           git config user.email autopost@users.noreply.github.com
           git add state.json
           git commit -m "state" || exit 0
-          git push
+          git pull --rebase -q && git push
+      # цепочка: через 15 минут после старта запускаем себя снова (если другой запуск уже не ждёт в очереди)
+      - name: next run in 15 min
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          left=$(( T0 + 900 - $(date +%s) )); [ $left -gt 0 ] && sleep $left
+          q1=$(gh run list -R ${{ github.repository }} -w autopost.yml -s queued --json databaseId -q length)
+          q2=$(gh run list -R ${{ github.repository }} -w autopost.yml -s pending --json databaseId -q length)
+          if [ "$q1$q2" = "00" ]; then gh workflow run autopost.yml -R ${{ github.repository }}; else echo "уже ждёт запуск: $q1 $q2"; fi
