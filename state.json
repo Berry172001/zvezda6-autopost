@@ -116,6 +116,7 @@
   "igromania/87609",
   "igromania/87610",
   "igromania/87611",
+  "igromania/87612",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -142,6 +143,7 @@
   "igry_na_pk_onlayn/23562",
   "igry_na_pk_onlayn/23563",
   "igry_na_pk_onlayn/23564",
+  "igry_na_pk_onlayn/23565",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -423,6 +425,12 @@
    "title": "🎬 Сценарист «Гетто» пишет GTA 6",
    "id": "mir_gta6/1074",
    "at": "2026-11-29T15:12+03:00"
+  },
+  {
+   "src": "👀\n68 FPS на RTX 2070 — приватный проект ПК-порта заявил о себе\nВладелец проекта GTAC V/VI похвастался впечатляющими результатами\n➖\n67-70 FPS на видеокарте\nRTX 2070\nи\ni7-10700\nс\n32 ГБ ОЗУ\n➖\nВидюха загружена на 80%\n➖\nПроцессор грузится почти до 90%\n➖\nОЗУ кушает только половину из 32 доступных\nАвтор заостряет внимание на том, что проект приватный ради безопасности и\nв целях защиты от рук Take-Two и Rockstar\nне открывают доступ к уже имеющимся наработкам\nТру или фейк?\n❤️\n- верю всем сердцем, что тру\n⚡️\n- слишком хорошо звучит, фейк\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "👀 68 FPS на RTX 2070: приватный порт GTA 6",
+   "id": "GTA6_6/1101",
+   "at": "2026-11-29T15:27+03:00"
   }
  ],
  "queue": [
@@ -438,19 +446,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "GTA6_6/1101",
-   "text": "👀 <b>68 FPS на RTX 2070: приватный порт GTA 6</b>\n\nАвтор GTAC V/VI показал <b>67-70 FPS</b> на <b>RTX 2070</b>, <b>i7-10700</b> и <b>32 ГБ</b> ОЗУ.\n\nВидеокарта загружена на <b>80%</b>, процессор почти на <b>90%</b>, память занята наполовину. Доступ закрыт: автор защищает наработки от Take-Two и Rockstar.\n\nЯ бы сначала проверил такие красивые цифры.\n\n<blockquote>❤ - верю, что тру\n🤔 - звучит слишком хорошо, фейк</blockquote>\n\n🇺🇸 👀 <b>68 FPS on RTX 2070: private GTA 6 port</b>\n\nThe GTAC V/VI author showed <b>67-70 FPS</b> on <b>RTX 2070</b>, <b>i7-10700</b> and <b>32 GB</b> RAM.\n\nGPU load is <b>80%</b>, CPU almost <b>90%</b>, memory half used. Access is closed: the author protects the work from Take-Two and Rockstar.\n\nI'd check those pretty numbers first.\n\n<blockquote>❤ - I believe it's real\n🤔 - it sounds too good, fake</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/6592b4cbf5.mp4?token=ENq0XRx4yvQ0JxLdmatxSv2mXNKMDOow_Re9i3VCN9BTAJt_hSk7QGYv4_HtSZIyeoyoxYG8-ctobnxHPbdZzRUOAvUks0A5fLRboUUjv2J7ax8QxjfWxCxclGw5FH4xWb3y8ureHZBgqdjr6fWoioMJDk4gxCIm0bquLfAaW2vjAa06Uz-6v3yBO5kl-HNfE1a8IzN0enwatHCv7PpEtBytEJGLChqC53JJVcD_r5_va02xkwX_hQe6glNNlDnxNngEH0C5852nF9VzWIyCXEdXTfWqgHB_EvUvc-pfaeAZBTllLXy8I1rsYg2wEtnt51ERnHx6yZvfxrd78dLCrC-15jqb6W_nZjz2xhnsCSjPRe5v_FSkW9eTPDeCMf66NJMsdagLRalIj8hG18mGGCDqTviDxXyQEBZ2cT5XXk98SDBKjuH8JoMB5uzVW3C00Iy_1vlJnjDAluAYK8VTlZdLDOytUNS5UhN423_IKP377hAZLqafy21ByE5LxtVGS_9gItNMsOCS0uB8_T3WKF4vNinjeEIl56lGWNhoN_v96t26GcywH1UKH0QqVt60Nx536wFolTS4uC2pSh4ULd4Bb0M9Cnr-tyduQ4vZW2RoT_eJBTvYF2TOGM9-wkUtvHgGShA0o8R9_nHOxkt3RaebK4j_uyuTxn9_IQ7PPCI"
-    ]
-   ],
-   "src": "👀\n68 FPS на RTX 2070 — приватный проект ПК-порта заявил о себе\nВладелец проекта GTAC V/VI похвастался впечатляющими результатами\n➖\n67-70 FPS на видеокарте\nRTX 2070\nи\ni7-10700\nс\n32 ГБ ОЗУ\n➖\nВидюха загружена на 80%\n➖\nПроцессор грузится почти до 90%\n➖\nОЗУ кушает только половину из 32 доступных\nАвтор заостряет внимание на том, что проект приватный ради безопасности и\nв целях защиты от рук Take-Two и Rockstar\nне открывают доступ к уже имеющимся наработкам\nТру или фейк?\n❤️\n- верю всем сердцем, что тру\n⚡️\n- слишком хорошо звучит, фейк\n🌴\nGTA 6\n•\nНавигатор",
-   "title": "👀 68 FPS на RTX 2070: приватный порт GTA 6",
-   "big": false
   },
   {
    "id": "gta6deluxe/2502",
@@ -480,6 +475,19 @@
    ],
    "src": "⁉️\nGTA 6 портировали на ANDROID — китайцы удивили\nКто-то запостил на BiliBili видео с запуском GTA 6 на смартфоне:\n➖\nRedmagic 11 Pro\n➖\nЭмулятор Winlator\n➖\nПроцессор загружен на 100%\n➖\nОЗУ занято на 93%\nПроигрывается интро игры и загружается начальное меню — работает всё в ужасных 10 FPS,\nно сам факт того, что это возможно, впечатляет\n🌴\nGTA 6\n•\nНавигатор",
    "title": "📱 GTA 6 запустили на Android через Winlator",
+   "big": false
+  },
+  {
+   "id": "igry_na_pk_onlayn/23565",
+   "text": "👏 <b>Локализацию GTA 6 назвали идеальной</b>\n\nСМИ «Игры ПК» пишет, что локализаторы GTA 6 отработали безупречно. Игра вышла <b>19 ноября 2026</b> на PS5 и Xbox Series.\n\nЯ перечитываю диалоги просто ради того, как они звучат.\n\n<blockquote>🔥 - Локализация огонь\n👀 - Проверю сам</blockquote>\n\n🇺🇸 👏 <b>GTA 6 localization called flawless</b>\n\nGames PC says the GTA 6 localization team nailed it. The game launched <b>November 19, 2026</b> on PS5 and Xbox Series.\n\nI replay dialogues just to hear how they sound.\n\n<blockquote>🔥 - Localization is fire\n👀 - I'll check it myself</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/DdZ6n603uzt7OkVFV-hGRSVxHukcwK5jtKi8ZNfxyRPiIGOlOcTQr8ZzYKi5Mk59B5TMvlLyIcPK_uVtmyToZE_RNuZoKSsmRn3ZOIYNX7ghyxz1VQn09hXKg9fCps7iq99ZxT95LiUlgMgDWPE3-TtZg0buq1QfHVmkSVStkvSbH56rLKwaf2-ct_0S5oYMWWdvszARUcZKnZkSKHUH6pNZu8hxuUsF1gafWvoifWln0xo9g67XBbAujudSVNmdz3TaqXTNULHqNV7d0Y8vdB1rfxD1ZL7VPMGmjvuZDnvRzS0ulOv3TGvZ1Bsvv8tQTa2AX_Vu_1D4m64WyC8KBw.jpg"
+    ]
+   ],
+   "src": "👏\nЛокализаторы\nGTA VI\nидеально справились с работой\n🎮\nИгры ПК",
+   "title": "👏 Локализацию GTA 6 назвали идеальной",
    "big": false
   }
  ]
