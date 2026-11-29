@@ -17,6 +17,7 @@
   "GTA6_6/1096",
   "GTA6_6/1099",
   "GTA6_6/1101",
+  "GTA6_6/1102",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -194,6 +195,7 @@
   "ixbtgames/122094",
   "ixbtgames/122095",
   "ixbtgames/122096",
+  "ixbtgames/122097",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -415,6 +417,12 @@
    "title": "🐕 Пёс и его погибший хозяин в GTA 6",
    "id": "cybers/40634",
    "at": "2026-11-29T14:57+03:00"
+  },
+  {
+   "src": "Теперь понятно, откуда в GTA VI столько отбитой сатиры над неграми\nОдин из старших сценаристов игры — Аарон Макгрудер, автор легендарного мультсериала Гетто (The Boondocks)",
+   "title": "🎬 Сценарист «Гетто» пишет GTA 6",
+   "id": "mir_gta6/1074",
+   "at": "2026-11-29T15:12+03:00"
   }
  ],
  "queue": [
@@ -430,19 +438,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "mir_gta6/1074",
-   "text": "🎬 <b>Сценарист «Гетто» пишет GTA 6</b>\n\nОдин из старших сценаристов GTA 6 - Аарон Макгрудер, создатель культового «Гетто».\n\nОтсюда такой острый юмор и сатира над американской реальностью в игре.\n\nЯ ждал возвращения Дан Хаузера, а получил автора Райли Фримена.\n\n<blockquote>🤔 - Ожидал\n😱 - Неожиданно</blockquote>\n\n🇺🇸 🎬 <b>The Boondocks Writer Pens GTA 6</b>\n\nOne of GTA 6 senior writers is Aaron McGruder, creator of The Boondocks.\n\nThat explains the sharp satire on modern America in the game.\n\nI expected Dan Houser back, got Riley Freeman author instead.\n\n<blockquote>🤔 - Expected\n😱 - Surprise</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/uHdT85ZlXY5dOLXUKeGmict8dPWTsPgTL8r4ipvziAPFrgB7O7SR-CIdrwrFhxJn0-Iheo4kaR7YjKKRREwSfAMKzZGas8WJqadEEpryf9UnKpfE820sOClSyLwBVWVT6FWu_ZBBrGC9kwOnKxPvQF2MimfLDZtSnQ5UMZ3x-WZsrU2uYCZz2xX7nrFpPfgm1-Kuc7jQDXK7gidBkB_pZd9eWFSm5yoEWocUMflWDkWwIpZA5uILXks00sxmBAeSYcTQUVAWOmVgxhXsoCHNZYlYs8-QI3K24PSEPQGwwleVz3l_OKFR8XWVAyiSpPSW5jRdfgK25G87Lxombp3imA.jpg"
-    ]
-   ],
-   "src": "Теперь понятно, откуда в GTA VI столько отбитой сатиры над неграми\nОдин из старших сценаристов игры — Аарон Макгрудер, автор легендарного мультсериала Гетто (The Boondocks)",
-   "title": "🎬 Сценарист «Гетто» пишет GTA 6",
-   "big": false
   },
   {
    "id": "GTA6_6/1101",
@@ -472,6 +467,19 @@
    ],
    "src": "⚡️\nНастройки, которые упростят вождение в GTA VI\n— игроки обнаружили несколько параметров камеры, благодаря которым управлять автомобилем становится гораздо комфортнее\nПереходим в настройки камеры и выставляем следующие значения:\n😀\nВысота камеры транспорта — на максимум\n😀\nЗадержка следования камеры за автомобилем — на 0, чтобы камера мгновенно реагировала на повороты\n😀\nЧастота активации кинематографической камеры при столкновениях — на минимум\n/ сохраняем и пользуемся\n😮‍💨\n/\n😀\nПодписаться\n|\nНаш чат\n😀",
    "title": "🚗 Удобная езда в GTA 6: настройки камеры",
+   "big": false
+  },
+  {
+   "id": "GTA6_6/1102",
+   "text": "📱 <b>GTA 6 запустили на Android через Winlator</b>\n\nКитаец с BiliBili показал работу игры на Redmagic 11 Pro. Эмулятор Winlator тянет интро и меню.\n\n▫️ CPU загружен на <b>100%</b>\n▫️ ОЗУ занято на <b>93%</b>\n▫️ <b>10</b> FPS - ползет, но факт работает\n\nМой старый ноутбук бы завидовал такому оптимизатору.\n\n<blockquote>🤯 - Технологический прорыв\n🤣 - Смешной слайд-шоу</blockquote>\n\n🇺🇸 📱 <b>GTA 6 running on Android via Winlator</b>\n\nChinese user on BiliBili showed game running on Redmagic 11 Pro. Winlator emulator pulls intro and menu.\n\n▫️ CPU at <b>100%</b>\n▫️ RAM at <b>93%</b>\n▫️ <b>10</b> FPS - slideshow, but it works\n\nMy old laptop would envy this optimizer.\n\n<blockquote>🤯 - Tech breakthrough\n🤣 - Funny slideshow</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/7214d5bf28.mp4?token=ZmPszL0nIAAbozZcTSZX9Sx_8Yp6ryi79O-Yf1KVEVGdz7kF8OUEvuBanGLVmyUnGOviWBGM2VJq33VAurOWtUiUftwiue0h-p-QqY68F7ig_8dy1O8moJRo51sCpzas6-IWDCj7XFPwshYZ87RissI6dYdAkpZmxMiLdQMsxhSH5pRB4anXunH7gWGlt9hVg61YxlCUTAn9MMzg6CXRV56fV51gmcp7pzi6nmOzIcJrHrpbIFCXtkke1AEcpS8wEs_gRbAUz4MJxpoWvuw_MqRQPTcVeWgiA3VDxb7gtBGkFfQCG-WOWd1_5uZYGXZQ00to82H7z9FYTSZ-wF1lRQ"
+    ]
+   ],
+   "src": "⁉️\nGTA 6 портировали на ANDROID — китайцы удивили\nКто-то запостил на BiliBili видео с запуском GTA 6 на смартфоне:\n➖\nRedmagic 11 Pro\n➖\nЭмулятор Winlator\n➖\nПроцессор загружен на 100%\n➖\nОЗУ занято на 93%\nПроигрывается интро игры и загружается начальное меню — работает всё в ужасных 10 FPS,\nно сам факт того, что это возможно, впечатляет\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "📱 GTA 6 запустили на Android через Winlator",
    "big": false
   }
  ]
