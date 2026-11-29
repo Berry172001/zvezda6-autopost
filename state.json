@@ -15,9 +15,11 @@
   "GTA6_6/1094",
   "GTA6_6/1095",
   "GTA6_6/1096",
+  "GTA6_6/1099",
   "GTA6_6/1101",
   "GTA6_6/1102",
   "GTA6_6/1103",
+  "GTA6_6/1104",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -53,6 +55,7 @@
   "cybers/40637",
   "cybers/40638",
   "cybers/40639",
+  "cybers/40640",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -515,5 +518,32 @@
    "at": "2026-11-29T18:29+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "GTA6_6/1099",
+   "text": "🚀 <b>240 FPS в GTA 6 на Linux-серверах</b>\n\nЭнтузиасты выжали <b>240 FPS</b> с DLSS. Помогли Linux-серверы с видеокартами Blackwell и <b>96 ГБ</b> видеопамяти.\n\nВсё случилось после массовых блокировок репозиториев ПК-портов на GitHub. Энтузиасты просто ушли в локальные хранилища.\n\nМой ПК глянул на 96 ГБ видеопамяти и тихо ушёл в спящий режим.\n\n<blockquote>🤯 - 240 FPS на серверах, это мощь\n🤔 - А мой ПК такое потянет?</blockquote>\n\n🇺🇸 🚀 <b>240 FPS in GTA 6 on Linux servers</b>\n\nEnthusiasts hit <b>240 FPS</b> with DLSS on Linux servers with Blackwell cards and <b>96 GB</b> of VRAM.\n\nIt started after GitHub began blocking PC port repos en masse. Enthusiasts just moved to local storage.\n\nMy PC saw 96 GB of VRAM and quietly went to sleep.\n\n<blockquote>🤯 - 240 FPS on servers, that's power\n🤔 - Will my PC handle that?</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Kj-a7jtG_5JVPxDyWH6CBJM13JukktsAwk57bU_WZ3qdx57Ul6RaJMYWkPBRA_7wNEeIWRq8yFV8qDY7-lCMUuqerrTbUA8jipKOey3H8OayjfViumghAMEJ_zU2NK3px0yZXbnlSZCZyRAByxXjdt-ux80nI9gYhQaC3B9Rqek569BytC1P_aI327fi2v8XNYPJULlvp2ftGnKR1LT6C-RqweeLIgh-Qh1mtrTCxys7aiaFzNc8sYTtsMYx3UOpQiE70W9RYfUJVBw9V7IROndwgj8OPL8dexQXb-UAO9wNVXN1m7FBmAWR_Clq2y6vZvkLwom-qSfHJhmq-GgtOA"
+    ]
+   ],
+   "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🚀 240 FPS в GTA 6 на Linux-серверах",
+   "big": true
+  },
+  {
+   "id": "GTA6_6/1104",
+   "text": "🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/thyphL89Cgct246B2CkWBuLlU4pUNL7YqtQLlS55PQ9EokxNn82blTxTnf64EaWh83o-gdP6s6wm-LV46z0xQMGxZlDttekj4J2YC00vu_jvvdc7boHlbOyv6cEEXFbhOB9CaMLXVBElBMC2VOn2tVb7BgVBMHcxdK3QnJMxfmVXLkuwytLMypny_mmdcAvEW_u2OsMq44jejtMZfOlBUEmirVvP6d4SCYw_h6qb3-AB1LLelyZZCPvFVNBj8dU4WjrxKSuosMDUA7RNNlbNuAMKg-qjFICoOHnZnTKfUTIZmJ99kMWm6GUwEAwxUAfrgyBzLoPBTbcQpRE6rPMWCw"
+    ]
+   ],
+   "src": "🐪\nЛегендарное интро Вайс-Сити воссоздали в GTA 6\nЮтубер Bearly Regal \"освежил\" начальные титры из GTA Vice City в шестёрке\nРазница в 24 года\n— от лоуполи графики до близкой к реализму\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🌴 Шестая Звезда • YouTube • Чат",
+   "big": true
+  }
+ ]
 }
