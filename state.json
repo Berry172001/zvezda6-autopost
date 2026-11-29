@@ -59,6 +59,7 @@
   "cybers/40640",
   "cybers/40641",
   "cybers/40642",
+  "cybers/40643",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -164,6 +165,7 @@
   "igry_na_pk_onlayn/23567",
   "igry_na_pk_onlayn/23568",
   "igry_na_pk_onlayn/23569",
+  "igry_na_pk_onlayn/23570",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -548,6 +550,12 @@
    "title": "🐊 Бензин кончился прямо на болотах Леониды",
    "id": "GTA6_6/1105",
    "at": "2026-11-29T21:16+03:00"
+  },
+  {
+   "src": "В Steam вышла «бразильская GTA» в стиле первых частей и Chinatown Wars, получившая положительные отзывы\nПервые игроки остались довольны увиденным в C.L.T.",
+   "title": "📼 «Бразильская GTA» вышла в Steam",
+   "id": "ixbtgames/122102",
+   "at": "2026-11-29T21:31+03:00"
   }
  ],
  "queue": [
@@ -576,19 +584,6 @@
    "src": "🐪\nЛегендарное интро Вайс-Сити воссоздали в GTA 6\nЮтубер Bearly Regal \"освежил\" начальные титры из GTA Vice City в шестёрке\nРазница в 24 года\n— от лоуполи графики до близкой к реализму\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🌴 Шестая Звезда • YouTube • Чат",
    "big": true
-  },
-  {
-   "id": "ixbtgames/122102",
-   "text": "📼 <b>«Бразильская GTA» вышла в Steam</b>\n\nВ Steam появилась C.L.T. - бразильская игра в духе первых GTA и Chinatown Wars.\n\nПервые отзывы положительные: игроки довольны тем, что увидели.\n\nМой внутренний фанат вида сверху довольно кивает.\n\n<blockquote>🤔 - Займусь на выходных\n👀 - Пока только почитаю</blockquote>\n\n🇺🇸 📼 <b>A \"Brazilian GTA\" has landed on Steam</b>\n\nC.L.T. is out on Steam - a Brazilian game in the spirit of the early GTA games and Chinatown Wars.\n\nThe first reviews are positive: players are happy with what they've seen.\n\nMy inner fan of the top-down view is nodding along.\n\n<blockquote>🤔 - I'll dig in this weekend\n👀 - I'll just read up for now</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/F0R8El1MezqwTXimfGCt3DldG78BMUTsaFwkrjav1u_gE5NLwRsHGK5AvOSymT_c_6qvJnibKSNe43U6FK6e30G8USfMUrBpd0si_FafxrGBiS30IzRBW56XcU00nX7xvI6e-1jPAR0l3U_s26_v6j8G9Do9s-nDWEbJVCsdJxGywAYrA2hVjBHes5rEhlPa57UEgJdjiggqUGz_JwhZK-rVfv8MisbGWqsVubA-ZgA_2J4hD9eht6urf_BRjmYVlSaAofenzwR78Rzx_jKTEfshBdJwupk39aMiUjgKrfRFyKADeJMyY3TWpV8qojyBnUBwI6zXeVxyneROravySQ.jpg"
-    ]
-   ],
-   "src": "В Steam вышла «бразильская GTA» в стиле первых частей и Chinatown Wars, получившая положительные отзывы\nПервые игроки остались довольны увиденным в C.L.T.",
-   "title": "📼 «Бразильская GTA» вышла в Steam",
-   "big": false
   }
  ]
 }
