@@ -15,6 +15,8 @@
   "GTA6_6/1094",
   "GTA6_6/1095",
   "GTA6_6/1096",
+  "GTA6_6/1099",
+  "GTA6_6/1101",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -43,7 +45,9 @@
   "cybers/40624",
   "cybers/40632",
   "cybers/40633",
+  "cybers/40634",
   "cybers/40635",
+  "cybers/40636",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -73,6 +77,7 @@
   "gta6deluxe/2496",
   "gta6deluxe/2497",
   "gta6deluxe/2501",
+  "gta6deluxe/2502",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -109,6 +114,7 @@
   "igromania/87608",
   "igromania/87609",
   "igromania/87610",
+  "igromania/87611",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -220,6 +226,8 @@
   "mir_gta6/1062",
   "mir_gta6/1063",
   "mir_gta6/1065",
+  "mir_gta6/1074",
+  "mir_gta6/1075",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -401,7 +409,70 @@
    "title": "📉 GTA VI: минус 88% зрителей за 9 дней",
    "id": "ixbtgames/122092",
    "at": "2026-11-29T14:42+03:00"
+  },
+  {
+   "src": "Реакция пса на его убитого хозяина в GTA 6.\nДо слёз.\n🎮\nКиберТопор — Подписаться",
+   "title": "🐕 Пёс и его погибший хозяин в GTA 6",
+   "id": "cybers/40634",
+   "at": "2026-11-29T14:57+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "GTA6_6/1099",
+   "text": "🔥 <b>240 FPS в GTA 6 через DLSS</b>\n\nЭнтузиасты выжали <b>240 FPS</b> с DLSS, запустив игру на Linux-серверах с видеокартами Blackwell и <b>96 ГБ</b> видеопамяти.\n\n▫️ GitHub массово блокирует репозитории ПК-портов\n▫️ Авторы портов ушли в локальные хранилища\n\nМой домашний ПК при слове «96 ГБ» тихо уходит на пенсию.\n\n<blockquote>🔥 - Красота\n🤨 - Избыточно</blockquote>\n\n🇺🇸 🔥 <b>240 FPS in GTA 6 via DLSS</b>\n\nEnthusiasts hit <b>240 FPS</b> with DLSS by running the game on Linux servers with Blackwell GPUs and <b>96 GB</b> of VRAM.\n\n▫️ GitHub is mass-blocking PC port repos\n▫️ The port makers moved to local storage\n\nMy home PC quietly retires at the words \"96 GB\".\n\n<blockquote>🔥 - Gorgeous\n🤨 - Overkill</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Kj-a7jtG_5JVPxDyWH6CBJM13JukktsAwk57bU_WZ3qdx57Ul6RaJMYWkPBRA_7wNEeIWRq8yFV8qDY7-lCMUuqerrTbUA8jipKOey3H8OayjfViumghAMEJ_zU2NK3px0yZXbnlSZCZyRAByxXjdt-ux80nI9gYhQaC3B9Rqek569BytC1P_aI327fi2v8XNYPJULlvp2ftGnKR1LT6C-RqweeLIgh-Qh1mtrTCxys7aiaFzNc8sYTtsMYx3UOpQiE70W9RYfUJVBw9V7IROndwgj8OPL8dexQXb-UAO9wNVXN1m7FBmAWR_Clq2y6vZvkLwom-qSfHJhmq-GgtOA"
+    ]
+   ],
+   "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🔥 240 FPS в GTA 6 через DLSS",
+   "big": true
+  },
+  {
+   "id": "mir_gta6/1074",
+   "text": "🎬 <b>Сценарист «Гетто» пишет GTA 6</b>\n\nОдин из старших сценаристов GTA 6 - Аарон Макгрудер, создатель культового «Гетто».\n\nОтсюда такой острый юмор и сатира над американской реальностью в игре.\n\nЯ ждал возвращения Дан Хаузера, а получил автора Райли Фримена.\n\n<blockquote>🤔 - Ожидал\n😱 - Неожиданно</blockquote>\n\n🇺🇸 🎬 <b>The Boondocks Writer Pens GTA 6</b>\n\nOne of GTA 6 senior writers is Aaron McGruder, creator of The Boondocks.\n\nThat explains the sharp satire on modern America in the game.\n\nI expected Dan Houser back, got Riley Freeman author instead.\n\n<blockquote>🤔 - Expected\n😱 - Surprise</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/uHdT85ZlXY5dOLXUKeGmict8dPWTsPgTL8r4ipvziAPFrgB7O7SR-CIdrwrFhxJn0-Iheo4kaR7YjKKRREwSfAMKzZGas8WJqadEEpryf9UnKpfE820sOClSyLwBVWVT6FWu_ZBBrGC9kwOnKxPvQF2MimfLDZtSnQ5UMZ3x-WZsrU2uYCZz2xX7nrFpPfgm1-Kuc7jQDXK7gidBkB_pZd9eWFSm5yoEWocUMflWDkWwIpZA5uILXks00sxmBAeSYcTQUVAWOmVgxhXsoCHNZYlYs8-QI3K24PSEPQGwwleVz3l_OKFR8XWVAyiSpPSW5jRdfgK25G87Lxombp3imA.jpg"
+    ]
+   ],
+   "src": "Теперь понятно, откуда в GTA VI столько отбитой сатиры над неграми\nОдин из старших сценаристов игры — Аарон Макгрудер, автор легендарного мультсериала Гетто (The Boondocks)",
+   "title": "🎬 Сценарист «Гетто» пишет GTA 6",
+   "big": false
+  },
+  {
+   "id": "GTA6_6/1101",
+   "text": "👀 <b>68 FPS на RTX 2070: приватный порт GTA 6</b>\n\nАвтор GTAC V/VI показал <b>67-70 FPS</b> на <b>RTX 2070</b>, <b>i7-10700</b> и <b>32 ГБ</b> ОЗУ.\n\nВидеокарта загружена на <b>80%</b>, процессор почти на <b>90%</b>, память занята наполовину. Доступ закрыт: автор защищает наработки от Take-Two и Rockstar.\n\nЯ бы сначала проверил такие красивые цифры.\n\n<blockquote>❤ - верю, что тру\n🤔 - звучит слишком хорошо, фейк</blockquote>\n\n🇺🇸 👀 <b>68 FPS on RTX 2070: private GTA 6 port</b>\n\nThe GTAC V/VI author showed <b>67-70 FPS</b> on <b>RTX 2070</b>, <b>i7-10700</b> and <b>32 GB</b> RAM.\n\nGPU load is <b>80%</b>, CPU almost <b>90%</b>, memory half used. Access is closed: the author protects the work from Take-Two and Rockstar.\n\nI'd check those pretty numbers first.\n\n<blockquote>❤ - I believe it's real\n🤔 - it sounds too good, fake</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/6592b4cbf5.mp4?token=ENq0XRx4yvQ0JxLdmatxSv2mXNKMDOow_Re9i3VCN9BTAJt_hSk7QGYv4_HtSZIyeoyoxYG8-ctobnxHPbdZzRUOAvUks0A5fLRboUUjv2J7ax8QxjfWxCxclGw5FH4xWb3y8ureHZBgqdjr6fWoioMJDk4gxCIm0bquLfAaW2vjAa06Uz-6v3yBO5kl-HNfE1a8IzN0enwatHCv7PpEtBytEJGLChqC53JJVcD_r5_va02xkwX_hQe6glNNlDnxNngEH0C5852nF9VzWIyCXEdXTfWqgHB_EvUvc-pfaeAZBTllLXy8I1rsYg2wEtnt51ERnHx6yZvfxrd78dLCrC-15jqb6W_nZjz2xhnsCSjPRe5v_FSkW9eTPDeCMf66NJMsdagLRalIj8hG18mGGCDqTviDxXyQEBZ2cT5XXk98SDBKjuH8JoMB5uzVW3C00Iy_1vlJnjDAluAYK8VTlZdLDOytUNS5UhN423_IKP377hAZLqafy21ByE5LxtVGS_9gItNMsOCS0uB8_T3WKF4vNinjeEIl56lGWNhoN_v96t26GcywH1UKH0QqVt60Nx536wFolTS4uC2pSh4ULd4Bb0M9Cnr-tyduQ4vZW2RoT_eJBTvYF2TOGM9-wkUtvHgGShA0o8R9_nHOxkt3RaebK4j_uyuTxn9_IQ7PPCI"
+    ]
+   ],
+   "src": "👀\n68 FPS на RTX 2070 — приватный проект ПК-порта заявил о себе\nВладелец проекта GTAC V/VI похвастался впечатляющими результатами\n➖\n67-70 FPS на видеокарте\nRTX 2070\nи\ni7-10700\nс\n32 ГБ ОЗУ\n➖\nВидюха загружена на 80%\n➖\nПроцессор грузится почти до 90%\n➖\nОЗУ кушает только половину из 32 доступных\nАвтор заостряет внимание на том, что проект приватный ради безопасности и\nв целях защиты от рук Take-Two и Rockstar\nне открывают доступ к уже имеющимся наработкам\nТру или фейк?\n❤️\n- верю всем сердцем, что тру\n⚡️\n- слишком хорошо звучит, фейк\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "👀 68 FPS на RTX 2070: приватный порт GTA 6",
+   "big": false
+  },
+  {
+   "id": "gta6deluxe/2502",
+   "text": "🚗 <b>Удобная езда в GTA 6: настройки камеры</b>\n\nИгроки нашли настройки камеры, с которыми вести машину приятнее. Правлю три пункта:\n▫️ Высота камеры транспорта - на максимум\n▫️ Задержка следования камеры - на <b>0</b>\n▫️ Кинематографическая камера при столкновениях - на минимум\n\nСохраняю и катаюсь. Теперь мой поворот не отстаёт от руля.\n\n<blockquote>👍 - в настройки\n🔥 - и так норм</blockquote>\n\n🇺🇸 🚗 <b>Easy driving in GTA 6: camera settings</b>\n\nPlayers found camera options that make driving way smoother. I tweak three things:\n▫️ Vehicle camera height - to max\n▫️ Camera follow delay - to <b>0</b>\n▫️ Cinematic camera on crashes - to minimum\n\nI save and cruise. Now my turns don't lag.\n\n<blockquote>👍 - into settings\n🔥 - already fine</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/7bae3f87fc.mp4?token=p5PqJCB3V0ZWiRgaPIkSL8k66LXM7ojuJn7MM0KsNKuC6sIh-gP3j89CosU7IPS0tcJkiMW3vCqZOxbI-eEczCJxYNBxoFF2mrZnTl8PkOoXULDX0dAMMsAPG8sby_SdWjZ3zZZSIPlYOq9yT9GVd7ArBtfP2LyerB2I16A6y7qkfdQSHYcI3RmOLl3bEkE3B1nKDS8mnvqTInsvFWxtpp-Jre-_kPYYvgKd2eoWxeqZnkVMH_GqOh5i7r6DHHE9RKC6FujdDA8C4f3ym5OJpYMEP35CKYp6ni_OBdEAE0NYbBzbQCJiOFZGuLQpRmeo0ulZmsGGrKpLthv3f70cvg"
+    ],
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/7bae3f87fc.mp4?token=p5PqJCB3V0ZWiRgaPIkSL8k66LXM7ojuJn7MM0KsNKuC6sIh-gP3j89CosU7IPS0tcJkiMW3vCqZOxbI-eEczCJxYNBxoFF2mrZnTl8PkOoXULDX0dAMMsAPG8sby_SdWjZ3zZZSIPlYOq9yT9GVd7ArBtfP2LyerB2I16A6y7qkfdQSHYcI3RmOLl3bEkE3B1nKDS8mnvqTInsvFWxtpp-Jre-_kPYYvgKd2eoWxeqZnkVMH_GqOh5i7r6DHHE9RKC6FujdDA8C4f3ym5OJpYMEP35CKYp6ni_OBdEAE0NYbBzbQCJiOFZGuLQpRmeo0ulZmsGGrKpLthv3f70cvg"
+    ]
+   ],
+   "src": "⚡️\nНастройки, которые упростят вождение в GTA VI\n— игроки обнаружили несколько параметров камеры, благодаря которым управлять автомобилем становится гораздо комфортнее\nПереходим в настройки камеры и выставляем следующие значения:\n😀\nВысота камеры транспорта — на максимум\n😀\nЗадержка следования камеры за автомобилем — на 0, чтобы камера мгновенно реагировала на повороты\n😀\nЧастота активации кинематографической камеры при столкновениях — на минимум\n/ сохраняем и пользуемся\n😮‍💨\n/\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "🚗 Удобная езда в GTA 6: настройки камеры",
+   "big": false
+  }
+ ]
 }
