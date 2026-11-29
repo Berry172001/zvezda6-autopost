@@ -44,6 +44,7 @@
   "cybers/40624",
   "cybers/40632",
   "cybers/40633",
+  "cybers/40634",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -179,6 +180,7 @@
   "ixbtgames/122091",
   "ixbtgames/122092",
   "ixbtgames/122093",
+  "ixbtgames/122094",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -336,21 +338,15 @@
    "title": "🔥 GTA VI: 0 из 10 за мойку",
    "id": "ixbtgames/122074",
    "at": "2026-11-29T12:33+03:00"
+  },
+  {
+   "src": "«Не терпится поиграть»: геймер неделю качает GTA VI и уже близок к цели\nДля некоторых приключение ещё не началось, поскольку игра много весит.",
+   "title": "🗿 Неделя загрузки и всё ещё без GTA VI",
+   "id": "ixbtgames/122076",
+   "at": "2026-11-29T12:40+03:00"
   }
  ],
  "queue": [
-  {
-   "id": "ixbtgames/122076",
-   "text": "🗿 <b>Неделя загрузки и всё ещё без GTA VI</b>\n\nОдин игрок качает игру уже <b>7 дней</b> и почти у цели.\n\nКому-то ждать ещё дольше - вес файла внушает уважение.\n\nПока догрузится, успеешь прожить сюжет в реальной жизни.\n\n<blockquote>🤔 - дождусь\n🔥 - тоже жду</blockquote>\n\n🇺🇸 🗿 <b>One week of downloading, still no GTA VI</b>\n\nOne player has been downloading for <b>7 days</b> and is almost there.\n\nSome will wait longer - the file size is humbling.\n\nBy the time it loads, you could live a whole story in real life.\n\n<blockquote>🤔 - I'll wait\n🔥 - waiting too</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/B4fD0h2yFNSNPCcjoeBhZjY0nc__VToJ4qAL0Pn8wb_No8Y4uJWSM-yDwqQTULF1FOPWYfqLwvmrXK3f-VUKIkH9QX5z9nlZZiw5kABh4oqmOY9npZDjDIW0OBzHjQIuAGOP1w39C7FHhqwkIu946XIy4RldFD4_iWpRobvIuF7krZq1dZ62MM1dHq9GEt2MZ8Te5zfBO_3OtfZtSUf3LFHw8Jtb4qoNGytmJsH8rER179gIQh9tKEOGTodCanqBgKyiPK_ZnpdbdOjGgwJY-GCGVpRyVYqKCGOPSvVkbLhha5NLGNfHUlIaj1yMdta4wLtpsgWE_HsBJpaKWt022A.jpg"
-    ]
-   ],
-   "src": "«Не терпится поиграть»: геймер неделю качает GTA VI и уже близок к цели\nДля некоторых приключение ещё не началось, поскольку игра много весит.",
-   "title": "🗿 Неделя загрузки и всё ещё без GTA VI"
-  },
   {
    "id": "ixbtgames/122077",
    "text": "🤖 <b>ИИ отказался делать ПК-порт GTA VI</b>\n\nЭнтузиасты, пилившие неофициальные версии игры для компьютера, заявили о неожиданной проблеме.\n\nИх AI-помощник попросту не захотел участвовать в разработке портов и отказался выдавать нужный код.\n\nИрония в том, что даже нейросеть решила не связываться с этим проектом.\n\n<blockquote>🔥 - Да\n🤔 - Сомнительно</blockquote>\n\n🇺🇸 🤖 <b>AI refused to build a GTA VI PC port</b>\n\nFans coding unofficial PC versions of the game hit an unexpected snag.\n\nTheir AI helper simply declined to join the port work and wouldn't spit out the code.\n\nFunny how even a neural net chose to stay out of this one.\n\n<blockquote>🔥 - Yes\n🤔 - Doubtful</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
@@ -490,6 +486,18 @@
    ],
    "src": "GTA VI стремительно теряет зрителей. За девять дней аудитория сократилась почти на 90%\nЗа девять дней количество одновременных зрителей трансляций GTA VI сократилось почти на 88%: с 7,1 млн человек в день релиза до 863 000.",
    "title": "📉 GTA VI потеряла 88% зрителей за 9 дней"
+  },
+  {
+   "id": "cybers/40634",
+   "text": "🐶 <b>Пёс в GTA 6 переживает утрату хозяина</b>\n\nВ <b>GTA 6</b> показали, как собака реагирует на смерть хозяина: она не отходит и словно не верит в случившееся.\n\nКажется, даже в Вайс-Сити у псов больше чувства долга, чем у половины NPC.\n\n<blockquote>😭 - сердце разрывается\n🗿 - пёс сильнее меня</blockquote>\n\n🇺🇸 🐶 <b>Dog in GTA 6 grieves its owner</b>\n\nIn <b>GTA 6</b>, a dog reacts to its owner's death: it won't leave and seems unable to accept what happened.\n\nSeems even Vice City dogs have more loyalty than half the NPCs.\n\n<blockquote>😭 - heartbreaking\n🗿 - dog is stronger than me</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/b88072a8dc.mp4?token=I7ftk2TvEGfj4RlGxaGtqg-z-tKXj3SlHYoSxWDrYL70fj6r5j2xzfxHGQ2BJ146I_ER1I9E9Gdd4L0nWaNHM5hKj-M4TBisuNk-AQwE0pdi35g2b5hlTVR-Ko4ev-kB_Xg2aY21b34vcRBf5_Rgy8CN3fWOLPGBb0PLmCP_nGEaOWAIHc8C6cwCl1EP26__j6n-5QfZFol4kIrzhp6En6QFG1DJju_ym6bA987qw4CKypZBItMbOSXTxqS2DpHjpoprThdKmT7xCl9t-5rsYg1Uqwh4M0rlK69h_bUp4mu8co_FDuqJKt-Al057bZiUxo2DJpbqJY3gtbmrKJmmWw"
+    ]
+   ],
+   "src": "Реакция пса на его убитого хозяина в GTA 6.\nДо слёз.\n🎮\nКиберТопор — Подписаться",
+   "title": "🐶 Пёс в GTA 6 переживает утрату хозяина"
   }
  ]
 }
