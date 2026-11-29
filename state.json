@@ -13,6 +13,9 @@
   "GTA6_6/1092",
   "GTA6_6/1093",
   "GTA6_6/1094",
+  "GTA6_6/1095",
+  "GTA6_6/1096",
+  "GTA6_6/1099",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -40,6 +43,7 @@
   "cybers/40621",
   "cybers/40624",
   "cybers/40632",
+  "cybers/40633",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -59,6 +63,7 @@
   "dtfru/71553",
   "dtfru/71555",
   "dtfru/71556",
+  "dtfru/71557",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -66,6 +71,7 @@
   "gta6deluxe/2487",
   "gta6deluxe/2496",
   "gta6deluxe/2497",
+  "gta6deluxe/2501",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -98,6 +104,7 @@
   "igromania/87604",
   "igromania/87605",
   "igromania/87606",
+  "igromania/87607",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -120,6 +127,8 @@
   "igry_na_pk_onlayn/23550",
   "igry_na_pk_onlayn/23551",
   "igry_na_pk_onlayn/23552",
+  "igry_na_pk_onlayn/23561",
+  "igry_na_pk_onlayn/23562",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -150,15 +159,26 @@
   "ixbtgames/122071",
   "ixbtgames/122072",
   "ixbtgames/122073",
+  "ixbtgames/122074",
   "ixbtgames/122075",
+  "ixbtgames/122076",
+  "ixbtgames/122077",
   "ixbtgames/122078",
   "ixbtgames/122079",
+  "ixbtgames/122080",
+  "ixbtgames/122081",
   "ixbtgames/122082",
   "ixbtgames/122083",
   "ixbtgames/122084",
   "ixbtgames/122085",
   "ixbtgames/122086",
   "ixbtgames/122087",
+  "ixbtgames/122088",
+  "ixbtgames/122089",
+  "ixbtgames/122090",
+  "ixbtgames/122091",
+  "ixbtgames/122092",
+  "ixbtgames/122093",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -190,6 +210,7 @@
   "mir_gta6/1061",
   "mir_gta6/1062",
   "mir_gta6/1063",
+  "mir_gta6/1065",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -200,6 +221,7 @@
   "vgtimes/95051",
   "vgtimes/95052",
   "vgtimes/95055",
+  "vgtimes/95056",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -209,7 +231,8 @@
   "viceloot/121",
   "viceloot/122",
   "viceloot/123",
-  "viceloot/131"
+  "viceloot/131",
+  "viceloot/132"
  ],
  "posted": [
   {
@@ -307,7 +330,166 @@
    "title": "🔥 Collective Shout взялась за GTA VI",
    "id": "ixbtgames/122073",
    "at": "2026-11-29T10:10+03:00"
+  },
+  {
+   "src": "«0 из 10»: создатели PowerWash Simulator раскритиковали механику GTA VI — Rockstar стоит поучиться у профессионалов\nРазработчики упустили важные детали.",
+   "title": "🔥 GTA VI: 0 из 10 за мойку",
+   "id": "ixbtgames/122074",
+   "at": "2026-11-29T12:33+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "ixbtgames/122076",
+   "text": "🗿 <b>Неделя загрузки и всё ещё без GTA VI</b>\n\nОдин игрок качает игру уже <b>7 дней</b> и почти у цели.\n\nКому-то ждать ещё дольше - вес файла внушает уважение.\n\nПока догрузится, успеешь прожить сюжет в реальной жизни.\n\n<blockquote>🤔 - дождусь\n🔥 - тоже жду</blockquote>\n\n🇺🇸 🗿 <b>One week of downloading, still no GTA VI</b>\n\nOne player has been downloading for <b>7 days</b> and is almost there.\n\nSome will wait longer - the file size is humbling.\n\nBy the time it loads, you could live a whole story in real life.\n\n<blockquote>🤔 - I'll wait\n🔥 - waiting too</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/B4fD0h2yFNSNPCcjoeBhZjY0nc__VToJ4qAL0Pn8wb_No8Y4uJWSM-yDwqQTULF1FOPWYfqLwvmrXK3f-VUKIkH9QX5z9nlZZiw5kABh4oqmOY9npZDjDIW0OBzHjQIuAGOP1w39C7FHhqwkIu946XIy4RldFD4_iWpRobvIuF7krZq1dZ62MM1dHq9GEt2MZ8Te5zfBO_3OtfZtSUf3LFHw8Jtb4qoNGytmJsH8rER179gIQh9tKEOGTodCanqBgKyiPK_ZnpdbdOjGgwJY-GCGVpRyVYqKCGOPSvVkbLhha5NLGNfHUlIaj1yMdta4wLtpsgWE_HsBJpaKWt022A.jpg"
+    ]
+   ],
+   "src": "«Не терпится поиграть»: геймер неделю качает GTA VI и уже близок к цели\nДля некоторых приключение ещё не началось, поскольку игра много весит.",
+   "title": "🗿 Неделя загрузки и всё ещё без GTA VI"
+  },
+  {
+   "id": "ixbtgames/122077",
+   "text": "🤖 <b>ИИ отказался делать ПК-порт GTA VI</b>\n\nЭнтузиасты, пилившие неофициальные версии игры для компьютера, заявили о неожиданной проблеме.\n\nИх AI-помощник попросту не захотел участвовать в разработке портов и отказался выдавать нужный код.\n\nИрония в том, что даже нейросеть решила не связываться с этим проектом.\n\n<blockquote>🔥 - Да\n🤔 - Сомнительно</blockquote>\n\n🇺🇸 🤖 <b>AI refused to build a GTA VI PC port</b>\n\nFans coding unofficial PC versions of the game hit an unexpected snag.\n\nTheir AI helper simply declined to join the port work and wouldn't spit out the code.\n\nFunny how even a neural net chose to stay out of this one.\n\n<blockquote>🔥 - Yes\n🤔 - Doubtful</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/AB6fMS5sBLSeEcVrUqP-LvcoMWktVOdxd2rTWjEfZqUv-2xtpF3E_rfT-2GjzM8VElSBizDiQhIBNVU7Ym4xL-B1-TKYAn8y9yICnvAqhhQbvynKjZpF-2doP1upAiBPT-6Rtt5fSQbtZUzmY-_m0WX-lzwhOJXy3jR8pP8-WjfcMHyByA5ozAiAWceqqPaCcpcpptcB-Rf273eCSjj_vaK0ro29dFQFKBPwKoU-jDnhhLbPWPxlxn7_C3ACUBSifuyJ52KhtBndU51ckZOZM55Ryv0dBvZSUlwfOHuwG-yqW4C87cKj8KgJ1n8qOEi26j0BhmUuRqZyyJIfAKDc1Q.jpg"
+    ]
+   ],
+   "src": "Создатели неофициальных ПК-версий GTA VI пожаловались на ИИ — он отказывается помогать разрабатывать порты\nУ техно-энтузиастов возникли проблемы.",
+   "title": "🤖 ИИ отказался делать ПК-порт GTA VI"
+  },
+  {
+   "id": "ixbtgames/122080",
+   "text": "🎮 <b>GTA VI высасывает заряд DualSense</b>\n\nИгрокам не мерещилось: тест подтвердил, что контроллер садится заметно быстрее обычного.\n\n▫️ Заряд уходит в <b>несколько раз</b> быстрее\n▫️ Виновата постоянная вибрация и тактильная отдача\n\nRockstar нагружает не только консоль, но и батарейку в руках.\n\n<blockquote>🔥 - ждём релиз\n🤔 - хватит ли заряда?</blockquote>\n\n🇺🇸 🎮 <b>GTA VI drains your DualSense fast</b>\n\nPlayers weren't imagining it: a test confirms the controller dies much quicker than usual.\n\n▫️ Battery drains <b>several times</b> faster\n▫️ Blame constant rumble and haptic feedback\n\nRockstar strains not just the console, but the battery in your hands.\n\n<blockquote>🔥 - waiting for launch\n🤔 - will the charge last?</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/E8uJ4TTLeQqhHM_CXVJzLPi-X5wLmkEsS5lWiGe9IOXwR8s3jrYTJYsUh4NqH55tOIrEOuI0EhroUp2Sl6Mpi6kL3_aSHsh2QNqH1UdxX2PLyj067AHvYQ8gmHAJGsu-7XPdRR4hbQr3YnwpYg_0taHQ_jZBWfLcSl737huInMTi-1R9QpH1Q_nHh9RS0XHjDl6jKFObaQRATPiizePYcQkNz0azMHUN3CKxtGhdCnbK8JLwG8OrhQH29Hgnk6KcdQSTZl8Na33hicrhLtMAnnoaN1nzdKZxvK9DRvgrMvZRebzcwgK1rsHup_xFG_QDHWGTNjQJys_KEGnXA645LA.jpg"
+    ]
+   ],
+   "src": "GTA VI не только нагружает консоли, но и в разы быстрее разряжает геймпад DualSense — исследование\nИгрокам всё же не показалось, что заряд расходуется быстрее, чем обычно.",
+   "title": "🎮 GTA VI высасывает заряд DualSense"
+  },
+  {
+   "id": "ixbtgames/122081",
+   "text": "🤔 <b>Моддеры спасут GTA 6?</b>\n\nЭкс-президент Blizzard признался, что мечтает о <b>ПК-версии</b>, где сообщество само вырежет всё лишнее из игры.\n\nПо его словам, часть механик только мешает наслаждаться новинкой.\n\nМой прогноз: патчи от фанатов выйдут раньше, чем сама игра на ПК.\n\n<blockquote>❤ - ждём ПК\n🔥 - дайте модов</blockquote>\n\n🇺🇸 🤔 <b>Can modders save GTA 6?</b>\n\nA former Blizzard president dreams of a <b>PC version</b> where the community cuts out all the unnecessary stuff.\n\nHe says some mechanics just get in the way of enjoying the game.\n\nMy bet: fan patches arrive before the PC port does.\n\n<blockquote>❤ - waiting for PC\n🔥 - give us mods</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/S_xk4NKqZSHSNyTrIIZIUiCmf-NWNT5CJJVBLRAF-tzkMXpkZJEZ2WktMkpFsI1JsQGuVZuXMs_Xf5JXugswM4OeKFifrl82OtMo0yFGMCaDQlkAIB00cem4uMSeHeBKVVYS8I0hKCOUDQME1ZDMBc1q_SGILbuOoUT6Kkt-utCLGRAlPWrp1vSRor3zwghafLw0H5cz4A7Ah7NM_4BWOcw-hUwKrvXrUVeB4cBVrO7DFqUT-6kDwAQyA0XbmoND_usrWTVD2dqp2a0DeUr6_E-Kdrdfctc6R4bGVzXV1yf4KmQlJcYxkIizba0AvTpLlfsbYV36Wk2mvVoJrmV10g.jpg"
+    ]
+   ],
+   "src": "«Нам нужна ПК-версия»: Экс-президент Blizzard надеется, что моддеры вырежут из GTA VI лишнее и игроки смогут наслаждаться новинкой\nНекоторым кажется, что определённые элементы только портят игру.",
+   "title": "🤔 Моддеры спасут GTA 6?"
+  },
+  {
+   "id": "mir_gta6/1065",
+   "text": "🧠 <b>Фанаты GTA 6 начали видеть игру вокруг себя</b>\n\nПосле долгих игровых сессий часть фанатов GTA VI стала замечать элементы игры в реальной жизни. В сети это называют <b>GTA-дереализацией</b>.\n\nДоигрались: теперь главное не искать чекпоинты на улице.\n\n<blockquote>🤯 - это уже диагноз\n👀 - я тоже вижу</blockquote>\n\n🇺🇸 🧠 <b>GTA 6 fans are now seeing the game everywhere</b>\n\nAfter long play sessions, some GTA VI fans started noticing game elements in real life. Online, people call it <b>GTA derealization</b>.\n\nWe played too much: just don't start looking for checkpoints on the street.\n\n<blockquote>🤯 - that's a diagnosis already\n👀 - I see it too</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/eNvjhe-IrQZ95_oz14Wzv02f-Q9q6DWGd4QGM1Tst15LZgAFjWzL-8Pl6aCcTgyUFr-T7VvEPRmxVgGJCuFpfMNgcsPRGMBct1qq3sSvmMvdrapmL-hCAM3uLqR1rqfvKfJZX3wvbWzguO6RXRpdowDcB2eMl94oq53Hkqs-bXgogKOjQPQ7Xc_VgTLWfLM4vFn0V3dORBD4n2l3cyfZOfpLk0JbedFHsbFqCUbGnunzqT18bJ2jSbJVO-wsBtoDSX8OD3STHZtLNAtIVrLSh0r_1jrRv33fQ-ciZtiSMe3dy9gXHVuSTe47RrGe3xljSrLI2PwtdDYU2B8ACkDhQQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/m01YsR8s-pfvqxHwZ_UKanTOXcMlGA3FtsdTepUrvQjiDwWlWSqFz6haf4-cxcb2_1gW5GX4riYBHXUWBq2TljqgrcTbdffVzWFK_QMwMAKy8WIAXhn5dRhFcqqR5klHtCgqHbTe-V7XVhkE9C8qGrLUQ5azRtNgurudjSZrbobhQkNWFiKc45OVKfggMPnbZEYsy7kO47XEInH42vSwlEuCKkD8DyPzK9IOVjPWAVRIN_cMbQGkSaRKeB7jjHLIZ-8MHlmlC_cbihx069a8RTy7gzfOVbWCo2mZ3KzmSSNcToUeYC6y30kLfbmoRM8e6r2U6Eo6TgFYGK4KSkXuXw.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/QW9gwijIT7ipe7lIiVJrif8Nnj3z__npws3qP2d_bP8GL7y_T_XzIjOZiyYUU3NTdGL4stHiev8AVkHMcNmxM9fQbN_2Y6-CBGmXxlSJip0S7H0y0h8jgZAu_iXXJ-VUmFQAOanhJlLQqNzoSYaTu3XpK3OEcjk34vC04v4D7_81B-COC8amjYr7yYQUmbjd7TtOEWFcjEAQykLzwIer91eCthycN7ZqBZawwpbPmdfyHHbexwj0cFi9JfsGgde_aHg2hl6VE0PF-4SHvj_cFtbD_lFXlo1Cy2WMB4ldLHP7PUopHR-YLh9UGizQjWGKIJXM7RoxfgZxZhTrf4U7Ww.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/cx87kJXXtEfTC17008ZEdAmfGhz7OmvT5SGQusB-gvf7D_sxYGYhOV-UyyBV0R0nPnoLr6NyDljq5lzNu7wh-pwxAs-98hsI3zNFoXMkDEhJo9AzRjBzJVKbKUGEY4PT4YsKX7HbCYgaa3FYI4F6sA3j3OHu99oy8hiPBYVPJwRteSRwUVmV4c2IqPaj5tQhWxGPeigw9JWzDa3CT1SUADFYfe8MVDgel3LedVcf8UN5d1AFvFykvM0bohjXZgBMmbmAjXKPmj3UfjhAVZNe11Z5JmLQ96g724rwqLmFS6muQNgG8JPDWJk_-Fy9DOnrtFkj2zW1QC_VRfER-TpCGA.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/r-amZYzTta_GQglJ84tlSu2-zzWrNkGC6hUctjbjwhS9qFg7yUuqt3png5dK5plxDTxU2TLkzIbOHHbTK6vqcAi87386khvGwlWdfn3ZG9Of3YHfGX6lrde4R5PXAPONUmZ_lB6EzzCIMTO1_Ne_eOffKZ1fCQ3RDQZNTWwei89MOlOxHDDhStvxzagdMsQnMmKowWP7FRKFni7lZ6VZ9rO5jW6H6tvQEAVI37T__3O73cEeeY6PLG8A4EqDWl2L9j5Idw9RNbGWRmPVfSqxQGwN9LnBMTM_W9hx20MHKlpRx3Ofhj2kSVNf77301hz_I0NOkM-HH28aWVkQq_tmpw.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Z5HYvKyFcI1shA7W-MjfJe7rlAfxmaJh8GX0jQowRVw6s75RXAU3ucq89b-suwtsJJSwfExyQYDN9vwilJ1Kt41Su-UB9Mo3S3gC57XQ-wvslHRJ17PWKCZqXFXzAuvlJ8yHQt-da8lJN9cRbJeJn9xytZU2qqGtuuF3xP6hP6LeIQKGY06g_I3G5i52Vr-Xy2hghefeGWt1f3umyoIhpJvjzhK1qBS42xpmaIhVgcAPfXet4-s3blZdGW0__k-v8BP5SItgPGB3pS80vDgLAIEuc9QHmreLJ8BsEctp-3gCIoQ8GVxEp-6ksisSkLHB61KQUBvuGIi4pChCpu2ZxQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Pb3074Jif2lg6xRElWrd6SKcR48YkGiKkZrHGoIRvdC7wrX9T3acSj8t-dIo8jev1mQcuCRW45lIvGgyG4SAsGdBc7bsJ_xtOecQLnI2ud2cP2ZWZphSzysO2BSeWDgHDwsBlLGblVKoV0UueAhCxF5LZnv8CqNYyEbckRpKvaqbpp_JakeDB2eJoHipM3LLoGhoApUv-HYymDPJlneThGUF5MkVmeSMlx-L5JkrlGW4hRNxYwHDmI_7bHSCFtKwcK516-TtV6gXGXwZRhWuh6uB6gORMeC6ehTwEHDejtPGGabvrccvP14v0z-24fJPLvAA3Kll3z0aATeBtI4ijg.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/pAUaOkrVO-cVcQD_9TG_-p98gjZG1d9zgKpcHxv0O7OLRWVXi34mLmbrhfn1yM7VjKC7oPcGTG9TMCy8R3zfykm_7W247-Jpt0ERIae28v7LXo9cy6ONl2zjqY4FCHPpFJz6MRX2rgZXoZq8J8zwc2qivW3WWst0qxGYMUZhNmtML3703yr3vRxqijDWnreEbFtHSqMa4pwxdq7bk4Qa_zJzQlEogJt5jXNtVr1pcYxI_gg9wTlMAGOJD9EXJ-sbBX4Z33-Km_hSAJa_ntxJVBvvMtn3ZYD6sTRDRQpgA6bpuF9-0Xsez49V97cOP8WM30XXkslOqsrCQKBBZFG4JQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/jVppvclaUfz3WF41Tr1usDpEqJe05RU5H3qvd7z3S1n33VzrSmkdnC_DPg3I0YdVNsZsEIb8iW45hpuPlJLNka02OfKnnSPcf9QpCrHtA5pCJDWkHhM_LMBPHwe8VnYCjL5il_pJxKLrIkydTfJIt4qJw0Qo0moh_IQiyKkX99vWMDvhZAEeSWwu8x5FkF_nadMgq88IHY7MSqFZYr3CJ5gX68yUt2w498NSjOseGOLprLRqXgQdNPHi-DoZ_duKUTdSxsQhKoFdA8yUfZjWyEmzifrn3cj6vFCCf8556LRHgFX8cXrBj7E4Z8h0BvVaPphjbk3yJNHXwpBkfWyeUA.jpg"
+    ]
+   ],
+   "src": "Фанаты новой ГТА уже окончательно ебнулись\nПосле долгих сессий некоторые игроки начали видеть GTA VI во всём, что их окружает. В сети это уже прозвали GTA-дереализацией\nдоигрались",
+   "title": "🧠 Фанаты GTA 6 начали видеть игру вокруг себя"
+  },
+  {
+   "id": "viceloot/132",
+   "text": "🤯 <b>Споры вокруг сценария GTA VI</b>\n\nВ сети снова обсуждают сценаристку GTA VI. Игроки нашли её старые публикации и устроили спор вокруг сюжета.\n\nПоявились претензии к политическим высказываниям и удалению постов. Фанаты гадают, как это повлияет на Люсию и Джейсона.\n\nМоё мнение: лучше дождёмся игры, чем судить по старым твитам.\n\n<blockquote>🤔 - Стоит ли обсуждать сценариста?\n🔥 - Да, ждём игру</blockquote>\n\n🇺🇸 🤯 <b>GTA VI story drama</b>\n\nFans debate the GTA VI writer again. Old posts resurfaced, and the community argues about the plot.\n\nCritics cite political comments and deleted tweets. Many wonder how this affects Lucia and Jason.\n\nMy take: wait for the game, not old tweets.\n\n<blockquote>🤔 - Discuss the writer?\n🔥 - Yes, waiting for the game</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/cpB9BfXdNSTs9HVwl6xQGRh97T3hwe-STg2lEfRcPX10H7pvm-LlLuTLE1NcdoZ3RIIc7UWoTEMl-jmBcvFChOPAYLp5ohev80R3nJFl66brrh3-R4GppbffsJ3bA3-JgFtnF_50eYzK_52VFHSpag5GeJbAZNadPPLWVVEAlUIgq78MiGQzIY9Vw6weeI3VquqSXZuFVjbnDGFOnfrxRvDnsxTDP0wFZIqzl59qsRvJtttt4nSaXbC8alGeyHAckWKhmX9Zi4URLV3LupVxDsu1RhyJErRUFDitsSqzPqdB6OE0nYHARqJYtaujk1T0B93oYgQUOm4vnuE_JrmKLg.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/TH2-iCSnkAWuJGpB7mVgdTGsSDkoe7EABz2hEzOArYy0d8qADRcEn1y1nSF8Sn5Zr33jswQzrbgztS0sB8S1gXjoHv8tsKj0FbDKB2uOC_0GHc-ZQcHJ857hdux1Sp2f9-J6cul4ToVoa4zyOsqnPnLZ4H9ddJVxK-v674nU8Atg6DH0BLAYT0ZGHeDgswWCid1ZIdmdgVkRHttVVBgbyfqwEGLU3dB_iBwTyZS4VH9yGUSdja1aqmhNb2Upz0k7u0VLUb_DsMzC-B5LRmYQhSAt0KE8xbOyDVbGy9a0yGqu5zy6KTatJQKQSiRgm1jpJlAg2be5iNApti2gUnlRxA.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/m55Yn-tgZyS7-lPzqMQ8UCGVUHIT6tLaSuPuhvvSptbr9SCDhlgP21K-4xcTExoLR19D20_sco3qVRwxtJd8GGgqFamsOwoB-GHIqPcgBNOfOfVQUEdpIlf5IBeMXSV1FbpaEgXdvo2Qlxwhoe7zD3KcQbewtABqAQLv8QUuszTWeqJ_qTZzYoX9QU9HK5ataMS0BNvdRiuAxLcE4mSWAYqy7tjCzQMqrI32EneKtVHFboNA9VkGjJt8h_sI10dAiJ6SmVCxLu32WQxTG7u2FF7vx5EV43ptq0fKmGQzXhb11k-eZ2xamqXH5O0178hCt5zlXi9lN3z_Ze00v0AK0A.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/dAtWZxxXzvVgLx3CLraRRFvqygrjiyGeCRRSHV_oAxdIEHJAJLzkqY9cGV97zMXPYnq_sa9aTIE8abA981y2hwu-wBhlcDvuErVmEcwoPjw_KHANkTgBqqQ0wgCsxewXDwB26qjDMh6G2GRGaJ5SqnQXGng-sZ5E6SqKZJL1ymd8AwlDBFJtAwivHQgSNc73OaYx1XgGV_OUxMwoFiQgX-ugF40hk6CqC9r5DttIpXbjHbw-Vxg6ZAGaWYjDEhYnH2W9kpQqty3272IesxMB54SKaZeFx4Lgb89WxdNc3RcDUd9U2ILJ_ZuUfaA28p1S33rnsGImQmzrzgbsf1Qp7Q.jpg"
+    ]
+   ],
+   "src": "❗️\nПочему сюжетка GTA VI повесточное говно?\nВсё дело в сценаристке проекта — Алексе Д’Агостино.\nПользователи раскопали её интернет-творчество: писалка писала\nгайды как манипулировать мужчинами и играть с их чувствами\n,\nрепостила экстремист-парады\n,\nкритиковала институт семьи\nи шитпостила левацкий хейт Трампа.\nКогда игроки нашли её профили в соцсетях, случился типичный обсёр сильных и независимых портков —\nсценариня спешно начала тереть свои посты и твиты\n.\nРанее Д’Агостино гордо заявляла, что при\nсоздании Люсии она вдохновлялась женщинами из своего окружения\n(мать-иммигрантка и другие «сильные",
+   "title": "🤯 Споры вокруг сценария GTA VI"
+  },
+  {
+   "id": "GTA6_6/1095",
+   "text": "🗿 <b>Разрабы GTA 6 прижали реверс слитого билда</b>\n\nAnthropic запретил Клоду помогать с реверсом. Команда заблокировала <b>3000+</b> репозиториев GitHub и ограничила разбор утечки.\n\nПроекты уходят в приватку, но ПК-порты не исчезнут, только станут медленнее.\n\n🗿 Пока Клод читает правила, моддеры ищут обход.\n\n<blockquote>🔥 - согласен\n🤔 - посмотрим</blockquote>\n\n🇺🇸 🗿 <b>GTA 6 devs limit leaked build reversing</b>\n\nAnthropic stopped Claude from helping with reverse engineering. The team locked <b>3000+</b> GitHub repos and curbed leak work.\n\nProjects go private, but PC ports will still appear, just slower.\n\n🗿 While Claude reads rules, modders seek a loophole.\n\n<blockquote>🔥 - agree\n🤔 - we will see</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/bF8T_8RUNKTzwwEEujQxy8edWUKp6gLUmiMhIVSNoTc3VZXS_ZUpHb8IcvVMpiPyKB3NuRmA_3jxS0eiLXKWVd7VidjlshnMpXN8PPlbtvFjvWCWA6vMPfdekx5PZWujH8ni3Mj-snESw3Y63r-9DzlAJQ2sqCi941eQzRkmkMYlZVylFR0VkOm9X82vDuDU6AQBlPVn8Dv-SA62OtVAphe6y52eyXGP86v2ewCfXIclP3kNKJt8VWwmPrsPaEEGULzamXSexip6ay5q4bLtdJUhZ_etql5NFHnRBM9c1MsXpQU2j7lgzIwnaMuSsCl0mv9LZdD-1VtSYYU6bCctMA.jpg"
+    ]
+   ],
+   "src": "✖️\nAnthropic запретил Клоду реверсить GTA 6\n➖\nРазрабы на официальном уровне\nзаблокировали у себя более 3000 репозиториев GitHub\nи ввели ограничения на реверс инжиниринг слитого билда\n➖\nМногие проекты начали уходить в приватку, а некоторые ищут альтернативы Гитхабу\n➖\nЭти действия не остановят ПК-порты, а\nлишь замедлят работу над ними\n— говорит сообщество\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🗿 Разрабы GTA 6 прижали реверс слитого билда"
+  },
+  {
+   "id": "GTA6_6/1096",
+   "text": "🔥 <b>Мифическая ачивка GTA 6 за 9 дней</b>\n\nИгрок II Dish II первым на Xbox собрал <b>все достижения</b> и получил мифическую ачивку за <b>9 дней</b>.\n\nВ списке: <b>100%</b> сюжета, <b>100</b> побочных, <b>39</b> операций и <b>300</b> трюков.\n\nПока мы читаем новости, он уже проходит вторую часть.\n\n<blockquote>🔥 - респект\n🤯 - как успел?</blockquote>\n\n🇺🇸 🔥 <b>GTA 6 Mythic Achievement in 9 Days</b>\n\nPlayer II Dish II was first on Xbox to get <b>all achievements</b> and unlock the Mythic one in <b>9 days</b>.\n\nThe list includes <b>100%</b> story, <b>100</b> side missions, <b>39</b> gang ops, and <b>300</b> stunts.\n\nWhile we read news, he's already on the second half.\n\n<blockquote>🔥 - respect\n🤯 - how?</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/c1aeea51f5.mp4?token=TS77idH40eqZ5ZsWMWwv-qWq5YFaTx6PcxKl1vOjcL_EZ3lsSImf2HupQr_3UbCfWmzGzVlDt8Nm90DmzBl5BIi6_DcITJmPHEacDyLN_HjNIAmx_lTG-MeKYapdyqSRyvDXRDNzIPckteeNyCRJ-3bcvAyMoKykFfInJ7xb7CLEuOUJUC6SFQVXh2qrWezxY8eAbiD-pA5YDFO0ZEwN2t2GZ35fdv_C183v1F_jPOsCqcT0gXXgUdjfn3eT7s9UqPnjhK6zuFTOhBwW-dDwFScueYeQ0uNOWijtlytlGqlwlMS6iSS5ku-rUQIYDqG-D-8ljrPzaUwc9By1Y9Ze5g"
+    ]
+   ],
+   "src": "⭐️\nМифическое достижение на Xbox было получено всего за 9 дней после релиза!\nИгрок II Dish II стал первым, кто\nполучил ВСЕ ДОСТИЖЕНИЯ\nи стал обладателем Мифической ачивки на Xbox\n➖\n100% прохождения сюжетки\n➖\n100 побочных миссий\n➖\n39 операций в бандах\n➖\n22 ограбления банков\n➖\n50 мелких ограблений\n➖\n100 ко*аиновых фламинго\n➖\n300 трюков\n➖\n90 бросков баскетбольного мяча\nи еще много много других активностей...\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🔥 Мифическая ачивка GTA 6 за 9 дней"
+  },
+  {
+   "id": "ixbtgames/122092",
+   "text": "📉 <b>GTA VI потеряла 88% зрителей за 9 дней</b>\n\nПик одновременных зрителей упал в <b>8 раз</b>.\n\n▫️ день релиза: <b>7,1 млн</b>\n▫️ сейчас: <b>863 тысячи</b>\n\nКажется, хайп закончился раньше, чем первая загрузка.\n\n<blockquote>🔥 - ждали такого\n👀 - вернутся к обновлению</blockquote>\n\n🇺🇸 📉 <b>GTA VI lost 88% of viewers in 9 days</b>\n\nPeak concurrent viewers dropped <b>8x</b>.\n\n▫️ launch day: <b>7.1M</b>\n▫️ now: <b>863K</b>\n\nSeems the hype died faster than the first load screen.\n\n<blockquote>🔥 - saw it coming\n👀 - back for the update</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/jd5kWlargYQjmnLbAhiar7IGvNwz-WWt-B0_qNwxCZOplvcReZwRzGGJCuZR5i0CfdugHYDY5zuR6_rRN1XnGYgkd1M5v-cVY9-gNAv_axshC2Rip5Nq7h1M5pk7RuwHTTyyaPPjpBzDK1sJ5PHlm9TzKNAH90ZW4q9Xl_PG8tDzkHnUVO3-6xpWvvwAYbO_cETml9pHicb3yq9xrCW_pFlBly_5mBJ-3Xnx8sG9kVT5eZn1wt4cxQv_DfwNLse7nHT4ZSh4qeLk6H55ZHlqEkML040PxmP8ooesVS77IzUdwmy5LEav_ph0aBh2Ue1-8AvkQwtU8ggrm5Y7JbHO7Q.jpg"
+    ]
+   ],
+   "src": "GTA VI стремительно теряет зрителей. За девять дней аудитория сократилась почти на 90%\nЗа девять дней количество одновременных зрителей трансляций GTA VI сократилось почти на 88%: с 7,1 млн человек в день релиза до 863 000.",
+   "title": "📉 GTA VI потеряла 88% зрителей за 9 дней"
+  }
+ ]
 }
