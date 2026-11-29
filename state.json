@@ -247,6 +247,7 @@
   "vgtimes/95055",
   "vgtimes/95056",
   "vgtimes/95062",
+  "vgtimes/95063",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -452,6 +453,12 @@
    "title": "👏 Локализацию GTA 6 назвали идеальной",
    "id": "igry_na_pk_onlayn/23565",
    "at": "2026-11-29T16:13+03:00"
+  },
+  {
+   "src": "Криминальный Вайс-Сити на экране: 10 фильмов и сериалов в духе GTA VI\nПока GTA VI покоряет игроков по всему миру, мы решили заглянуть в мир кино и собрали подборку фильмов и сериалов, которые позволят с головой погрузиться в атмосферу солнечной криминальной Флориды.",
+   "title": "🎬 Криминальный Вайс-Сити на экране: 10 фильмов",
+   "id": "ixbtgames/122098",
+   "at": "2026-11-29T16:28+03:00"
   }
  ],
  "queue": [
@@ -467,19 +474,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "ixbtgames/122098",
-   "text": "🎬 <b>Криминальный Вайс-Сити на экране: 10 фильмов</b>\n\nGTA 6 покоряет игроков, а в кино уже собрали <b>10</b> фильмов и сериалов в духе игры.\n\nСолнечная Флорида, пальмы и тёмные делишки - атмосфера та же, только через экран.\n\nЯ после такого кино смотрю на соседей с подозрением.\n\n<blockquote>🤔 - Начну с сериалов\n🔥 - Только фильмы</blockquote>\n\n🇺🇸 🎬 <b>Criminal Vice City on screen: 10 films</b>\n\nGTA 6 conquers players, and cinema already has <b>10</b> films and series in the game's spirit.\n\nSunny Florida, palms, shady deals - same vibe, just through a screen.\n\nAfter such a movie I eye my neighbors with suspicion.\n\n<blockquote>🤔 - Series first\n🔥 - Only films</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/hWnNFdNIU5lHEFTM4uHeY3S5YkoxX0VSg3l0abjsQbue8mf4Felut1kROWYz5oI0mwNox2HNGP7E5rGVs4SiDDUP_d4hVfmNtTA-FTs0UO7HeMnZaVkl_z7gDbiy5gLiKDGi1Td4cFP47GgClnaAtsOxLFZ1n60uIXzGgHboF_kusj0ivMyArMkeDiLtqZZ9q31YsOfODZyTH8c-178qXoylPV7WZtflnWG6vY-H_Ga6F5e8zpIRnSBR99zqIiwiyeb2DFPSrTCYTIoTfw7aqel3AkRisLX_9j10ZZ5q_vYyi1Z5u2JpW5yFPr9SRFqB0FMF4sDM95tqZQI6HBiXTA.jpg"
-    ]
-   ],
-   "src": "Криминальный Вайс-Сити на экране: 10 фильмов и сериалов в духе GTA VI\nПока GTA VI покоряет игроков по всему миру, мы решили заглянуть в мир кино и собрали подборку фильмов и сериалов, которые позволят с головой погрузиться в атмосферу солнечной криминальной Флориды.",
-   "title": "🎬 Криминальный Вайс-Сити на экране: 10 фильмов",
-   "big": false
   }
  ]
 }
