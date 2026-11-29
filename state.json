@@ -132,6 +132,7 @@
   "igry_na_pk_onlayn/23552",
   "igry_na_pk_onlayn/23561",
   "igry_na_pk_onlayn/23562",
+  "igry_na_pk_onlayn/23563",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -215,6 +216,7 @@
   "mir_gta6/1062",
   "mir_gta6/1063",
   "mir_gta6/1065",
+  "mir_gta6/1074",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -352,21 +354,15 @@
    "title": "🤖 ИИ отказался делать ПК-порт GTA VI",
    "id": "ixbtgames/122077",
    "at": "2026-11-29T12:55+03:00"
+  },
+  {
+   "src": "GTA VI не только нагружает консоли, но и в разы быстрее разряжает геймпад DualSense — исследование\nИгрокам всё же не показалось, что заряд расходуется быстрее, чем обычно.",
+   "title": "🎮 GTA VI высасывает заряд DualSense",
+   "id": "ixbtgames/122080",
+   "at": "2026-11-29T13:11+03:00"
   }
  ],
  "queue": [
-  {
-   "id": "ixbtgames/122080",
-   "text": "🎮 <b>GTA VI высасывает заряд DualSense</b>\n\nИгрокам не мерещилось: тест подтвердил, что контроллер садится заметно быстрее обычного.\n\n▫️ Заряд уходит в <b>несколько раз</b> быстрее\n▫️ Виновата постоянная вибрация и тактильная отдача\n\nRockstar нагружает не только консоль, но и батарейку в руках.\n\n<blockquote>🔥 - ждём релиз\n🤔 - хватит ли заряда?</blockquote>\n\n🇺🇸 🎮 <b>GTA VI drains your DualSense fast</b>\n\nPlayers weren't imagining it: a test confirms the controller dies much quicker than usual.\n\n▫️ Battery drains <b>several times</b> faster\n▫️ Blame constant rumble and haptic feedback\n\nRockstar strains not just the console, but the battery in your hands.\n\n<blockquote>🔥 - waiting for launch\n🤔 - will the charge last?</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/E8uJ4TTLeQqhHM_CXVJzLPi-X5wLmkEsS5lWiGe9IOXwR8s3jrYTJYsUh4NqH55tOIrEOuI0EhroUp2Sl6Mpi6kL3_aSHsh2QNqH1UdxX2PLyj067AHvYQ8gmHAJGsu-7XPdRR4hbQr3YnwpYg_0taHQ_jZBWfLcSl737huInMTi-1R9QpH1Q_nHh9RS0XHjDl6jKFObaQRATPiizePYcQkNz0azMHUN3CKxtGhdCnbK8JLwG8OrhQH29Hgnk6KcdQSTZl8Na33hicrhLtMAnnoaN1nzdKZxvK9DRvgrMvZRebzcwgK1rsHup_xFG_QDHWGTNjQJys_KEGnXA645LA.jpg"
-    ]
-   ],
-   "src": "GTA VI не только нагружает консоли, но и в разы быстрее разряжает геймпад DualSense — исследование\nИгрокам всё же не показалось, что заряд расходуется быстрее, чем обычно.",
-   "title": "🎮 GTA VI высасывает заряд DualSense"
-  },
   {
    "id": "ixbtgames/122081",
    "text": "🤔 <b>Моддеры спасут GTA 6?</b>\n\nЭкс-президент Blizzard признался, что мечтает о <b>ПК-версии</b>, где сообщество само вырежет всё лишнее из игры.\n\nПо его словам, часть механик только мешает наслаждаться новинкой.\n\nМой прогноз: патчи от фанатов выйдут раньше, чем сама игра на ПК.\n\n<blockquote>❤ - ждём ПК\n🔥 - дайте модов</blockquote>\n\n🇺🇸 🤔 <b>Can modders save GTA 6?</b>\n\nA former Blizzard president dreams of a <b>PC version</b> where the community cuts out all the unnecessary stuff.\n\nHe says some mechanics just get in the way of enjoying the game.\n\nMy bet: fan patches arrive before the PC port does.\n\n<blockquote>❤ - waiting for PC\n🔥 - give us mods</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
@@ -494,6 +490,18 @@
    ],
    "src": "Реакция пса на его убитого хозяина в GTA 6.\nДо слёз.\n🎮\nКиберТопор — Подписаться",
    "title": "🐶 Пёс в GTA 6 переживает утрату хозяина"
+  },
+  {
+   "id": "mir_gta6/1074",
+   "text": "🎬 <b>Старший сценарист GTA VI писал для The Boondocks</b>\n\nАарон Макгрудер, один из старших сценаристов GTA VI, известен как автор The Boondocks. Теперь яснее, откуда у игры тяга к жёсткой сатире.\n\nСатира в GTA и так не гладила по голове, но с таким опытом ждать можно многое.\n\n<blockquote>🔥 - жду сатиру\n🤔 - уже страшно</blockquote>\n\n🇺🇸 🎬 <b>Senior GTA VI writer worked on The Boondocks</b>\n\nAaron McGruder, one of GTA VI's senior writers, created The Boondocks. That explains the game's appetite for sharp satire.\n\nGTA humor was never gentle, but this CV raises expectations.\n\n<blockquote>🔥 - here for the satire\n🤔 - already worried</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/uHdT85ZlXY5dOLXUKeGmict8dPWTsPgTL8r4ipvziAPFrgB7O7SR-CIdrwrFhxJn0-Iheo4kaR7YjKKRREwSfAMKzZGas8WJqadEEpryf9UnKpfE820sOClSyLwBVWVT6FWu_ZBBrGC9kwOnKxPvQF2MimfLDZtSnQ5UMZ3x-WZsrU2uYCZz2xX7nrFpPfgm1-Kuc7jQDXK7gidBkB_pZd9eWFSm5yoEWocUMflWDkWwIpZA5uILXks00sxmBAeSYcTQUVAWOmVgxhXsoCHNZYlYs8-QI3K24PSEPQGwwleVz3l_OKFR8XWVAyiSpPSW5jRdfgK25G87Lxombp3imA.jpg"
+    ]
+   ],
+   "src": "Теперь понятно, откуда в GTA VI столько отбитой сатиры над неграми\nОдин из старших сценаристов игры — Аарон Макгрудер, автор легендарного мультсериала Гетто (The Boondocks)",
+   "title": "🎬 Старший сценарист GTA VI писал для The Boondocks"
   }
  ]
 }
