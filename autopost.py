@@ -180,12 +180,52 @@ def tg(method, fields, files=None):
     except urllib.error.HTTPError as e: return json.load(e)
 
 
+def user_videos(pid):
+    """Видео поста-источника через аккаунт пользователя (веб-версия большие видео не отдаёт)."""
+    if not os.environ.get("TG_SESSION"): return []
+    try:
+        import asyncio, subprocess, tempfile
+        from telethon import TelegramClient
+        from telethon.sessions import StringSession
+        ch, num = pid.split("/"); num = int(num)
+        async def go():
+            async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
+                m = await c.get_messages(ch, ids=num)
+                if not m: return []
+                ms = [m]
+                if m.grouped_id:   # альбом
+                    near = await c.get_messages(ch, ids=list(range(num - 9, num + 10)))
+                    ms = [x for x in near if x and x.grouped_id == m.grouped_id]
+                out, d = [], tempfile.mkdtemp()
+                for x in ms:
+                    if x.video or (x.document and (x.document.mime_type or "").startswith("video")):
+                        out.append(await c.download_media(x, file=d + "/"))
+                return out[:6]
+        files = asyncio.run(go())
+        res = []
+        for f in files:
+            if os.path.getsize(f) > 48 * 1024 * 1024:   # сжать под лимит бота
+                dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout or 60)
+                kbps = max(300, int(44 * 8 * 1024 / max(dur, 1)) - 128)
+                g = f + ".small.mp4"
+                subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f, "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264", "-preset", "veryfast",
+                                "-b:v", f"{kbps}k", "-maxrate", f"{kbps}k", "-bufsize", f"{2*kbps}k", "-c:a", "aac", "-b:a", "96k", "-movflags", "+faststart", g], check=True)
+                f = g
+            if os.path.getsize(f) <= 49 * 1024 * 1024: res.append(f)
+        log("  видео через аккаунт:", pid, len(res))
+        return res
+    except Exception as e:
+        log("  видео через аккаунт не скачалось:", pid, e)
+        return []
+
+
 def publish(text, media):
     ch = os.environ["TG_CHANNEL"]
     files = {}
     items = []
     for i, (kind, url) in enumerate(media[:6]):
-        data = get(url, 120)
+        if kind == "file": data = open(url, "rb").read(); kind = "video"
+        else: data = get(url, 120)
         if len(data) > 48 * 1024 * 1024: continue
         name = f"f{i}.mp4" if kind == "video" else f"f{i}.jpg"
         files[f"f{i}"] = (name, data)
@@ -235,11 +275,15 @@ def main():
         if len(text) > 1024: log("слишком длинно:", p["id"]); continue
         title = re.sub(r"<[^>]+>", "", text.splitlines()[0])[:120]
         log(f"\n=== {p['id']} [{model}] медиа {len(media)} → в очередь\n{text}\n")
-        queue.append(dict(id=p["id"], text=text, media=media, src=t[:600], title=title))
+        queue.append(dict(id=p["id"], text=text, media=media, src=t[:600], title=title, big=bool(p["big"])))
     log(f"в очереди: {len(queue)}")
     while queue and done < PER_RUN and not DRY:
         q = queue.pop(0)
-        r = publish(q["text"], [tuple(m) for m in q["media"]])
+        media = [tuple(m) for m in q["media"]]
+        if q.get("big"):
+            vids = user_videos(q["id"])
+            if vids: media = [("file", v) for v in vids]
+        r = publish(q["text"], media)
         if r and r.get("ok"):
             done += 1
             st["posted"].append(dict(src=q["src"], title=q["title"], id=q["id"], at=now.isoformat(timespec="minutes")))
