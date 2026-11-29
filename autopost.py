@@ -15,6 +15,7 @@ SOURCES = ["cybers", "GTA6_6", "gta6deluxe", "viceloot", "igry_na_pk_onlayn", "m
 MODELS = ["baidu/ernie-5.5-flash-preview:free", "particle-ai/particle-1:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
           "google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free", "openrouter/free",
           "nvidia/nemotron-3.5-super-vl:free", "recursive/flint-v1.0:free"]
+PER_RUN = int(os.environ.get("PER_RUN", 2))   # за один запуск не больше — остальное ждёт следующего часа
 MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 6))   # старее — не берём (страховка от завалов)
 REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
 SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
@@ -195,6 +196,7 @@ def main():
     done = 0
     order = sorted(new_ok, key=lambda p: (SOURCES.index(p["ch"]), p["date"]))
     for p in order:
+        if done >= PER_RUN and not DRY: log("  в очередь:", p["id"]); continue
         seen.add(p["id"])
         age = (now - datetime.datetime.fromisoformat(p["date"])).total_seconds() / 3600
         t = p["text"]
