@@ -99,7 +99,7 @@ def is_dup(text, recent, key):
 
 PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шестая Звезда». Перепиши новость своими словами — не копируй фразы.
 Формат Telegram HTML, разрешены только теги <b> и <blockquote>.
-ВАЖНО: GTA 6 УЖЕ ВЫШЛА (ноябрь 2026, PS5 и Xbox) — все в неё играют. Не пиши «ждём релиз», «до выхода», «когда выйдет» про саму игру, ни в тексте, ни в голосовании; ждать можно только ПК-версию, патчи, DLC, онлайн.
+ВАЖНО: GTA 6 УЖЕ ВЫШЛА (ноябрь 2026, PS5 и Xbox) — все в неё играют. Не пиши «ждём релиз», «ждём игру», «дождёмся игры», «до выхода», «когда выйдет» про саму игру, ни в тексте, ни в голосовании; ждать можно только ПК-версию, патчи, DLC, онлайн.
 - Первая строка: один эмодзи + <b>заголовок</b> до 70 символов.
 - 1–3 коротких абзаца, ключевые цифры в <b>. Если есть перечисление — пункты со значком ▫️.
 - Одна строка своей шутки или мнения (без кринжа и мата).
@@ -145,6 +145,9 @@ def fmt_part(post, poll_emojis=None):
         buf = [ln]
     if buf: parts.append("\n".join(buf))
     return "\n\n".join(parts), poll, emo
+
+
+BAD_RELEASE = r"(?i)(жд[её]м|дожд[её]мся|ждать|ожида\w*) (релиз|выход|игр)|до (релиза|выхода)|когда выйдет|wait(ing)? for (the )?(release|game|launch)|until (the )?(release|launch)"
 
 
 def clean(post):
@@ -268,7 +271,7 @@ def main():
         recent = st["posted"][-60:] + [dict(src=q["src"], title=q["title"]) for q in queue]
         if is_dup(t, recent, key): log("дубль:", p["id"]); continue
         good = lambda o: o.strip().upper().startswith("SKIP") or (
-            "<b>" in o and "вариант" not in o.lower() and not re.search(r"(?i)жд[её]м (релиз|выход)|до релиза|waiting for (the )?release", o) and similar(o, t) < 0.75 and 80 < len(o) < 1400)
+            "<b>" in o and "вариант" not in o.lower() and not re.search(BAD_RELEASE, o) and similar(o, t) < 0.75 and 80 < len(o) < 1400)
         out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500]), key, good)
         if not out or out.strip().upper().startswith("SKIP") or len(out) < 80: log("пропуск:", p["id"]); continue
         text = clean(out)
