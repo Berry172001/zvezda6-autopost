@@ -15,6 +15,8 @@
   "GTA6_6/1094",
   "GTA6_6/1095",
   "GTA6_6/1096",
+  "GTA6_6/1099",
+  "GTA6_6/1101",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -42,6 +44,7 @@
   "cybers/40621",
   "cybers/40624",
   "cybers/40632",
+  "cybers/40633",
   "cybers/40634",
   "dtfru/71537",
   "dtfru/71538",
@@ -106,6 +109,7 @@
   "igromania/87606",
   "igromania/87607",
   "igromania/87608",
+  "igromania/87609",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -237,7 +241,8 @@
   "viceloot/122",
   "viceloot/123",
   "viceloot/131",
-  "viceloot/132"
+  "viceloot/132",
+  "viceloot/136"
  ],
  "posted": [
   {
@@ -365,53 +370,15 @@
    "title": "🤔 Моддеры спасут GTA 6?",
    "id": "ixbtgames/122081",
    "at": "2026-11-29T13:26+03:00"
+  },
+  {
+   "src": "Фанаты новой ГТА уже окончательно ебнулись\nПосле долгих сессий некоторые игроки начали видеть GTA VI во всём, что их окружает. В сети это уже прозвали GTA-дереализацией\nдоигрались",
+   "title": "🧠 Фанаты GTA 6 начали видеть игру вокруг себя",
+   "id": "mir_gta6/1065",
+   "at": "2026-11-29T13:41+03:00"
   }
  ],
  "queue": [
-  {
-   "id": "mir_gta6/1065",
-   "text": "🧠 <b>Фанаты GTA 6 начали видеть игру вокруг себя</b>\n\nПосле долгих игровых сессий часть фанатов GTA VI стала замечать элементы игры в реальной жизни. В сети это называют <b>GTA-дереализацией</b>.\n\nДоигрались: теперь главное не искать чекпоинты на улице.\n\n<blockquote>🤯 - это уже диагноз\n👀 - я тоже вижу</blockquote>\n\n🇺🇸 🧠 <b>GTA 6 fans are now seeing the game everywhere</b>\n\nAfter long play sessions, some GTA VI fans started noticing game elements in real life. Online, people call it <b>GTA derealization</b>.\n\nWe played too much: just don't start looking for checkpoints on the street.\n\n<blockquote>🤯 - that's a diagnosis already\n👀 - I see it too</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/eNvjhe-IrQZ95_oz14Wzv02f-Q9q6DWGd4QGM1Tst15LZgAFjWzL-8Pl6aCcTgyUFr-T7VvEPRmxVgGJCuFpfMNgcsPRGMBct1qq3sSvmMvdrapmL-hCAM3uLqR1rqfvKfJZX3wvbWzguO6RXRpdowDcB2eMl94oq53Hkqs-bXgogKOjQPQ7Xc_VgTLWfLM4vFn0V3dORBD4n2l3cyfZOfpLk0JbedFHsbFqCUbGnunzqT18bJ2jSbJVO-wsBtoDSX8OD3STHZtLNAtIVrLSh0r_1jrRv33fQ-ciZtiSMe3dy9gXHVuSTe47RrGe3xljSrLI2PwtdDYU2B8ACkDhQQ.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/m01YsR8s-pfvqxHwZ_UKanTOXcMlGA3FtsdTepUrvQjiDwWlWSqFz6haf4-cxcb2_1gW5GX4riYBHXUWBq2TljqgrcTbdffVzWFK_QMwMAKy8WIAXhn5dRhFcqqR5klHtCgqHbTe-V7XVhkE9C8qGrLUQ5azRtNgurudjSZrbobhQkNWFiKc45OVKfggMPnbZEYsy7kO47XEInH42vSwlEuCKkD8DyPzK9IOVjPWAVRIN_cMbQGkSaRKeB7jjHLIZ-8MHlmlC_cbihx069a8RTy7gzfOVbWCo2mZ3KzmSSNcToUeYC6y30kLfbmoRM8e6r2U6Eo6TgFYGK4KSkXuXw.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/QW9gwijIT7ipe7lIiVJrif8Nnj3z__npws3qP2d_bP8GL7y_T_XzIjOZiyYUU3NTdGL4stHiev8AVkHMcNmxM9fQbN_2Y6-CBGmXxlSJip0S7H0y0h8jgZAu_iXXJ-VUmFQAOanhJlLQqNzoSYaTu3XpK3OEcjk34vC04v4D7_81B-COC8amjYr7yYQUmbjd7TtOEWFcjEAQykLzwIer91eCthycN7ZqBZawwpbPmdfyHHbexwj0cFi9JfsGgde_aHg2hl6VE0PF-4SHvj_cFtbD_lFXlo1Cy2WMB4ldLHP7PUopHR-YLh9UGizQjWGKIJXM7RoxfgZxZhTrf4U7Ww.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/cx87kJXXtEfTC17008ZEdAmfGhz7OmvT5SGQusB-gvf7D_sxYGYhOV-UyyBV0R0nPnoLr6NyDljq5lzNu7wh-pwxAs-98hsI3zNFoXMkDEhJo9AzRjBzJVKbKUGEY4PT4YsKX7HbCYgaa3FYI4F6sA3j3OHu99oy8hiPBYVPJwRteSRwUVmV4c2IqPaj5tQhWxGPeigw9JWzDa3CT1SUADFYfe8MVDgel3LedVcf8UN5d1AFvFykvM0bohjXZgBMmbmAjXKPmj3UfjhAVZNe11Z5JmLQ96g724rwqLmFS6muQNgG8JPDWJk_-Fy9DOnrtFkj2zW1QC_VRfER-TpCGA.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/r-amZYzTta_GQglJ84tlSu2-zzWrNkGC6hUctjbjwhS9qFg7yUuqt3png5dK5plxDTxU2TLkzIbOHHbTK6vqcAi87386khvGwlWdfn3ZG9Of3YHfGX6lrde4R5PXAPONUmZ_lB6EzzCIMTO1_Ne_eOffKZ1fCQ3RDQZNTWwei89MOlOxHDDhStvxzagdMsQnMmKowWP7FRKFni7lZ6VZ9rO5jW6H6tvQEAVI37T__3O73cEeeY6PLG8A4EqDWl2L9j5Idw9RNbGWRmPVfSqxQGwN9LnBMTM_W9hx20MHKlpRx3Ofhj2kSVNf77301hz_I0NOkM-HH28aWVkQq_tmpw.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/Z5HYvKyFcI1shA7W-MjfJe7rlAfxmaJh8GX0jQowRVw6s75RXAU3ucq89b-suwtsJJSwfExyQYDN9vwilJ1Kt41Su-UB9Mo3S3gC57XQ-wvslHRJ17PWKCZqXFXzAuvlJ8yHQt-da8lJN9cRbJeJn9xytZU2qqGtuuF3xP6hP6LeIQKGY06g_I3G5i52Vr-Xy2hghefeGWt1f3umyoIhpJvjzhK1qBS42xpmaIhVgcAPfXet4-s3blZdGW0__k-v8BP5SItgPGB3pS80vDgLAIEuc9QHmreLJ8BsEctp-3gCIoQ8GVxEp-6ksisSkLHB61KQUBvuGIi4pChCpu2ZxQ.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/Pb3074Jif2lg6xRElWrd6SKcR48YkGiKkZrHGoIRvdC7wrX9T3acSj8t-dIo8jev1mQcuCRW45lIvGgyG4SAsGdBc7bsJ_xtOecQLnI2ud2cP2ZWZphSzysO2BSeWDgHDwsBlLGblVKoV0UueAhCxF5LZnv8CqNYyEbckRpKvaqbpp_JakeDB2eJoHipM3LLoGhoApUv-HYymDPJlneThGUF5MkVmeSMlx-L5JkrlGW4hRNxYwHDmI_7bHSCFtKwcK516-TtV6gXGXwZRhWuh6uB6gORMeC6ehTwEHDejtPGGabvrccvP14v0z-24fJPLvAA3Kll3z0aATeBtI4ijg.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/pAUaOkrVO-cVcQD_9TG_-p98gjZG1d9zgKpcHxv0O7OLRWVXi34mLmbrhfn1yM7VjKC7oPcGTG9TMCy8R3zfykm_7W247-Jpt0ERIae28v7LXo9cy6ONl2zjqY4FCHPpFJz6MRX2rgZXoZq8J8zwc2qivW3WWst0qxGYMUZhNmtML3703yr3vRxqijDWnreEbFtHSqMa4pwxdq7bk4Qa_zJzQlEogJt5jXNtVr1pcYxI_gg9wTlMAGOJD9EXJ-sbBX4Z33-Km_hSAJa_ntxJVBvvMtn3ZYD6sTRDRQpgA6bpuF9-0Xsez49V97cOP8WM30XXkslOqsrCQKBBZFG4JQ.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/jVppvclaUfz3WF41Tr1usDpEqJe05RU5H3qvd7z3S1n33VzrSmkdnC_DPg3I0YdVNsZsEIb8iW45hpuPlJLNka02OfKnnSPcf9QpCrHtA5pCJDWkHhM_LMBPHwe8VnYCjL5il_pJxKLrIkydTfJIt4qJw0Qo0moh_IQiyKkX99vWMDvhZAEeSWwu8x5FkF_nadMgq88IHY7MSqFZYr3CJ5gX68yUt2w498NSjOseGOLprLRqXgQdNPHi-DoZ_duKUTdSxsQhKoFdA8yUfZjWyEmzifrn3cj6vFCCf8556LRHgFX8cXrBj7E4Z8h0BvVaPphjbk3yJNHXwpBkfWyeUA.jpg"
-    ]
-   ],
-   "src": "Фанаты новой ГТА уже окончательно ебнулись\nПосле долгих сессий некоторые игроки начали видеть GTA VI во всём, что их окружает. В сети это уже прозвали GTA-дереализацией\nдоигрались",
-   "title": "🧠 Фанаты GTA 6 начали видеть игру вокруг себя"
-  },
   {
    "id": "viceloot/132",
    "text": "🤯 <b>Споры вокруг сценария GTA VI</b>\n\nВ сети снова обсуждают сценаристку GTA VI. Игроки нашли её старые публикации и устроили спор вокруг сюжета.\n\nПоявились претензии к политическим высказываниям и удалению постов. Фанаты гадают, как это повлияет на Люсию и Джейсона.\n\nМоё мнение: лучше дождёмся игры, чем судить по старым твитам.\n\n<blockquote>🤔 - Стоит ли обсуждать сценариста?\n🔥 - Да, ждём игру</blockquote>\n\n🇺🇸 🤯 <b>GTA VI story drama</b>\n\nFans debate the GTA VI writer again. Old posts resurfaced, and the community argues about the plot.\n\nCritics cite political comments and deleted tweets. Many wonder how this affects Lucia and Jason.\n\nMy take: wait for the game, not old tweets.\n\n<blockquote>🤔 - Discuss the writer?\n🔥 - Yes, waiting for the game</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
@@ -495,6 +462,32 @@
    ],
    "src": "Теперь понятно, откуда в GTA VI столько отбитой сатиры над неграми\nОдин из старших сценаристов игры — Аарон Макгрудер, автор легендарного мультсериала Гетто (The Boondocks)",
    "title": "🎬 Старший сценарист GTA VI писал для The Boondocks"
+  },
+  {
+   "id": "GTA6_6/1099",
+   "text": "🔥 <b>240 FPS в GTA 6 на Linux-серверах</b>\n\nЭнтузиасты выжали <b>240 FPS</b> с DLSS на Linux-серверах с картами Blackwell и <b>96 ГБ</b> видеопамяти.\n\nПричина:\n▫️ массовые блоки GitHub-репозиториев ПК-портов\n▫️ моддеры ушли в локальные хранилища\n\nМоё мнение: если на один город уходит 96 ГБ памяти, Vice City реально огромный.\n\n<blockquote>🔥 - вот это мощь\n👀 - жду ПК-версию</blockquote>\n\n🇺🇸 🔥 <b>240 FPS in GTA 6 on Linux servers</b>\n\nFans squeezed <b>240 FPS</b> with DLSS on Linux servers with Blackwell GPUs and <b>96 GB</b> of VRAM.\n\nWhy:\n▫️ mass bans of PC-port repos on GitHub\n▫️ modders moved to local storage\n\nMy take: if one city eats 96 GB of VRAM, Vice City is truly massive.\n\n<blockquote>🔥 - what power\n👀 - waiting for PC version</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Kj-a7jtG_5JVPxDyWH6CBJM13JukktsAwk57bU_WZ3qdx57Ul6RaJMYWkPBRA_7wNEeIWRq8yFV8qDY7-lCMUuqerrTbUA8jipKOey3H8OayjfViumghAMEJ_zU2NK3px0yZXbnlSZCZyRAByxXjdt-ux80nI9gYhQaC3B9Rqek569BytC1P_aI327fi2v8XNYPJULlvp2ftGnKR1LT6C-RqweeLIgh-Qh1mtrTCxys7aiaFzNc8sYTtsMYx3UOpQiE70W9RYfUJVBw9V7IROndwgj8OPL8dexQXb-UAO9wNVXN1m7FBmAWR_Clq2y6vZvkLwom-qSfHJhmq-GgtOA"
+    ]
+   ],
+   "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🔥 240 FPS в GTA 6 на Linux-серверах",
+   "big": true
+  },
+  {
+   "id": "GTA6_6/1101",
+   "text": "👀 <b>GTA VI на ПК: 68 FPS на RTX 2070</b>\n\nПриватный GTAC V/VI хвалится <b>67-70 FPS</b> на <b>RTX 2070</b>, <b>i7-10700</b> и <b>32 ГБ ОЗУ</b>.\n\n▫️ Видеокарта: <b>80%</b>\n▫️ Процессор: <b>90%</b>\n▫️ Память: <b>50%</b>\n\nДоступ закрыт ради защиты от Take-Two/Rockstar. Правда или фейк?\n\nЦифры слишком ровные, чтобы не проверить.\n\n<blockquote>❤ - верю, что тру\n🤔 - звучит как фейк</blockquote>\n\n🇺🇸 👀 <b>GTA VI PC: 68 FPS on RTX 2070</b>\n\nPrivate GTAC V/VI claims <b>67-70 FPS</b> on <b>RTX 2070</b>, <b>i7-10700</b>, <b>32 GB RAM</b>.\n\n▫️ GPU: <b>80%</b>\n▫️ CPU: <b>90%</b>\n▫️ RAM: <b>50%</b>\n\nAccess is closed for safety from Take-Two/Rockstar. Real or fake?\n\nNumbers look too clean not to test.\n\n<blockquote>❤ - I believe it is real\n🤔 - sounds fake</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "video",
+     "https://cdn4.telesco.pe/file/6592b4cbf5.mp4?token=ENq0XRx4yvQ0JxLdmatxSv2mXNKMDOow_Re9i3VCN9BTAJt_hSk7QGYv4_HtSZIyeoyoxYG8-ctobnxHPbdZzRUOAvUks0A5fLRboUUjv2J7ax8QxjfWxCxclGw5FH4xWb3y8ureHZBgqdjr6fWoioMJDk4gxCIm0bquLfAaW2vjAa06Uz-6v3yBO5kl-HNfE1a8IzN0enwatHCv7PpEtBytEJGLChqC53JJVcD_r5_va02xkwX_hQe6glNNlDnxNngEH0C5852nF9VzWIyCXEdXTfWqgHB_EvUvc-pfaeAZBTllLXy8I1rsYg2wEtnt51ERnHx6yZvfxrd78dLCrC-15jqb6W_nZjz2xhnsCSjPRe5v_FSkW9eTPDeCMf66NJMsdagLRalIj8hG18mGGCDqTviDxXyQEBZ2cT5XXk98SDBKjuH8JoMB5uzVW3C00Iy_1vlJnjDAluAYK8VTlZdLDOytUNS5UhN423_IKP377hAZLqafy21ByE5LxtVGS_9gItNMsOCS0uB8_T3WKF4vNinjeEIl56lGWNhoN_v96t26GcywH1UKH0QqVt60Nx536wFolTS4uC2pSh4ULd4Bb0M9Cnr-tyduQ4vZW2RoT_eJBTvYF2TOGM9-wkUtvHgGShA0o8R9_nHOxkt3RaebK4j_uyuTxn9_IQ7PPCI"
+    ]
+   ],
+   "src": "👀\n68 FPS на RTX 2070 — приватный проект ПК-порта заявил о себе\nВладелец проекта GTAC V/VI похвастался впечатляющими результатами\n➖\n67-70 FPS на видеокарте\nRTX 2070\nи\ni7-10700\nс\n32 ГБ ОЗУ\n➖\nВидюха загружена на 80%\n➖\nПроцессор грузится почти до 90%\n➖\nОЗУ кушает только половину из 32 доступных\nАвтор заостряет внимание на том, что проект приватный ради безопасности и\nв целях защиты от рук Take-Two и Rockstar\nне открывают доступ к уже имеющимся наработкам\nТру или фейк?\n❤️\n- верю всем сердцем, что тру\n⚡️\n- слишком хорошо звучит, фейк\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "👀 GTA VI на ПК: 68 FPS на RTX 2070",
+   "big": false
   }
  ]
 }
