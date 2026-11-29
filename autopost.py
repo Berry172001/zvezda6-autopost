@@ -120,7 +120,9 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 
 def fmt_part(post, poll_emojis=None):
     post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
-    post = re.sub(r"🌴.*$", "", post, flags=re.S).strip()                             # чужая подпись
+    post = re.sub(r"
+\s*🌴[^
+]*(•|Навигатор|Шестая|GTA 6\s*$).*$", "", post, flags=re.S).strip()   # чужая подпись (не эмодзи заголовка)                             # чужая подпись
     post = post.replace("—", "-").replace("–", "-")                                 # без длинных тире
     for tag in ("b", "blockquote"):                                                   # незакрытые теги
         if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
@@ -169,6 +171,7 @@ def clean(post):
         en = post[m.end():].strip()
         post = post[:m.start()].strip()
     ru, ru_poll, emo = fmt_part(post)
+    if len(re.sub(r"<[^>]+>", "", ru)) < 60: return ""   # пустой пост — брак
     en_body, en_poll, _ = fmt_part(en, emo or None) if en else ("", "", [])
     if not ru_poll: en_poll = ""
     if len(en_body) < 40: en_body = en_poll = ""
@@ -286,6 +289,7 @@ def main():
         out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500], rules=RULES), key, good)
         if not out or out.strip().upper().startswith("SKIP") or len(out) < 80: log("пропуск:", p["id"]); continue
         text = clean(out)
+        if not text: log("пустой текст:", p["id"]); continue
         if len(text) > 1024: log("слишком длинно:", p["id"]); continue
         title = re.sub(r"<[^>]+>", "", text.splitlines()[0])[:120]
         log(f"\n=== {p['id']} [{model}] медиа {len(media)} → в очередь\n{text}\n")
