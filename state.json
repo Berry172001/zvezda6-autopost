@@ -198,6 +198,7 @@
   "ixbtgames/122095",
   "ixbtgames/122096",
   "ixbtgames/122097",
+  "ixbtgames/122098",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -431,6 +432,12 @@
    "title": "👀 68 FPS на RTX 2070: приватный порт GTA 6",
    "id": "GTA6_6/1101",
    "at": "2026-11-29T15:27+03:00"
+  },
+  {
+   "src": "⚡️\nНастройки, которые упростят вождение в GTA VI\n— игроки обнаружили несколько параметров камеры, благодаря которым управлять автомобилем становится гораздо комфортнее\nПереходим в настройки камеры и выставляем следующие значения:\n😀\nВысота камеры транспорта — на максимум\n😀\nЗадержка следования камеры за автомобилем — на 0, чтобы камера мгновенно реагировала на повороты\n😀\nЧастота активации кинематографической камеры при столкновениях — на минимум\n/ сохраняем и пользуемся\n😮‍💨\n/\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "🚗 Удобная езда в GTA 6: настройки камеры",
+   "id": "gta6deluxe/2502",
+   "at": "2026-11-29T15:42+03:00"
   }
  ],
  "queue": [
@@ -446,23 +453,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "gta6deluxe/2502",
-   "text": "🚗 <b>Удобная езда в GTA 6: настройки камеры</b>\n\nИгроки нашли настройки камеры, с которыми вести машину приятнее. Правлю три пункта:\n▫️ Высота камеры транспорта - на максимум\n▫️ Задержка следования камеры - на <b>0</b>\n▫️ Кинематографическая камера при столкновениях - на минимум\n\nСохраняю и катаюсь. Теперь мой поворот не отстаёт от руля.\n\n<blockquote>👍 - в настройки\n🔥 - и так норм</blockquote>\n\n🇺🇸 🚗 <b>Easy driving in GTA 6: camera settings</b>\n\nPlayers found camera options that make driving way smoother. I tweak three things:\n▫️ Vehicle camera height - to max\n▫️ Camera follow delay - to <b>0</b>\n▫️ Cinematic camera on crashes - to minimum\n\nI save and cruise. Now my turns don't lag.\n\n<blockquote>👍 - into settings\n🔥 - already fine</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/7bae3f87fc.mp4?token=p5PqJCB3V0ZWiRgaPIkSL8k66LXM7ojuJn7MM0KsNKuC6sIh-gP3j89CosU7IPS0tcJkiMW3vCqZOxbI-eEczCJxYNBxoFF2mrZnTl8PkOoXULDX0dAMMsAPG8sby_SdWjZ3zZZSIPlYOq9yT9GVd7ArBtfP2LyerB2I16A6y7qkfdQSHYcI3RmOLl3bEkE3B1nKDS8mnvqTInsvFWxtpp-Jre-_kPYYvgKd2eoWxeqZnkVMH_GqOh5i7r6DHHE9RKC6FujdDA8C4f3ym5OJpYMEP35CKYp6ni_OBdEAE0NYbBzbQCJiOFZGuLQpRmeo0ulZmsGGrKpLthv3f70cvg"
-    ],
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/7bae3f87fc.mp4?token=p5PqJCB3V0ZWiRgaPIkSL8k66LXM7ojuJn7MM0KsNKuC6sIh-gP3j89CosU7IPS0tcJkiMW3vCqZOxbI-eEczCJxYNBxoFF2mrZnTl8PkOoXULDX0dAMMsAPG8sby_SdWjZ3zZZSIPlYOq9yT9GVd7ArBtfP2LyerB2I16A6y7qkfdQSHYcI3RmOLl3bEkE3B1nKDS8mnvqTInsvFWxtpp-Jre-_kPYYvgKd2eoWxeqZnkVMH_GqOh5i7r6DHHE9RKC6FujdDA8C4f3ym5OJpYMEP35CKYp6ni_OBdEAE0NYbBzbQCJiOFZGuLQpRmeo0ulZmsGGrKpLthv3f70cvg"
-    ]
-   ],
-   "src": "⚡️\nНастройки, которые упростят вождение в GTA VI\n— игроки обнаружили несколько параметров камеры, благодаря которым управлять автомобилем становится гораздо комфортнее\nПереходим в настройки камеры и выставляем следующие значения:\n😀\nВысота камеры транспорта — на максимум\n😀\nЗадержка следования камеры за автомобилем — на 0, чтобы камера мгновенно реагировала на повороты\n😀\nЧастота активации кинематографической камеры при столкновениях — на минимум\n/ сохраняем и пользуемся\n😮‍💨\n/\n😀\nПодписаться\n|\nНаш чат\n😀",
-   "title": "🚗 Удобная езда в GTA 6: настройки камеры",
-   "big": false
   },
   {
    "id": "GTA6_6/1102",
@@ -488,6 +478,19 @@
    ],
    "src": "👏\nЛокализаторы\nGTA VI\nидеально справились с работой\n🎮\nИгры ПК",
    "title": "👏 Локализацию GTA 6 назвали идеальной",
+   "big": false
+  },
+  {
+   "id": "ixbtgames/122098",
+   "text": "🎬 <b>Криминальный Вайс-Сити на экране: 10 фильмов</b>\n\nGTA 6 покоряет игроков, а в кино уже собрали <b>10</b> фильмов и сериалов в духе игры.\n\nСолнечная Флорида, пальмы и тёмные делишки - атмосфера та же, только через экран.\n\nЯ после такого кино смотрю на соседей с подозрением.\n\n<blockquote>🤔 - Начну с сериалов\n🔥 - Только фильмы</blockquote>\n\n🇺🇸 🎬 <b>Criminal Vice City on screen: 10 films</b>\n\nGTA 6 conquers players, and cinema already has <b>10</b> films and series in the game's spirit.\n\nSunny Florida, palms, shady deals - same vibe, just through a screen.\n\nAfter such a movie I eye my neighbors with suspicion.\n\n<blockquote>🤔 - Series first\n🔥 - Only films</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/hWnNFdNIU5lHEFTM4uHeY3S5YkoxX0VSg3l0abjsQbue8mf4Felut1kROWYz5oI0mwNox2HNGP7E5rGVs4SiDDUP_d4hVfmNtTA-FTs0UO7HeMnZaVkl_z7gDbiy5gLiKDGi1Td4cFP47GgClnaAtsOxLFZ1n60uIXzGgHboF_kusj0ivMyArMkeDiLtqZZ9q31YsOfODZyTH8c-178qXoylPV7WZtflnWG6vY-H_Ga6F5e8zpIRnSBR99zqIiwiyeb2DFPSrTCYTIoTfw7aqel3AkRisLX_9j10ZZ5q_vYyi1Z5u2JpW5yFPr9SRFqB0FMF4sDM95tqZQI6HBiXTA.jpg"
+    ]
+   ],
+   "src": "Криминальный Вайс-Сити на экране: 10 фильмов и сериалов в духе GTA VI\nПока GTA VI покоряет игроков по всему миру, мы решили заглянуть в мир кино и собрали подборку фильмов и сериалов, которые позволят с головой погрузиться в атмосферу солнечной криминальной Флориды.",
+   "title": "🎬 Криминальный Вайс-Сити на экране: 10 фильмов",
    "big": false
   }
  ]
