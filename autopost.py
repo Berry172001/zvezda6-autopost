@@ -53,6 +53,10 @@ def scrape(ch):
             s = re.search(r"url\('([^']+)'\)", a.get("style", ""))
             if s: photos.append(s.group(1))
         big_video = bool(m.select(".message_video_play, .tgme_widget_message_video_player")) and not vids
+        if big_video and not photos:   # большое видео веб-версия не отдаёт — берём его обложку, чтобы новость не пропала
+            for th in m.select(".tgme_widget_message_video_thumb"):
+                s2 = re.search(r"url\('([^']+)'\)", th.get("style", ""))
+                if s2: photos.append(s2.group(1))
         out.append(dict(id=pid, ch=ch, date=tm["datetime"], text=text, videos=vids, photos=photos, big=big_video))
     return out
 
