@@ -120,9 +120,7 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 
 def fmt_part(post, poll_emojis=None):
     post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
-    post = re.sub(r"
-\s*🌴[^
-]*(•|Навигатор|Шестая|GTA 6\s*$).*$", "", post, flags=re.S).strip()   # чужая подпись (не эмодзи заголовка)                             # чужая подпись
+    post = re.sub(r"\n\s*🌴[^\n]*(•|Навигатор|Шестая|GTA 6\s*$).*$", "", "\n" + post, flags=re.S).strip()   # чужая подпись (не эмодзи заголовка)
     post = post.replace("—", "-").replace("–", "-")                                 # без длинных тире
     for tag in ("b", "blockquote"):                                                   # незакрытые теги
         if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
