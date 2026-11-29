@@ -98,11 +98,14 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 - Первая строка: один эмодзи + <b>заголовок</b> до 70 символов.
 - 1–3 коротких абзаца, ключевые цифры в <b>. Если есть перечисление — пункты со значком ▫️.
 - Одна строка своей шутки или мнения (без кринжа и мата).
-- В конце <blockquote> с двумя строками «эмодзи — вариант», эмодзи ТОЛЬКО из списка: {r}
+- В конце <blockquote> с двумя строками «эмодзи - вариант», эмодзи ТОЛЬКО из списка: {r}
 - Не упоминай другие каналы, «подписаться», чаты, ссылки, торренты и где скачать.
-- Абзацы разделяй пустой строкой. Пиши по-русски, до 500 символов, без хештегов.
-- После поста отдельной строкой напиши EN: и ниже коротко то же по-английски для иностранцев:
-  заголовок и 1–2 предложения, до 280 символов, без голосования и без тегов.
+- Абзацы разделяй пустой строкой. Пиши по-русски, до 420 символов, без хештегов.
+- Не используй длинные тире «—» и «–», только обычный дефис «-».
+- После поста отдельной строкой напиши EN: и ниже ТОТ ЖЕ пост на американском английском с ТЕМ ЖЕ оформлением:
+  эмодзи + <b>заголовок</b>, абзацы через пустую строку, пункты ▫️ если они есть, строка мнения,
+  и в конце <blockquote> с двумя строками голосования с ТЕМИ ЖЕ эмодзи, что в русском («эмодзи - variant»).
+  До 360 символов, без тегов-хештегов.
 Если новость — реклама, розыгрыш, не про игры GTA, или про обнажёнку/18+, ответь одним словом SKIP.
 Выведи только текст поста.
 
@@ -110,39 +113,51 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 {t}"""
 
 
+def fmt_part(post, poll_emojis=None):
+    post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
+    post = re.sub(r"🌴.*$", "", post, flags=re.S).strip()                             # чужая подпись
+    post = post.replace("—", "-").replace("–", "-")                                 # без длинных тире
+    for tag in ("b", "blockquote"):                                                   # незакрытые теги
+        if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
+    # голосование: 2 строки, эмодзи только разрешённые (в английском — те же, что в русском: реакции общие)
+    poll, emo = "", []
+    bq = re.search(r"<blockquote>(.*?)</blockquote>", post, re.S)
+    if bq:
+        lines = [l.strip() for l in bq.group(1).strip().splitlines() if l.strip()]
+        post = post.replace(bq.group(0), "").strip()
+        emo = [next((e for e in REACTIONS if l.replace("️", "").startswith(e.replace("️", ""))), None) for l in lines]
+        if len(lines) == 2 and all(emo):
+            if poll_emojis:
+                lines = [pe + l[len(e):] if e != pe else l for l, e, pe in zip(lines, emo, poll_emojis)]
+                emo = poll_emojis
+            poll = "<blockquote>" + "\n".join(lines) + "</blockquote>"
+        else: emo = []
+    # абзацы через пустую строку (пункты ▫️ подряд)
+    parts, buf = [], []
+    for ln in [l.strip() for l in post.splitlines() if l.strip()]:
+        if ln.startswith("▫") and buf and (buf[-1].startswith("▫") or buf[-1].endswith(":")): buf.append(ln); continue
+        if buf: parts.append("\n".join(buf))
+        buf = [ln]
+    if buf: parts.append("\n".join(buf))
+    return "\n\n".join(parts), poll, emo
+
+
 def clean(post):
     post = re.sub(r"```\w*", "", post).strip()
     en = ""
     m = re.search(r"(?im)^\s*(?:\*\*)?EN\s*:(?:\*\*)?\s*", post)
     if m:
-        en = re.sub(r"<[^>]+>", "", post[m.end():]).strip()
-        en = re.sub(r"🌴.*$", "", en, flags=re.S).strip()
+        en = post[m.end():].strip()
         post = post[:m.start()].strip()
-    post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
-    post = re.sub(r"🌴.*$", "", post, flags=re.S).strip()                             # чужая подпись
-    for tag in ("b", "blockquote"):                                                   # незакрытые теги
-        if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
-    # голосование: эмодзи только разрешённые
-    bq = re.search(r"<blockquote>(.*?)</blockquote>", post, re.S)
-    if bq:
-        lines = [l.strip() for l in bq.group(1).strip().splitlines() if l.strip()]
-        ok = all(any(l.replace("️", "").startswith(e) for e in REACTIONS) for l in lines)
-        if not ok or len(lines) != 2: post = post.replace(bq.group(0), "").strip()
-        else: post = post.replace(bq.group(0), "<blockquote>" + "\n".join(lines) + "</blockquote>")
-    # абзацы через пустую строку (пункты ▫️ подряд)
-    body, _, quote = post.partition("<blockquote>")
-    parts, buf = [], []
-    for ln in [l.strip() for l in body.splitlines() if l.strip()]:
-        if ln.startswith("▫") and buf and (buf[-1].startswith("▫") or buf[-1].endswith(":")): buf.append(ln); continue
-        if buf: parts.append("\n".join(buf))
-        buf = [ln]
-    if buf: parts.append("\n".join(buf))
-    ru = "\n\n".join(parts)
-    poll = ("<blockquote>" + quote).strip() if quote else ""
-    full = lambda e: "\n\n".join(x for x in (ru, e, poll, SIGN) if x)
-    en_block = f"<blockquote expandable>🇺🇸 {html.escape(en)}</blockquote>" if 40 < len(en) < 450 else ""
-    out = full(en_block)
-    return out if len(out) <= 1024 else full("")
+    ru, ru_poll, emo = fmt_part(post)
+    en_body, en_poll, _ = fmt_part(en, emo or None) if en else ("", "", [])
+    if not ru_poll: en_poll = ""
+    if len(en_body) < 40: en_body = en_poll = ""
+    if en_body: en_body = "🇺🇸 " + en_body
+    full = lambda *x: "\n\n".join(y for y in (ru, ru_poll) + x + (SIGN,) if y)
+    for out in (full(en_body, en_poll), full(en_body), full()):
+        if len(out) <= 1024: return out
+    return full()
 
 
 # ---------- публикация ----------
