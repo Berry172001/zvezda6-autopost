@@ -19,6 +19,7 @@
   "GTA6_6/1101",
   "GTA6_6/1102",
   "GTA6_6/1103",
+  "GTA6_6/1104",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -38,6 +39,7 @@
   "GTA6info/3031",
   "GTA6info/3032",
   "GTA6info/3033",
+  "GTA6info/3034",
   "cybers/40608",
   "cybers/40617",
   "cybers/40618",
@@ -83,6 +85,7 @@
   "gta6deluxe/2501",
   "gta6deluxe/2502",
   "gta6deluxe/2512",
+  "gta6deluxe/2521",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -98,6 +101,7 @@
   "gta6news/3351",
   "gta6news/3352",
   "gta6news/3357",
+  "gta6news/3358",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -242,6 +246,7 @@
   "mir_gta6/1074",
   "mir_gta6/1075",
   "mir_gta6/1076",
+  "mir_gta6/1077",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -497,6 +502,12 @@
    "title": "🔫 Rockstar: в GTA 6 не перепройти миссии",
    "id": "viceloot/137",
    "at": "2026-11-29T17:59+03:00"
+  },
+  {
+   "src": "Who else is still in Chapter 1 in GTA 6, exploring every inch of the first area between missions?\nWe didn’t wait a decade just to finish the game in one week, especially when the next Rockstar title is probably years away.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🏝️ Всё ещё торчу в первой главе",
+   "id": "gta6news/3358",
+   "at": "2026-11-29T18:14+03:00"
   }
  ],
  "queue": [
@@ -512,6 +523,36 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
+  },
+  {
+   "id": "GTA6_6/1104",
+   "text": "🐪 <b>Интро Vice City вернулось в GTA 6</b>\n\nЮтубер Bearly Regal воссоздал начальные титры GTA Vice City в GTA 6. Разница в <b>24 года</b>: от лоуполи до почти реализма.\n\nЯ бы включал такое интро перед каждой миссией.\n\n<blockquote>🔥 - хочу такое интро в игре\n🤔 - ностальгия не тронула</blockquote>\n\n🇺🇸 🐪 <b>Vice City intro returns in GTA 6</b>\n\nYouTuber Bearly Regal recreated the opening titles of GTA Vice City in GTA 6. The gap is <b>24 years</b>: from low-poly to near-realism.\n\nI'd play that intro before every mission.\n\n<blockquote>🔥 - I want that intro in the game\n🤔 - the nostalgia didn't hit</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/thyphL89Cgct246B2CkWBuLlU4pUNL7YqtQLlS55PQ9EokxNn82blTxTnf64EaWh83o-gdP6s6wm-LV46z0xQMGxZlDttekj4J2YC00vu_jvvdc7boHlbOyv6cEEXFbhOB9CaMLXVBElBMC2VOn2tVb7BgVBMHcxdK3QnJMxfmVXLkuwytLMypny_mmdcAvEW_u2OsMq44jejtMZfOlBUEmirVvP6d4SCYw_h6qb3-AB1LLelyZZCPvFVNBj8dU4WjrxKSuosMDUA7RNNlbNuAMKg-qjFICoOHnZnTKfUTIZmJ99kMWm6GUwEAwxUAfrgyBzLoPBTbcQpRE6rPMWCw"
+    ]
+   ],
+   "src": "🐪\nЛегендарное интро Вайс-Сити воссоздали в GTA 6\nЮтубер Bearly Regal \"освежил\" начальные титры из GTA Vice City в шестёрке\nРазница в 24 года\n— от лоуполи графики до близкой к реализму\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🐪 Интро Vice City вернулось в GTA 6",
+   "big": true
+  },
+  {
+   "id": "gta6deluxe/2521",
+   "text": "👨‍💻 <b>Русский разработчик 4 года делал GTA 6</b>\n\nДмитрий Шамриков из Екатеринбурга рассказал, что <b>4 года</b> работает над GTA VI.\n\nНачинал в Targem Games, уехал в Сербию, поработал в Ubisoft. В Rockstar его взяли старшим сетевым программистом - с <b>2022</b> года.\n\nМой вклад в GTA 6 - честно пройденные миссии и ни строчки кода.\n\n<blockquote>🔥 - Уважение, столько лет на одной игре\n🤯 - Из Екатеринбурга в Rockstar</blockquote>\n\n🇺🇸 👨‍💻 <b>A Russian dev spent 4 years on GTA 6</b>\n\nDmitry Shamrikov from Yekaterinburg says he has been on GTA VI for <b>4 years</b>.\n\nHe started at Targem Games, moved to Serbia, then Ubisoft. Rockstar hired him as senior network programmer in <b>2022</b>.\n\nMy GTA 6 contribution: finished missions, zero code.\n\n<blockquote>🔥 - Respect, so many years on one game\n🤯 - From Yekaterinburg to Rockstar</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/aKmZYqgciAmwyC3lreLaayhVf-co5SjJ0hayHAXfeUtzR22IENdCPGEPoGGEdB06MdpU5O2hEHxuikbeT15awH9iI6QvWMkm2JanHbP5llOaUEMgZlnBSAghPKUsaUJ4pCgsCEAmCfr_JUXqlmjB-fYQp_4EHtt5Ep5CGERmplB_d-u7nyoOGF5LhLGYqxAT6v2cLHflD93VYxo2J1frZJ94T3YsREnJ6kOg3uYpFtH94HxuJRcRnI_FjCc05oKCDN30vnf8hWOtiWVN1toobdM7WSNhrFCQS0phvJcpMfQYrwC9yidS4xNrC7NFIMUDE9o8ctWBrvV0nchfr_hVDQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/PMQ7Q-FHVatj6s9XhaTFPpK87egq0Eu7a64F5u3b68IX6nnSkrVJm6-CokV6BYSZM2R8hQqem9EhAX1orGOGbuKvGmjJ1ne2eSgn9wD-Zi_NiLBneW3QPBsA4VqehYtK2I7fyq-MWToBrKJ8Dgy8P62GJ2W24gigaK2H6bGhc8YNDnvgogJdFzL3awPYerlRHOe3w-yessCtU__E3v_5i70Iq4Ksr9nAuObulYrwT4iPsB62R1PT7ueq3y4Eo3cebKwAwfKXTeSNmeYhQrFpfUN0-X3i198w2uD85Fw0ZWLUhRn1Du_ocFolEDfsrkHKxYKbQGnTQ-AEXiqDpkGSNA.jpg"
+    ]
+   ],
+   "src": "🇷🇺\nВ создании GTA VI принимал участие парень из России —\nразработчик из Екатеринбурга рассказал, что уже 4 года работает над игрой\nДмитрий Шамриков\nначинал карьеру в российской студии Targem Games, затем переехал в Сербию и устроился в Ubisoft\nПозже его заметили в Rockstar и пригласили на должность\nстаршего сетевого программиста\n, где он с 2022 года занимается разработкой GTA VI\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "👨‍💻 Русский разработчик 4 года делал GTA 6",
+   "big": false
   }
  ]
 }
