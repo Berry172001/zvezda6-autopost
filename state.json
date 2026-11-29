@@ -49,6 +49,7 @@
   "cybers/40634",
   "cybers/40635",
   "cybers/40636",
+  "cybers/40637",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -438,6 +439,12 @@
    "title": "🚗 Удобная езда в GTA 6: настройки камеры",
    "id": "gta6deluxe/2502",
    "at": "2026-11-29T15:42+03:00"
+  },
+  {
+   "src": "⁉️\nGTA 6 портировали на ANDROID — китайцы удивили\nКто-то запостил на BiliBili видео с запуском GTA 6 на смартфоне:\n➖\nRedmagic 11 Pro\n➖\nЭмулятор Winlator\n➖\nПроцессор загружен на 100%\n➖\nОЗУ занято на 93%\nПроигрывается интро игры и загружается начальное меню — работает всё в ужасных 10 FPS,\nно сам факт того, что это возможно, впечатляет\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "📱 GTA 6 запустили на Android через Winlator",
+   "id": "GTA6_6/1102",
+   "at": "2026-11-29T15:57+03:00"
   }
  ],
  "queue": [
@@ -453,19 +460,6 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
-  },
-  {
-   "id": "GTA6_6/1102",
-   "text": "📱 <b>GTA 6 запустили на Android через Winlator</b>\n\nКитаец с BiliBili показал работу игры на Redmagic 11 Pro. Эмулятор Winlator тянет интро и меню.\n\n▫️ CPU загружен на <b>100%</b>\n▫️ ОЗУ занято на <b>93%</b>\n▫️ <b>10</b> FPS - ползет, но факт работает\n\nМой старый ноутбук бы завидовал такому оптимизатору.\n\n<blockquote>🤯 - Технологический прорыв\n🤣 - Смешной слайд-шоу</blockquote>\n\n🇺🇸 📱 <b>GTA 6 running on Android via Winlator</b>\n\nChinese user on BiliBili showed game running on Redmagic 11 Pro. Winlator emulator pulls intro and menu.\n\n▫️ CPU at <b>100%</b>\n▫️ RAM at <b>93%</b>\n▫️ <b>10</b> FPS - slideshow, but it works\n\nMy old laptop would envy this optimizer.\n\n<blockquote>🤯 - Tech breakthrough\n🤣 - Funny slideshow</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/7214d5bf28.mp4?token=ZmPszL0nIAAbozZcTSZX9Sx_8Yp6ryi79O-Yf1KVEVGdz7kF8OUEvuBanGLVmyUnGOviWBGM2VJq33VAurOWtUiUftwiue0h-p-QqY68F7ig_8dy1O8moJRo51sCpzas6-IWDCj7XFPwshYZ87RissI6dYdAkpZmxMiLdQMsxhSH5pRB4anXunH7gWGlt9hVg61YxlCUTAn9MMzg6CXRV56fV51gmcp7pzi6nmOzIcJrHrpbIFCXtkke1AEcpS8wEs_gRbAUz4MJxpoWvuw_MqRQPTcVeWgiA3VDxb7gtBGkFfQCG-WOWd1_5uZYGXZQ00to82H7z9FYTSZ-wF1lRQ"
-    ]
-   ],
-   "src": "⁉️\nGTA 6 портировали на ANDROID — китайцы удивили\nКто-то запостил на BiliBili видео с запуском GTA 6 на смартфоне:\n➖\nRedmagic 11 Pro\n➖\nЭмулятор Winlator\n➖\nПроцессор загружен на 100%\n➖\nОЗУ занято на 93%\nПроигрывается интро игры и загружается начальное меню — работает всё в ужасных 10 FPS,\nно сам факт того, что это возможно, впечатляет\n🌴\nGTA 6\n•\nНавигатор",
-   "title": "📱 GTA 6 запустили на Android через Winlator",
-   "big": false
   },
   {
    "id": "igry_na_pk_onlayn/23565",
