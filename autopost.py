@@ -15,8 +15,8 @@ SOURCES = ["cybers", "GTA6_6", "gta6deluxe", "viceloot", "igry_na_pk_onlayn", "m
 MODELS = ["baidu/ernie-5.5-flash-preview:free", "particle-ai/particle-1:free", "nvidia/nemotron-3-ultra-550b-a55b:free",
           "google/gemma-4-31b-it:free", "google/gemma-4-26b-a4b-it:free", "openrouter/free",
           "nvidia/nemotron-3.5-super-vl:free", "recursive/flint-v1.0:free"]
-PER_RUN = int(os.environ.get("PER_RUN", 2))   # за один запуск не больше — остальное ждёт следующего часа
-MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 6))   # старее — не берём (страховка от завалов)
+PER_RUN = int(os.environ.get("PER_RUN", 1))   # публикаций за запуск; остальное — в очередь (state.queue)
+MAX_AGE_H = float(os.environ.get("MAX_AGE_H", 72))   # старее — не берём (страховка от завалов)
 REACTIONS = "❤ 👍 👎 🔥 😁 🤔 🤯 😱 🤬 👌 🤣 🤨 😭 👀 🗿 😡".split()
 SIGN = ('🌴 <a href="https://t.me/zvezda6_gta">Шестая Звезда</a> • '
         '<a href="https://www.youtube.com/@6zvezda6">YouTube</a> • '
@@ -194,9 +194,9 @@ def main():
     new_ok = new
     key = os.environ["OPENROUTER_KEY"]
     done = 0
-    order = sorted(new_ok, key=lambda p: (SOURCES.index(p["ch"]), p["date"]))
+    order = sorted(new_ok, key=lambda p: p["date"])
+    queue = st.setdefault("queue", [])
     for p in order:
-        if done >= PER_RUN and not DRY: log("  в очередь:", p["id"]); continue
         seen.add(p["id"])
         age = (now - datetime.datetime.fromisoformat(p["date"])).total_seconds() / 3600
         t = p["text"]
@@ -205,7 +205,7 @@ def main():
         media = [("video", u) for u in p["videos"]] or [("photo", u) for u in p["photos"]]
         if not why and not media: why = "без медиа" + (" (видео большое)" if p["big"] else "")
         if why: log("  мимо", p["id"], "—", why); continue
-        recent = st["posted"][-60:]
+        recent = st["posted"][-60:] + [dict(src=q["src"], title=q["title"]) for q in queue]
         if is_dup(t, recent, key): log("дубль:", p["id"]); continue
         good = lambda o: o.strip().upper().startswith("SKIP") or (
             "<b>" in o and "вариант" not in o.lower() and similar(o, t) < 0.75 and 80 < len(o) < 1400)
@@ -214,15 +214,17 @@ def main():
         text = clean(out)
         if len(text) > 1024: log("слишком длинно:", p["id"]); continue
         title = re.sub(r"<[^>]+>", "", text.splitlines()[0])[:120]
-        log(f"\n=== {p['id']} [{model}] медиа {len(media)}\n{text}\n")
-        if DRY: done += 1; continue
-        r = publish(text, media)
+        log(f"\n=== {p['id']} [{model}] медиа {len(media)} → в очередь\n{text}\n")
+        queue.append(dict(id=p["id"], text=text, media=media, src=t[:600], title=title))
+    log(f"в очереди: {len(queue)}")
+    while queue and done < PER_RUN and not DRY:
+        q = queue.pop(0)
+        r = publish(q["text"], [tuple(m) for m in q["media"]])
         if r and r.get("ok"):
             done += 1
-            st["posted"].append(dict(src=t[:600], title=title, id=p["id"], at=now.isoformat(timespec="minutes")))
-            log("опубликовано")
-        else: log("ошибка публикации:", r and r.get("description"))
-        time.sleep(3)
+            st["posted"].append(dict(src=q["src"], title=q["title"], id=q["id"], at=now.isoformat(timespec="minutes")))
+            log("опубликовано", q["id"])
+        else: log("ошибка публикации:", q["id"], r and r.get("description"))
     if not DRY:
         st["seen"] = sorted(seen)[-3000:]; st["posted"] = st["posted"][-300:]
         json.dump(st, open(STATE, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
