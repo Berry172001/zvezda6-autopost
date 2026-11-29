@@ -77,6 +77,8 @@
   "gta6news/3347",
   "gta6news/3348",
   "gta6news/3350",
+  "gta6news/3351",
+  "gta6news/3352",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -135,6 +137,13 @@
   "ixbtgames/122061",
   "ixbtgames/122062",
   "ixbtgames/122063",
+  "ixbtgames/122064",
+  "ixbtgames/122065",
+  "ixbtgames/122066",
+  "ixbtgames/122067",
+  "ixbtgames/122068",
+  "ixbtgames/122069",
+  "ixbtgames/122070",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -165,6 +174,7 @@
   "mir_gta6/1060",
   "mir_gta6/1061",
   "mir_gta6/1062",
+  "mir_gta6/1063",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -234,6 +244,48 @@
    "title": "🔥 30 FPS в GTA VI — лимит, а не потолок",
    "id": "cybers/40618",
    "at": "2026-11-28T23:59+03:00"
+  },
+  {
+   "src": "GTA 6 criminal profile system in a nutshell.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🚨 Криминальный профиль в GTA 6: как это устроено",
+   "id": "gta6news/3351",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "Sabii Garcia, the real model Rockstar hired for GTA 6’s iconic cover girl posing in front of a mural featuring her character in New York.\n(\nhttps://www.instagram.com/p/DgNnu6hCemu/\n)\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "😱 Модель из обложки GTA 6 появилась у мурала в Нью-Йорке",
+   "id": "gta6news/3352",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "«Консоль сгорит»: на модифицированной PS5 Pro запустили GTA VI с частотой до 120 FPS\nМоддер не побоялся экспериментировать.",
+   "title": "🔥 Моддер разогнал GTA VI до 120 FPS на PS5 Pro",
+   "id": "ixbtgames/122064",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "Похоже, Мэнди из GTA VI добилась от Джейсона «прочистки труб» — как минимум один раз\nИгроки строят теории по поводу совместного прошлого персонажей.",
+   "title": "🤔 Мэнди и Джейсон: теории о прошлом",
+   "id": "ixbtgames/122066",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "В сети раскритиковали мужчину, который играет в GTA VI, пока беременная жена готовится к родам — но не всё так однозначно\nНе все оценили поведение мужчины.",
+   "title": "🎮 Геймера осудили за GTA VI в день родов",
+   "id": "ixbtgames/122067",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "Rockstar обвинили в ухудшении графики GTA VI ради повышения производительности — к спору присоединился эксперт\nИгроки сравнивают локации и ищут различия в графике.",
+   "title": "🎮 Rockstar обвиняют в «порезанной» графике GTA VI",
+   "id": "ixbtgames/122069",
+   "at": "2026-11-29T05:59+03:00"
+  },
+  {
+   "src": "GTA VI на ПК разогнали до 180 FPS с помощью технологий NVIDIA\nРазработчики не добавили этот режим на старте.",
+   "title": "🔥 GTA VI на ПК довели до 180 FPS",
+   "id": "ixbtgames/122070",
+   "at": "2026-11-29T05:59+03:00"
   }
  ]
 }
