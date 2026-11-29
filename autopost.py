@@ -279,9 +279,13 @@ def main():
         title = re.sub(r"<[^>]+>", "", text.splitlines()[0])[:120]
         log(f"\n=== {p['id']} [{model}] медиа {len(media)} → в очередь\n{text}\n")
         queue.append(dict(id=p["id"], text=text, media=media, src=t[:600], title=title, big=bool(p["big"])))
-    log(f"в очереди: {len(queue)}")
-    while queue and done < PER_RUN and not DRY:
-        q = queue.pop(0)
+    log(f"в очереди: {len(queue)}, из них ждут видео: {sum(1 for x in queue if x.get('big'))}")
+    has_user = bool(os.environ.get("TG_SESSION"))
+    while done < PER_RUN and not DRY:
+        # пост с большим видео ждёт, пока подключён аккаунт Telegram (не выходит с обложкой)
+        i = next((k for k, x in enumerate(queue) if has_user or not x.get("big")), None)
+        if i is None: break
+        q = queue.pop(i)
         media = [tuple(m) for m in q["media"]]
         if q.get("big"):
             vids = user_videos(q["id"])
