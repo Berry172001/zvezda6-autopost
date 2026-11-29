@@ -18,6 +18,7 @@
   "GTA6_6/1099",
   "GTA6_6/1101",
   "GTA6_6/1102",
+  "GTA6_6/1103",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -50,6 +51,7 @@
   "cybers/40635",
   "cybers/40636",
   "cybers/40637",
+  "cybers/40638",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -95,6 +97,7 @@
   "gta6news/3350",
   "gta6news/3351",
   "gta6news/3352",
+  "gta6news/3357",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -237,6 +240,7 @@
   "mir_gta6/1065",
   "mir_gta6/1074",
   "mir_gta6/1075",
+  "mir_gta6/1076",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -467,6 +471,12 @@
    "title": "🚗 Новая пачка тачек из GTA 6",
    "id": "gta6deluxe/2512",
    "at": "2026-11-29T16:43+03:00"
+  },
+  {
+   "src": "😳\nДЛЯ GTA 6 ПОЯВИЛИСЬ ПЕРВЫЕ ЧИТ КОДЫ\nПочувствуй себя богатым\n🤑\nА лучше сразу всемогущим..\nЧит лист тут в закрепе\n👈\nЕще там много интересненького контента",
+   "title": "🤑 В GTA 6 появились первые чит-коды",
+   "id": "mir_gta6/1076",
+   "at": "2026-11-29T17:13+03:00"
   }
  ],
  "queue": [
@@ -482,6 +492,32 @@
    "src": "❤️‍🔥\n240 FPS с DLSS в GTA 6\nТаких результатов добились с помощью Linux серверов с видеокартами\nBlackwell с 96 ГБ видеопамяти\nПроизошло это в связи с массовыми блокировками GitHub репозиториев ПК-портов — энтузиасты просто ушли в локальные хранилища\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🔥 240 FPS в GTA 6 через DLSS",
    "big": true
+  },
+  {
+   "id": "gta6news/3357",
+   "text": "📱 <b>Телефон в GTA 6 подстраивает яркость</b>\n\nВ GTA 6 экран внутриигрового телефона реагирует на освещение вокруг. Яркость меняется сама, без ручной настройки.\n\nМой палец наконец отдыхает от ползунка яркости.\n\n<blockquote>🤯 - вау, реалистично\n👌 - красивая деталь</blockquote>\n\n🇺🇸 📱 <b>Phone in GTA 6 adjusts brightness</b>\n\nThe in-game phone screen in GTA 6 reacts to the light around it. Brightness changes on its own, no manual tweaks.\n\nMy thumb finally gets a break from the brightness slider.\n\n<blockquote>🤯 - wow, so real\n👌 - nice detail</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/L52qmHCu7LhHuHIIdayMn_c9Vj6DKigou9PKovDvOPiqNcDiYZSM7mwHkXJaHfUqQFRb5jQE7FALOfB63aib75kxrjjq6bVu1eYC2-3rha1oPTQDaTO7_QLatP9zhlv6nwCAtit9SX6-hLXIn6kXzOod2m0LjwqImK4vpEgs9KjYmFmWHrb78TEypbqWiftf4k0xmPT2TxeKtutj3XGEM5ZGcs8RS2u-XnLhQA0pmy2eI0u6A4wW8jazP9gJxju1nWP2NhVGZbg_j8CGM_whjIi0vVGNNt4PrSgeHRoFDjHahnh_2_p2gdn8c4wbDKmoiRm3Buk1IPvYFVLdHwncGg.jpg"
+    ]
+   ],
+   "src": "In GTA 6, the in-game phone actually features auto-brightness that dynamically adjusts screen brightness based on the surrounding lighting.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "📱 Телефон в GTA 6 подстраивает яркость",
+   "big": false
+  },
+  {
+   "id": "GTA6_6/1103",
+   "text": "🧠 <b>ПК-порты GTA 6 застряли на памяти</b>\n\nНеофициальные ПК-порты GTA 6 упираются в разную память: на консолях она общая для CPU и GPU, а на ПК RAM и VRAM разделены.\n\nМост памяти в портах тратит <b>100 мс</b> на кадр, поэтому даже мощные ПК не дают стабильные <b>30 FPS</b>.\n\nЯ смотрю на эти 100 мс и понимаю: мой ПК не слабый, просто вредный.\n\n<blockquote>🤔 - Обход найдут\n🔥 - Так и останется костыль</blockquote>\n\n🇺🇸 🧠 <b>GTA 6 PC ports hit memory wall</b>\n\nUnofficial PC ports struggle: consoles use shared CPU/GPU memory, PCs split RAM and VRAM.\n\nTheir memory bridge burns <b>100 ms</b> per frame, so even strong PCs can't hold <b>30 FPS</b>.\n\nI see 100 ms and think my PC is just petty.\n\n<blockquote>🤔 - Workaround found\n🔥 - Stays a crutch</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/LSag8EPYy5IMJ-pxH-bzzHzgKBIAKqTDASqXaDM5Iz2SA1jYTW8BPHd-G6_cJACQN63BEPhNRvvNB4CPuGJWaYaSG41dNGAqr7KhSfPiZP4W9lhzRJSpL_wg3xWW0y2t-aMEPdjdhtNQ7o-ItrKWx5SA-ISzcZSfWOZmw94vh2Z2dgggWISMNR436HygwABculBbTEEbfdPM1M4Z5_Ld8USd15yTZPML1vAHFwvy2QmEIWDj-YLWekmtiNn3T90cKQh2gctjH518imCJ1hREFPLSJVxB_k45nKCGO0WMNjsL7_CITDJTmk7ki9II0IPqKRruu5OtbeSVU0bbSoMPYg.jpg"
+    ]
+   ],
+   "src": "❗️\nПК-порты упёрлись в стену\n— унифицированная память стала главной проблемой\n❇️\nНеофициальные ПК-порты GTA 6 не могут преодолеть архитектурную стену — на консолях\nединая память\nу CPU и GPU\n➖\nНа ПК память раздельная — RAM и VRAM\n➖\nЭта принципиальная разница в использовании памяти не даёт портам работать на, казалось бы, мощном железе даже в стабильные 30 FPS\n➖\nПо сути \"костыль\" в виде моста памяти в этих портах\nтратит 100 мс на кадр\n— это невероятно много\n❇️\nПока не найдется способ обойти эту стену, нормальной производительности даже на мощных компах ждать не стоит\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🧠 ПК-порты GTA 6 застряли на памяти",
+   "big": false
   }
  ]
 }
