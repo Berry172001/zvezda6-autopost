@@ -73,6 +73,7 @@
   "cybers/40652",
   "cybers/40653",
   "cybers/40655",
+  "cybers/40656",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -124,6 +125,7 @@
   "gta6deluxe/2527",
   "gta6deluxe/2530",
   "gta6deluxe/2531",
+  "gta6deluxe/2532",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -217,6 +219,7 @@
   "igry_na_pk_onlayn/23577",
   "igry_na_pk_onlayn/23578",
   "igry_na_pk_onlayn/23579",
+  "igry_na_pk_onlayn/23580",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -331,6 +334,8 @@
   "ixbtgames/122155",
   "ixbtgames/122156",
   "ixbtgames/122157",
+  "ixbtgames/122158",
+  "ixbtgames/122159",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -398,6 +403,7 @@
   "vgtimes/95073",
   "vgtimes/95074",
   "vgtimes/95075",
+  "vgtimes/95077",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -816,6 +822,12 @@
    "title": "🔧 В GTA 6 убрали баг с видом от первого лица",
    "id": "gta6news/3369",
    "at": "2026-11-30T16:14+03:00"
+  },
+  {
+   "src": "⚙️\nВышел новый патч с фиксами багов и глитчей\n❇️\nГлавные изменения:\n➖\nИсправили глитч для камеры от 1 лица\n➖\nИсправили погодные условия и длительность циклов погоды\n➖\nИсправлена возможность разблокировки частоты кадров на XBOX\n➖\nИсправлены некоторые вылеты и просадки\n➖\nИсправлены софтлоки и застревания в продвижении по сюжету\n🔸\nПолный патчноут на\nофициальной страничке\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "⚙️ Вышел новый патч с фиксами багов и глитчей",
+   "id": "GTA6_6/1111",
+   "at": "2026-11-30T16:29+03:00"
   }
  ],
  "queue": [
@@ -859,16 +871,36 @@
    "big": true
   },
   {
-   "id": "GTA6_6/1111",
-   "text": "⚙️ <b>Вышел новый патч с фиксами багов и глитчей</b>\n\nГлавные изменения:\n▫️ Исправили глитч с камерой от первого лица\n▫️ Исправили погодные условия и длительность циклов погоды\n▫️ Исправили возможность разблокировки частоты кадров на Xbox\n▫️ Исправили некоторые вылеты и просадки\n▫️ Исправили софтлоки и застревания в продвижении по сюжету\n\nПолный патчноут на официальной страничке.\n\n<blockquote>❤ - фикс камеры от первого лица\n🔥 - погода и циклы</blockquote>\n\n🇺🇸 ⚙️ <b>A new patch with bug and glitch fixes is out</b>\n\nMain changes:\n▫️ Fixed a first-person camera glitch\n▫️ Fixed weather conditions and weather cycle duration\n▫️ Fixed the ability to unlock frame rate on Xbox\n▫️ Fixed some crashes and frame drops\n▫️ Fixed softlocks and getting stuck in story progression\n\nFull patch notes on the official page.\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "id": "gta6deluxe/2532",
+   "text": "🔫 <b>Для GTA VI нашли имбовое приложение - закроет игру на 100%</b>\n\nЧто внутри:\n▫️ Интерактивная карта с <b>1000+</b> отметок: секретные локации, коллекционные предметы, убежища и другие интересные места\n▫️ Возможность отмечать уже найденные предметы и отслеживать прогресс\n▫️ Полный гайд по сюжетным заданиям\n▫️ Список всех достижений с подсказками по получению платины\n▫️ Все чит-коды и условия их разблокировки\n\n<blockquote>👍 - Буду пользоваться\n👎 - Пройду без подсказок</blockquote>\n\n🇺🇸 🔫 <b>For GTA VI found an OP app that'll 100% the game</b>\n\nWhat's inside:\n▫️ Interactive map with <b>1000+</b> markers: secret spots, collectibles, safehouses and more\n▫️ Mark items you've already found and track progress\n▫️ Full guide to story missions\n▫️ List of all achievements with tips for getting platinum\n▫️ All cheat codes and how to unlock them\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
    "media": [
     [
      "photo",
-     "https://cdn4.telesco.pe/file/OTBKPyyK_MlzmvhfikIhGcb4jdWfrult752N0Ft7pWKbp73SiU3B33Ke5BoIkUaHzirYA-na8WPwyjV1ejWU5NvEDc4LWX9fJyZYQbrF442bsCrE3nr8TtI3VEWPQBn4AZYGIf6doHY7VzbfTC6mAoo5eFFM_XWc00N-DIuvtzAAYBYnQt7Ju8panPM05Rp7BvMyGJswkoOBpYJX6JDyRmDEsEVfkvLuHerkHU50AGUPPywoXCZbV9yPY168CRTusgnTZ3mEZcLFE4-XljqOEy-Aj7n2r6dHRTGHEbqNT8PYZfhYH6V9CBBts0yrNZbGHtg1XJdvvxZKxyJfAik-OQ.jpg"
+     "https://cdn4.telesco.pe/file/nvIstb1Qn9Qi3fe4Xdd630GMeC0rUM7PrqNUTvb3-dZcst6boefgKE3jwCde3HbcbWviZg1rNFyE1r89kJN1UKhawUZhdf9LQv1hu-wLzCmuh5N2pzMzYnRUShYVvO8udg43UsG9DYgxl8GMqkrT53pbWTbz-TqO0lDE4Pa6fjjNMz3DLdUSeoKmfGCtABS83hmpzzztWnqmkO8yHsGKJ-M5kT2fhaky3iwofqbj-hxdHWhRaIpVSqIu52xKu0b7coGf0Pb_j2YgewMBUZd3lKf9jZ5lfSnVKgIWWRirA202XfKER0XMoZtfJeVA3zpvjDJQqgR2schFYOGvDoBmyw.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/LZwiQVrVyrVLVQ6ToTrrvPAABkwLAVJGgvTH5Hzr7U5bmTRMnX-DCgA_eKjz0qxvmH1eT7X0sxdj7IY9G7sXsNyyyGyTc_0DiLpv7NVbEXHuAGZ3GoIF-wseRzRbX0cgczPGJa1MHzhuVzbXHB2AaDds3_wkBMAHYaDmd7akhGrwOV1UT2XzsCMLb2oqxn-AOCvjhMxSFJ4R47zjWmWuKHtskPheL9-vlOyiWbkWoQfMpACUsquDdHUHyUW3XnvvTFDs3bluS9h2xT-mwkBosD7h1N-y9CdhIn3AfnmzFpNDvU3TGfgJG8odbOqZVEaivbFDbLBqpJE2ZvhuMc9fjA.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/SbXWQDWWxTsFxsGN9gZCGAlk7thhrxsMSBe39h6T5EADQ9z5fQNAlmL-JWXJ8IGAz-Y2u_VPt82RmaRQ1XXtTV_9JM1NCu9aMDImrUmYc2WYZqtbwY6jE4dwsiRsGdTDrY916GLjwAYRen557BYBRacX3fgjvZH4YhBGM0Iojht1xjB3aQn7LWyhp0Ars2peZ6PjL5rg5a8GS8X4Xg5Q3op1v_ECUgxc7iieFNnZZEOAliuavWf8gpKGf7mFJXnTlJBUhYEqEKGGkivJ4UVtIsGcQjBghQK8zx-btIGXAKO_upGoyiYFMQiBAUYzyU5TERDdaGgfaDPq3K4iQnVkRw.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Dc5hWLzCljAmr2pte2zPv5UDL7RVq3IFX0J_zEyLnksicLvC03n8CcCwnC3d6POlc53gR_PNXbptfJgxYZcLIv-EKpe1AOQrLayShHBIiGhi8OawBKZnBVqq3UN2dY-qNFTQRbTTLRSOpWMmh0fhgFxHuZtbryCd3y3W8O1PmZcjuYXRyvhJm0nowLZ6n4tK3iD7Wss20X4vZRc66nv164Ow76sQd9Tt5rOieMJT4_9rdhGVW669Cieh-VEG2uOQgxCYfDHnz6CFnDvBnk202aPdD-YZ2dbmQ6AObcjVMF7q3m_8qZCUDHShgeesRcl6Brs3Z_O_n1FWVHCNjesE-Q.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/l1FLhB1JvmDAvq67ar-N1sH7Wh8K_BTlAzVDDAg4MwtZ2t4UiOhNHgua4_ePT5oQXcOVGubaazaTdpZPimVbh83wJv7wcd0EDwodVMsb5HsYpiTZsEDPQOMqdcT3Kv6BoOLJCsZaxKANuXOaiJ4aYAEU9GdvUlW_sHeY-JgQe29nsiXtpHC3rSJZVcIQFGcGzEzfFqnuheRLSQLUiPKBqcH3e3jVDYIBVJFu0RQj76-EPkfAvkPzC_fbGxwlxludlAt1XHvLN1-iTix1pEaTVP2iWfmg2mgEnCDQfasOG0p5D4_Xt5vAgKn6pVSWtd-WTzaL3gefWMS3sNY0q58K-A.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Di1ndrFbBxpPx1FtQX9XhgCKYGLS73kzEk7SNnCn5bxr560caMq7YrKIPuWQBbu7OT-3p1jdyjHAiwKSDOqa3XWlT0mF-ImBigCTGejLpawY4AU3NpktzwBL1ZkVWG9HJhH_w4cyVKo7R9mgMpF6J6ILphYjE-AWx2uB1zpTHo0ZBe6L1kzYIFtpoKCFaq-ToMn4eDahGH83AT18dgjSZBe9QTBq9Ps_IPzMJNkHL9rK_u5Io3ab8GkNlxdv0rwwy78w_C6FdEIzGifSbazdgVMfujFWCMxJKVAhdupwCcsd3CD-TnBGamPAiHhLP8fbOC98Oaw-E42GwRkWpOjL4w.jpg"
     ]
    ],
-   "src": "⚙️\nВышел новый патч с фиксами багов и глитчей\n❇️\nГлавные изменения:\n➖\nИсправили глитч для камеры от 1 лица\n➖\nИсправили погодные условия и длительность циклов погоды\n➖\nИсправлена возможность разблокировки частоты кадров на XBOX\n➖\nИсправлены некоторые вылеты и просадки\n➖\nИсправлены софтлоки и застревания в продвижении по сюжету\n🔸\nПолный патчноут на\nофициальной страничке\n🌴\nGTA 6\n•\nНавигатор",
-   "title": "⚙️ Вышел новый патч с фиксами багов и глитчей",
+   "src": "🔫\nДля GTA VI нашли имбовое приложение, которое поможет закрыть игру на 100%\n— GTA 6 Life\nЧто внутри:\n😀\nИнтерактивная карта с 1000+ отметок: секретные локации, коллекционные предметы, убежища и другие интересные места\n😀\nВозможность отмечать уже найденные предметы и отслеживать прогресс\n😀\nПолный гайд по сюжетным заданиям\n😀\nСписок всех достижений с подсказками по получению платины\n😀\nВсе чит-коды и условия их разблокировки\nСкачать можно\nтут\n(андроид) или\nздесь\n(iOS)\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "🔫 Для GTA VI нашли имбовое приложение - закроет игру на 100%",
    "big": false
   }
  ]
