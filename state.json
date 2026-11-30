@@ -25,6 +25,7 @@
   "GTA6_6/1107",
   "GTA6_6/1109",
   "GTA6_6/1110",
+  "GTA6_6/1111",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -144,6 +145,7 @@
   "gta6news/3362",
   "gta6news/3367",
   "gta6news/3368",
+  "gta6news/3369",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -808,6 +810,12 @@
    "title": "🎮 «Это же игра»: девушки раскритиковали стримера GTA VI",
    "id": "ixbtgames/122154",
    "at": "2026-11-30T14:58+03:00"
+  },
+  {
+   "src": "Rockstar has removed a glitch that would let you play in first-person in the new GTA 6 update.\nAdditionally, the weather issues have finally been fixed this time, and users are noticing more rain and weather changes.\nAn exploit to run the game at an unlocked frame rate on Xbox has also been fixed.\nThe update is gradually rolling out over the next 3 hours on PS5 (1.1GB) and is out on Xbox (2.3GB).\n(Full patch notes:\nhttps://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s\n)\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🔧 В GTA 6 убрали баг с видом от первого лица",
+   "id": "gta6news/3369",
+   "at": "2026-11-30T16:14+03:00"
   }
  ],
  "queue": [
@@ -849,6 +857,19 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
+  },
+  {
+   "id": "GTA6_6/1111",
+   "text": "⚙️ <b>Вышел новый патч с фиксами багов и глитчей</b>\n\nГлавные изменения:\n▫️ Исправили глитч с камерой от первого лица\n▫️ Исправили погодные условия и длительность циклов погоды\n▫️ Исправили возможность разблокировки частоты кадров на Xbox\n▫️ Исправили некоторые вылеты и просадки\n▫️ Исправили софтлоки и застревания в продвижении по сюжету\n\nПолный патчноут на официальной страничке.\n\n<blockquote>❤ - фикс камеры от первого лица\n🔥 - погода и циклы</blockquote>\n\n🇺🇸 ⚙️ <b>A new patch with bug and glitch fixes is out</b>\n\nMain changes:\n▫️ Fixed a first-person camera glitch\n▫️ Fixed weather conditions and weather cycle duration\n▫️ Fixed the ability to unlock frame rate on Xbox\n▫️ Fixed some crashes and frame drops\n▫️ Fixed softlocks and getting stuck in story progression\n\nFull patch notes on the official page.\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/OTBKPyyK_MlzmvhfikIhGcb4jdWfrult752N0Ft7pWKbp73SiU3B33Ke5BoIkUaHzirYA-na8WPwyjV1ejWU5NvEDc4LWX9fJyZYQbrF442bsCrE3nr8TtI3VEWPQBn4AZYGIf6doHY7VzbfTC6mAoo5eFFM_XWc00N-DIuvtzAAYBYnQt7Ju8panPM05Rp7BvMyGJswkoOBpYJX6JDyRmDEsEVfkvLuHerkHU50AGUPPywoXCZbV9yPY168CRTusgnTZ3mEZcLFE4-XljqOEy-Aj7n2r6dHRTGHEbqNT8PYZfhYH6V9CBBts0yrNZbGHtg1XJdvvxZKxyJfAik-OQ.jpg"
+    ]
+   ],
+   "src": "⚙️\nВышел новый патч с фиксами багов и глитчей\n❇️\nГлавные изменения:\n➖\nИсправили глитч для камеры от 1 лица\n➖\nИсправили погодные условия и длительность циклов погоды\n➖\nИсправлена возможность разблокировки частоты кадров на XBOX\n➖\nИсправлены некоторые вылеты и просадки\n➖\nИсправлены софтлоки и застревания в продвижении по сюжету\n🔸\nПолный патчноут на\nофициальной страничке\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "⚙️ Вышел новый патч с фиксами багов и глитчей",
+   "big": false
   }
  ]
 }
