@@ -120,6 +120,7 @@
   "dtfru/71578",
   "dtfru/71579",
   "dtfru/71580",
+  "dtfru/71581",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -198,6 +199,7 @@
   "igromania/87626",
   "igromania/87627",
   "igromania/87628",
+  "igromania/87629",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -375,6 +377,8 @@
   "ixbtgames/122173",
   "ixbtgames/122174",
   "ixbtgames/122175",
+  "ixbtgames/122176",
+  "ixbtgames/122177",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -451,6 +455,7 @@
   "vgtimes/95078",
   "vgtimes/95088",
   "vgtimes/95090",
+  "vgtimes/95097",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -912,6 +917,12 @@
    "title": "🤯 Новости недели",
    "id": "ixbtgames/122173",
    "at": "2026-11-30T20:17+03:00"
+  },
+  {
+   "src": "After completing chapter 1 in GTA 6, can confidently say this is the greatest game ever made.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🎮 Первая глава GTA 6 пройдена",
+   "id": "gta6news/3372",
+   "at": "2026-11-30T20:32+03:00"
   }
  ],
  "queue": [
@@ -953,27 +964,6 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
-  },
-  {
-   "id": "gta6news/3372",
-   "text": "🎮 <b>Первая глава GTA 6 пройдена</b>\n\nИгрок прошёл первую главу GTA 6 и уверенно заявляет: это величайшая игра из всех, что когда-либо создавали.\n\n<blockquote>🔥 - Согласен, величайшая игра\n🤔 - Рано делать выводы</blockquote>\n\n🇺🇸 🎮 <b>Finished the first chapter of GTA 6</b>\n\nI finished the first chapter of GTA 6 and can confidently say this is the greatest game ever made.\n\n<blockquote>🔥 - Agreed, greatest game ever\n🤔 - Too early to tell</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/fUqK68JuziA62xd7ta3ktJBNMAVxOfGLYSckGs5KCpFqY0ocG58EHcrn2BxhoYrdIbSXzNXKcfgX8gb4RdCx7cmMZUsaCsDBHxNeHZbtrY06Ehc4kAES6V8BwXrid-s-O-XF1eQ4BbGMpDrSRWwJ_ZRNvKTZrULoMJoKKzHW8RkQERUvv1RrJGCfeiusvd4_wmTKm_jZeuRr7EcmXtRH_CMFkUdTXvLsfxL_dkp7ubyOxEXuAheUdVLA4BGNVS2robkhUppgGQ4QRb-oVmQszQNAzlTmG-V_ocrPu4FDBsEQfQAawyZfiA_VUSWpDc00AXoduKcQdYcoBRGxVZVdLQ.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/sFhWyUesdQ9_ORg5JRG7VG6gyzLezAd2DxOk0ScPGkH8WZGNH0SNWl3Ya5lD6e6jP-WusnLKgPYos80fIKT-q14W5FIEMfjaLCgxwHr0l7MeMXQ8cmfIdftDPp6fmPRQkGCuzt9iDlCjfvg1kC7I0lvJXhAP5266XJ1DPhXzLmqBBH-T8xoAtnup_-oRXSjKJrOS0GRhEspoCK5vXyWBSIlhDCvkzxEhrcSfBFRRw9Ug7Z260VF6mqAy7Cimg3q92jKp9vQmZXvc4KlIFcA24mMxmRAMP-jyKDckXdljlq2hPs6Q5rQI_jgdHhpxEdaOMVRmzUiTk-rxLacs73cNuQ.jpg"
-    ],
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/rosAV8zFEIz9qYxJI-_4WFZv1sfaV_1e6NSzxUJ5E1uSLfh8mS9X-wPXJ1Gy37C9_SIhc9hTQk37EBZc7X9WMS0Y4_2D4GpgLpeSRyS75If4FhfPXDs8I2qHVxWA1FsMqjpuy9MylWr68e_hEyhOi4tFIksSHm8PaYXvA8cEc2SWHMcFZvP-GeoiXWXvlDVFBnNxhSHsu0GzyjImNUoPdQCm3aI8tVp5WRuSEEZ54leFUpMERd6eaSGI57lOdJ_sqWCotV0WMyp1o7J4-cOYOY22wU2Bj7pzX_D0QjojtDvkzvwNI2Q7XALBwo-W3PYxwd7tocUVaYRBpeSiAhi1fw.jpg"
-    ]
-   ],
-   "src": "After completing chapter 1 in GTA 6, can confidently say this is the greatest game ever made.\n#gta6\n✔️\nsource:\n@gtaonline",
-   "title": "🎮 Первая глава GTA 6 пройдена",
-   "big": false
   }
  ]
 }
