@@ -113,6 +113,7 @@
   "dtfru/71573",
   "dtfru/71574",
   "dtfru/71576",
+  "dtfru/71577",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -230,6 +231,7 @@
   "igry_na_pk_onlayn/23579",
   "igry_na_pk_onlayn/23580",
   "igry_na_pk_onlayn/23581",
+  "igry_na_pk_onlayn/23582",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -874,6 +876,12 @@
    "title": "🎮 Rockstar исправила баг с неограниченным FPS в GTA VI на Xbox",
    "id": "ixbtgames/122170",
    "at": "2026-11-30T18:46+03:00"
+  },
+  {
+   "src": "Kat’s actress, Edwina Rai shares a new video confirming her role in GTA 6.\nShe’s also pregnant just like her character in the game.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🤰 Актриса Кэт подтвердила роль в GTA 6",
+   "id": "gta6news/3371",
+   "at": "2026-11-30T19:01+03:00"
   }
  ],
  "queue": [
@@ -915,19 +923,6 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
-  },
-  {
-   "id": "gta6news/3371",
-   "text": "🤰 <b>Актриса Кэт подтвердила роль в GTA 6</b>\n\nАктриса Кэт Эдвина Рай поделилась новым видео, подтверждающим её роль в GTA 6.\n\nОна тоже беременна, как и её персонаж в игре.\n\n<blockquote>🤣 - Забавное совпадение\n🤔 - Так и задумано</blockquote>\n\n🇺🇸 🤰 <b>Kat's actress confirms her GTA 6 role</b>\n\nKat's actress Edwina Rai shared a new video confirming her role in GTA 6.\n\nShe's pregnant too, just like her character in the game.\n\n<blockquote>🤣 - Funny coincidence\n🤔 - Totally planned</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/2c98c582cd.mp4?token=v8fGXzhUunogyLOayKehm4NfmLaLs9iG1lFDrbQxOm_gfq-kbDkErQAEiXTjSY5Y0LXbd3u7pGo--STYgDuKgblzrgMZSpJS8y3li8fxlN5a8J04eoyV_cVM5l0Voclhx0gj7y10fkfUQ5DvKXxfSgafWutsQEXavdSWX89tb_iDEXnExEjkf1eu756q3Vb69lwCnVDBVB4P0TmEEO6985R4zL9kpIE859eTJKDoezYasHe0zUw3_ko3zsnZjMcB0XpKkMKvR_Zs17QvKDlbf4kSxOKB_OH57phJgRsxwYeWlMOOIMK6AHREfv6zTTWKrKACgtnnAQUctSMNeuUG7w"
-    ]
-   ],
-   "src": "Kat’s actress, Edwina Rai shares a new video confirming her role in GTA 6.\nShe’s also pregnant just like her character in the game.\n#gta6\n✔️\nsource:\n@gtaonline",
-   "title": "🤰 Актриса Кэт подтвердила роль в GTA 6",
-   "big": false
   }
  ]
 }
