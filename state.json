@@ -101,6 +101,7 @@
   "dtfru/71567",
   "dtfru/71568",
   "dtfru/71569",
+  "dtfru/71570",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -318,6 +319,8 @@
   "ixbtgames/122150",
   "ixbtgames/122151",
   "ixbtgames/122152",
+  "ixbtgames/122153",
+  "ixbtgames/122154",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -784,6 +787,12 @@
    "title": "🍿 Драма: проекты по ПК-порту срутся между собой",
    "id": "GTA6_6/1110",
    "at": "2026-11-30T14:27+03:00"
+  },
+  {
+   "src": "GTA VI получила второй патч — в нём вновь уделили внимание багу, из-за которого погода в игре почти не менялась\nДругих исправлений тоже достаточно — больше сотни.",
+   "title": "🔧 GTA VI получила второй патч",
+   "id": "dtfru/71570",
+   "at": "2026-11-30T14:42+03:00"
   }
  ],
  "queue": [
@@ -825,6 +834,19 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
+  },
+  {
+   "id": "ixbtgames/122154",
+   "text": "🎮 <b>«Это же игра»: девушки раскритиковали стримера GTA VI</b>\n\nСтример веселился и устраивал безумие на улицах. Девушки раскритиковали его за то, что он развлекается «неправильно».\n\nСтример посмел «неправильно» развлекаться в купленной игре.\n\n<blockquote>🤔 - Девушки правы\n🤣 - Это же игра</blockquote>\n\n🇺🇸 🎮 <b>“It's just a game”: girls slam GTA VI streamer</b>\n\nThe streamer was having fun and causing madness in the streets. Girls criticized him for having fun the “wrong” way.\n\nThe streamer dared to have fun the “wrong” way in a game he bought.\n\n<blockquote>🤔 - The girls are right\n🤣 - It's just a game</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/c-499mYJZxE661gEZRRGULAX4NDmDUKgKKrIn-pKGjT1RWZQXIZUM8aFGYOw0BwwC9GmjvGtL_WWn2oQWmp82DPiBFahEACHsSSbwkBtcfpwjLdmSt1_6L78NuY7C926Yrezr_iosdcDNzlJ0g6uisv_CG_s-wKWOnjUFceBHkwDlrE3Pkv5KKgvgOBIeMOr8eC3h72ETQ-dJCusfapiWhzsMfTslB5Cm59zazgvCZF2Wzy8H-kvtkDqgQ7XEHokxz1KpJFn-omgNfxMJCVeYuDJs9hop10TqY-Zg9ZBgLpvv15hWwToxCEVDbaIu89Gs3HWtuqYfSe6SPf5KgaEHQ.jpg"
+    ]
+   ],
+   "src": "«Это же игра»: девушки раскритиковали стримера GTA VI, который веселился и устраивал безумие на улицах\nСтример посмел «неправильно» развлекаться в купленной игре.",
+   "title": "🎮 «Это же игра»: девушки раскритиковали стримера GTA VI",
+   "big": false
   }
  ]
 }
