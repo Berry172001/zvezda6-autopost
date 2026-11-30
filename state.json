@@ -245,6 +245,8 @@
   "ixbtgames/122115",
   "ixbtgames/122116",
   "ixbtgames/122117",
+  "ixbtgames/122118",
+  "ixbtgames/122119",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -594,6 +596,12 @@
    "title": "🎮 Red Dead Redemption 2 обновила рекорд в Steam",
    "id": "ixbtgames/122116",
    "at": "2026-11-30T02:35+03:00"
+  },
+  {
+   "src": "Sony предложила вернуть деньги за GTA VI после массовых сообщений об ошибке на PlayStation 5\nНе все смогли нормально поиграть в новинку.",
+   "title": "🎮 Sony возвращает деньги за GTA VI из-за бага на PS5",
+   "id": "ixbtgames/122118",
+   "at": "2026-11-30T03:05+03:00"
   }
  ],
  "queue": [
