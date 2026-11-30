@@ -27,6 +27,7 @@
   "GTA6_6/1110",
   "GTA6_6/1111",
   "GTA6_6/1112",
+  "GTA6_6/1113",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -78,6 +79,7 @@
   "cybers/40658",
   "cybers/40659",
   "cybers/40660",
+  "cybers/40662",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -117,6 +119,7 @@
   "dtfru/71577",
   "dtfru/71578",
   "dtfru/71579",
+  "dtfru/71580",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -161,6 +164,7 @@
   "gta6news/3368",
   "gta6news/3369",
   "gta6news/3371",
+  "gta6news/3372",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -238,6 +242,7 @@
   "igry_na_pk_onlayn/23580",
   "igry_na_pk_onlayn/23581",
   "igry_na_pk_onlayn/23582",
+  "igry_na_pk_onlayn/23583",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -368,6 +373,8 @@
   "ixbtgames/122171",
   "ixbtgames/122172",
   "ixbtgames/122173",
+  "ixbtgames/122174",
+  "ixbtgames/122175",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -899,6 +906,12 @@
    "title": "👀 Фанаты GTA VI ждут ПК-порт",
    "id": "gta6deluxe/2547",
    "at": "2026-11-30T20:01+03:00"
+  },
+  {
+   "src": "Новости недели! CDPR говорит, что Ведьмак 4 это GTA 6, мужчины сошли с ума и донатят на AI-Лусию, NVIDIA портит драйверы GeForce, на взломанной PS5 запустили GTA 6 при 60 fps...\nА еще, хейтеры отменили сценаристку GTA 6.\nВедьмак 4 это GTA 6 - официально / 60 fps на PS5 / Драйверы GeForce / AI-Лусия получает $40 тыс/мес\nYoutube:\nhttps://youtu.be/Xp68V9ObJLk\nVK Video:\nhttps://vkvideo.ru/video-192534154_456249110\nRutube:\nhttps://rutube.ru/video/28a8d6debad487ef769f322242c4ed2c",
+   "title": "🤯 Новости недели",
+   "id": "ixbtgames/122173",
+   "at": "2026-11-30T20:17+03:00"
   }
  ],
  "queue": [
@@ -942,16 +955,24 @@
    "big": true
   },
   {
-   "id": "ixbtgames/122173",
-   "text": "🤯 <b>Новости недели</b>\n\nCDPR говорит, что Ведьмак 4 это GTA 6, мужчины сошли с ума и донатят на AI-Лусию, NVIDIA портит драйверы GeForce, на взломанной PS5 запустили GTA 6 при <b>60 fps</b>...\n\nА еще, хейтеры отменили сценаристку GTA 6.\n\nВедьмак 4 это GTA 6 - официально / <b>60 fps</b> на PS5 / Драйверы GeForce / AI-Лусия получает <b>$40 тыс/мес</b>\n\n<blockquote>😱 - Отмена была зря\n🔥 - Хейтеры правы</blockquote>\n\n🇺🇸 🤯 <b>News of the week</b>\n\nCDPR says The Witcher 4 is GTA 6, men have gone crazy and are donating to AI-Lucia, NVIDIA is messing up GeForce drivers, and GTA 6 was launched on a hacked PS5 at <b>60 fps</b>...\n\nAnd haters have cancelled the writer of GTA 6.\n\nThe Witcher 4 is GTA 6 - officially / <b>60 fps</b> on PS5 / GeForce drivers / AI-Lucia makes <b>$40k/mo</b>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "id": "gta6news/3372",
+   "text": "🎮 <b>Первая глава GTA 6 пройдена</b>\n\nИгрок прошёл первую главу GTA 6 и уверенно заявляет: это величайшая игра из всех, что когда-либо создавали.\n\n<blockquote>🔥 - Согласен, величайшая игра\n🤔 - Рано делать выводы</blockquote>\n\n🇺🇸 🎮 <b>Finished the first chapter of GTA 6</b>\n\nI finished the first chapter of GTA 6 and can confidently say this is the greatest game ever made.\n\n<blockquote>🔥 - Agreed, greatest game ever\n🤔 - Too early to tell</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
    "media": [
     [
      "photo",
-     "https://cdn4.telesco.pe/file/QXG2-HBzMeQ5uOT7dpT1FJJ-WR2mqaLbYgOv0LIxqp4YRWQ3ntwzTCyIKcn7DhhFp-elcMKtsJ5qnFYl0ZvKzcywSlU6PGJA_oKJT2eG8QwUxFvgcOdyWt-DdzQqAHba4L34ynAP9cl8k2KKh1ttokmkR6A4Qb1fdaWCfHfzevF_jZLgpxlJFMr_saBEJVHJ8gxWK-R7NTZF6u5iVAL3mvIcpYP9-Ckh3eZgUyHoQXRUTJNYhhggT2Uj75CfErQ8f_aQPrGSEIXdKUpE828DT9KUuyO8uXufhJkG0EjqT0i6J-T1_xnKBAMpfDj_SL2cfWOiSXqNsB7r_R9Woz64eA.jpg"
+     "https://cdn4.telesco.pe/file/fUqK68JuziA62xd7ta3ktJBNMAVxOfGLYSckGs5KCpFqY0ocG58EHcrn2BxhoYrdIbSXzNXKcfgX8gb4RdCx7cmMZUsaCsDBHxNeHZbtrY06Ehc4kAES6V8BwXrid-s-O-XF1eQ4BbGMpDrSRWwJ_ZRNvKTZrULoMJoKKzHW8RkQERUvv1RrJGCfeiusvd4_wmTKm_jZeuRr7EcmXtRH_CMFkUdTXvLsfxL_dkp7ubyOxEXuAheUdVLA4BGNVS2robkhUppgGQ4QRb-oVmQszQNAzlTmG-V_ocrPu4FDBsEQfQAawyZfiA_VUSWpDc00AXoduKcQdYcoBRGxVZVdLQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/sFhWyUesdQ9_ORg5JRG7VG6gyzLezAd2DxOk0ScPGkH8WZGNH0SNWl3Ya5lD6e6jP-WusnLKgPYos80fIKT-q14W5FIEMfjaLCgxwHr0l7MeMXQ8cmfIdftDPp6fmPRQkGCuzt9iDlCjfvg1kC7I0lvJXhAP5266XJ1DPhXzLmqBBH-T8xoAtnup_-oRXSjKJrOS0GRhEspoCK5vXyWBSIlhDCvkzxEhrcSfBFRRw9Ug7Z260VF6mqAy7Cimg3q92jKp9vQmZXvc4KlIFcA24mMxmRAMP-jyKDckXdljlq2hPs6Q5rQI_jgdHhpxEdaOMVRmzUiTk-rxLacs73cNuQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/rosAV8zFEIz9qYxJI-_4WFZv1sfaV_1e6NSzxUJ5E1uSLfh8mS9X-wPXJ1Gy37C9_SIhc9hTQk37EBZc7X9WMS0Y4_2D4GpgLpeSRyS75If4FhfPXDs8I2qHVxWA1FsMqjpuy9MylWr68e_hEyhOi4tFIksSHm8PaYXvA8cEc2SWHMcFZvP-GeoiXWXvlDVFBnNxhSHsu0GzyjImNUoPdQCm3aI8tVp5WRuSEEZ54leFUpMERd6eaSGI57lOdJ_sqWCotV0WMyp1o7J4-cOYOY22wU2Bj7pzX_D0QjojtDvkzvwNI2Q7XALBwo-W3PYxwd7tocUVaYRBpeSiAhi1fw.jpg"
     ]
    ],
-   "src": "Новости недели! CDPR говорит, что Ведьмак 4 это GTA 6, мужчины сошли с ума и донатят на AI-Лусию, NVIDIA портит драйверы GeForce, на взломанной PS5 запустили GTA 6 при 60 fps...\nА еще, хейтеры отменили сценаристку GTA 6.\nВедьмак 4 это GTA 6 - официально / 60 fps на PS5 / Драйверы GeForce / AI-Лусия получает $40 тыс/мес\nYoutube:\nhttps://youtu.be/Xp68V9ObJLk\nVK Video:\nhttps://vkvideo.ru/video-192534154_456249110\nRutube:\nhttps://rutube.ru/video/28a8d6debad487ef769f322242c4ed2c",
-   "title": "🤯 Новости недели",
+   "src": "After completing chapter 1 in GTA 6, can confidently say this is the greatest game ever made.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🎮 Первая глава GTA 6 пройдена",
    "big": false
   }
  ]
