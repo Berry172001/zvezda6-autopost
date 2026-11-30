@@ -137,6 +137,7 @@
   "gta6deluxe/2531",
   "gta6deluxe/2532",
   "gta6deluxe/2538",
+  "gta6deluxe/2547",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -366,6 +367,7 @@
   "ixbtgames/122170",
   "ixbtgames/122171",
   "ixbtgames/122172",
+  "ixbtgames/122173",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -891,6 +893,12 @@
    "title": "🤰 Актриса Кэт подтвердила роль в GTA 6",
    "id": "gta6news/3371",
    "at": "2026-11-30T19:01+03:00"
+  },
+  {
+   "src": "Фанаты GTA VI, у которых нет консоли ждут порт игры на ПК\nЧто выдают разрабы портов:",
+   "title": "👀 Фанаты GTA VI ждут ПК-порт",
+   "id": "gta6deluxe/2547",
+   "at": "2026-11-30T20:01+03:00"
   }
  ],
  "queue": [
@@ -932,6 +940,19 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
+  },
+  {
+   "id": "ixbtgames/122173",
+   "text": "🤯 <b>Новости недели</b>\n\nCDPR говорит, что Ведьмак 4 это GTA 6, мужчины сошли с ума и донатят на AI-Лусию, NVIDIA портит драйверы GeForce, на взломанной PS5 запустили GTA 6 при <b>60 fps</b>...\n\nА еще, хейтеры отменили сценаристку GTA 6.\n\nВедьмак 4 это GTA 6 - официально / <b>60 fps</b> на PS5 / Драйверы GeForce / AI-Лусия получает <b>$40 тыс/мес</b>\n\n<blockquote>😱 - Отмена была зря\n🔥 - Хейтеры правы</blockquote>\n\n🇺🇸 🤯 <b>News of the week</b>\n\nCDPR says The Witcher 4 is GTA 6, men have gone crazy and are donating to AI-Lucia, NVIDIA is messing up GeForce drivers, and GTA 6 was launched on a hacked PS5 at <b>60 fps</b>...\n\nAnd haters have cancelled the writer of GTA 6.\n\nThe Witcher 4 is GTA 6 - officially / <b>60 fps</b> on PS5 / GeForce drivers / AI-Lucia makes <b>$40k/mo</b>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/QXG2-HBzMeQ5uOT7dpT1FJJ-WR2mqaLbYgOv0LIxqp4YRWQ3ntwzTCyIKcn7DhhFp-elcMKtsJ5qnFYl0ZvKzcywSlU6PGJA_oKJT2eG8QwUxFvgcOdyWt-DdzQqAHba4L34ynAP9cl8k2KKh1ttokmkR6A4Qb1fdaWCfHfzevF_jZLgpxlJFMr_saBEJVHJ8gxWK-R7NTZF6u5iVAL3mvIcpYP9-Ckh3eZgUyHoQXRUTJNYhhggT2Uj75CfErQ8f_aQPrGSEIXdKUpE828DT9KUuyO8uXufhJkG0EjqT0i6J-T1_xnKBAMpfDj_SL2cfWOiSXqNsB7r_R9Woz64eA.jpg"
+    ]
+   ],
+   "src": "Новости недели! CDPR говорит, что Ведьмак 4 это GTA 6, мужчины сошли с ума и донатят на AI-Лусию, NVIDIA портит драйверы GeForce, на взломанной PS5 запустили GTA 6 при 60 fps...\nА еще, хейтеры отменили сценаристку GTA 6.\nВедьмак 4 это GTA 6 - официально / 60 fps на PS5 / Драйверы GeForce / AI-Лусия получает $40 тыс/мес\nYoutube:\nhttps://youtu.be/Xp68V9ObJLk\nVK Video:\nhttps://vkvideo.ru/video-192534154_456249110\nRutube:\nhttps://rutube.ru/video/28a8d6debad487ef769f322242c4ed2c",
+   "title": "🤯 Новости недели",
+   "big": false
   }
  ]
 }
