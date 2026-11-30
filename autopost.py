@@ -213,13 +213,13 @@ def user_videos(pid):
                     ms = [x for x in near if x and x.grouped_id == m.grouped_id]
                 out, d = [], tempfile.mkdtemp()
                 for x in ms:
-                    if x.video or (x.document and (x.document.mime_type or "").startswith("video")):
+                    if x.video or x.photo or (x.document and (x.document.mime_type or "").startswith("video")):
                         out.append(await c.download_media(x, file=d + "/"))
                 return out[:6]
         files = asyncio.run(go())
         res = []
         for f in files:
-            if os.path.getsize(f) > 48 * 1024 * 1024:   # сжать под лимит бота
+            if os.path.getsize(f) > 48 * 1024 * 1024 and not f.lower().endswith((".jpg", ".jpeg", ".png", ".webp")):   # сжать под лимит бота
                 dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f], capture_output=True, text=True).stdout or 60)
                 kbps = max(300, int(44 * 8 * 1024 / max(dur, 1)) - 128)
                 g = f + ".small.mp4"
@@ -239,7 +239,7 @@ def publish(text, media):
     files = {}
     items = []
     for i, (kind, url) in enumerate(media[:6]):
-        if kind == "file": data = open(url, "rb").read(); kind = "video"
+        if kind == "file": data = open(url, "rb").read(); kind = "photo" if url.lower().endswith((".jpg", ".jpeg", ".png", ".webp")) else "video"
         else: data = get(url, 120)
         if len(data) > 48 * 1024 * 1024: continue
         name = f"f{i}.mp4" if kind == "video" else f"f{i}.jpg"
@@ -278,6 +278,10 @@ def main():
         why = ("старый" if age > MAX_AGE_H else "короткий" if len(t) < 60 else "не про GTA" if not KEY.search(t)
                else "реклама/18+" if BAD.search(t) else "")
         media = [("video", u) for u in p["videos"]] or [("photo", u) for u in p["photos"]]
+        if media and media[0][0] == "photo":   # заглушка спойлера / мыло: веб отдаёт размытую картинку ~2 КБ
+            try: tiny = len(get(media[0][1], 30)) < 12000
+            except Exception: tiny = False
+            if tiny: p["big"] = True; log("  картинка-заглушка (спойлер), ждёт аккаунт:", p["id"])
         if not why and not media: why = "без медиа" + (" (видео большое)" if p["big"] else "")
         if why: log("  мимо", p["id"], "—", why); continue
         recent = st["posted"][-60:] + [dict(src=q["src"], title=q["title"]) for q in queue]
