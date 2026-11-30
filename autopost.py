@@ -87,13 +87,17 @@ def llm(prompt, key, check=None):
     return None, None
 
 
+PATCH = r"(?i)патч|обновлени|хотфикс|patch|update|hotfix"
 def is_dup(text, recent, key):
     if any(similar(text, r["src"]) > 0.5 for r in recent): return True
+    # про один и тот же патч каналы пишут по 5 раз — за сутки только один пост про патч
+    day = (datetime.datetime.now(datetime.timezone.utc) - datetime.timedelta(hours=24)).isoformat(timespec="minutes")
+    if re.search(PATCH, text[:300]) and any(re.search(PATCH, r.get("title", "") + " " + r.get("src", "")[:300]) and r.get("at", "9") >= day for r in recent): return True
     if not recent: return False
     lst = "\n".join(f"{i+1}. {r['title']}" for i, r in enumerate(recent[-40:]))
     ans, _ = llm(f"Вот заголовки новостей, которые уже вышли в нашем канале:\n{lst}\n\nНовая новость:\n{text[:800]}\n\n"
                  "Это ТО ЖЕ САМОЕ событие, что одна из них (тот же факт, просто другими словами)? Похожая тема "
-                 "(тоже про ПК-порт, тоже про FPS и т.п.), но другой факт или другие цифры — это НЕТ. Ответь одним словом: ДА или НЕТ.", key)
+                 "(тоже про ПК-порт, тоже про FPS и т.п.), но другой факт — это НЕТ. Тот же патч/обновление, тот же скандал, то же видео, пересказанные с другими подробностями — это ДА. Ответь одним словом: ДА или НЕТ.", key)
     return bool(ans) and ans.strip().upper().startswith("ДА")
 
 
@@ -109,7 +113,7 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 - Не используй длинные тире «—» и «–», только обычный дефис «-».
 - После поста отдельной строкой напиши EN: и ниже ТОТ ЖЕ пост на американском английском (перевод) с ТЕМ ЖЕ оформлением
   и <blockquote> с двумя строками голосования с ТЕМИ ЖЕ эмодзи («эмодзи - variant»). До 360 символов.
-Если новость - реклама, розыгрыш, не про игры GTA, или про обнажёнку/18+, ответь одним словом SKIP.
+Если новость - реклама (приложения, сайта, бота, магазина, канала), анонс чужого видео или выпуска («новости недели», «в новом видео», список тем ролика), розыгрыш, не про игры GTA, или про обнажёнку/18+, ответь одним словом SKIP.
 Выведи только текст поста.
 
 НОВОСТЬ:
@@ -174,9 +178,8 @@ def clean(post):
     if len(en_body) < 40: en_body = en_poll = ""
     if en_body: en_body = "🇺🇸 " + en_body
     full = lambda *x: "\n\n".join(y for y in (ru, ru_poll) + x + (SIGN,) if y)
-    for out in (full(en_body, en_poll), full(en_body), full()):
-        if len(out) <= 1024: return out
-    return full()
+    out = full(en_body, en_poll)          # только целиком: русский + голосование + английский + голосование
+    return out if (ru_poll and en_body and en_poll and len(out) <= 1024) else ""
 
 
 # ---------- публикация ----------
@@ -284,9 +287,10 @@ def main():
         if not why and not media: why = "без медиа" + (" (видео большое)" if p["big"] else "")
         if why: log("  мимо", p["id"], "—", why); continue
         recent = st["posted"][-60:] + [dict(src=q["src"], title=q["title"]) for q in queue]
+        if re.search(r"(?i)новости недели|в новом (видео|выпуске)|смотрите (наше|новое) видео|скачать приложение", t): log("  реклама/чужое видео:", p["id"]); continue
         if is_dup(t, recent, key): log("дубль:", p["id"]); continue
         good = lambda o: o.strip().upper().startswith("SKIP") or (
-            "<b>" in o and "вариант" not in o.lower() and not re.search(BAD_RELEASE, o) and not (re.search(r"(?i)онлайн|online", o) and not re.search(r"(?i)онлайн|online", t)) and not (re.search(r"(?i)(нас|нам|мы)", o.split("EN:")[0]) and not re.search(r"(?i)(нас|нам|мы)", t)) and not bad_extra(o, t) and 80 < len(o) < 1400)
+            "<b>" in o and "вариант" not in o.lower() and not re.search(BAD_RELEASE, o) and not (re.search(r"(?i)онлайн|online", o) and not re.search(r"(?i)онлайн|online", t)) and not (re.search(r"(?i)(нас|нам|мы)", o.split("EN:")[0]) and not re.search(r"(?i)(нас|нам|мы)", t)) and not bad_extra(o, t) and 80 < len(o) < 1400 and bool(clean(o)))
         out, model = llm(PROMPT.format(r=" ".join(REACTIONS), t=t[:2500], rules=RULES), key, good)
         if not out or out.strip().upper().startswith("SKIP") or len(out) < 80: log("пропуск:", p["id"]); continue
         text = clean(out)
