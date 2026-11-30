@@ -124,6 +124,7 @@
   "dtfru/71581",
   "dtfru/71582",
   "dtfru/71583",
+  "dtfru/71584",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -394,6 +395,8 @@
   "ixbtgames/122184",
   "ixbtgames/122185",
   "ixbtgames/122186",
+  "ixbtgames/122187",
+  "ixbtgames/122188",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -946,6 +949,12 @@
    "title": "😁 Женатый фанат GTA VI объяснил, как отучить девушек ревновать к Лусии",
    "id": "ixbtgames/122181",
    "at": "2026-11-30T21:17+03:00"
+  },
+  {
+   "src": "Создатель RTX-ремастера GTA IV показал геймплей Call of Duty: World at War с трассировкой и DLSS 5\nГрафику шутера улучшили с помощью новых технологий.",
+   "title": "🎮 Автор RTX-ремастера GTA IV показал геймплей Call of Duty",
+   "id": "ixbtgames/122187",
+   "at": "2026-11-30T21:48+03:00"
   }
  ],
  "queue": [
