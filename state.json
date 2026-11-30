@@ -123,6 +123,7 @@
   "dtfru/71580",
   "dtfru/71581",
   "dtfru/71582",
+  "dtfru/71583",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -249,6 +250,7 @@
   "igry_na_pk_onlayn/23581",
   "igry_na_pk_onlayn/23582",
   "igry_na_pk_onlayn/23583",
+  "igry_na_pk_onlayn/23584",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -386,6 +388,9 @@
   "ixbtgames/122178",
   "ixbtgames/122179",
   "ixbtgames/122180",
+  "ixbtgames/122181",
+  "ixbtgames/122182",
+  "ixbtgames/122183",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -406,6 +411,7 @@
   "kanobu_ru/31892",
   "kanobu_ru/31893",
   "kanobu_ru/31902",
+  "kanobu_ru/31903",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -930,6 +936,12 @@
    "title": "🎮 Первая глава GTA 6 пройдена",
    "id": "gta6news/3372",
    "at": "2026-11-30T20:32+03:00"
+  },
+  {
+   "src": "Женатый фанат GTA VI объяснил геймерам, как отучить девушек ревновать к Лусии\nНекоторые переживают из-за «отношений» с героиней GTA VI.",
+   "title": "😁 Женатый фанат GTA VI объяснил, как отучить девушек ревновать к Лусии",
+   "id": "ixbtgames/122181",
+   "at": "2026-11-30T21:17+03:00"
   }
  ],
  "queue": [
