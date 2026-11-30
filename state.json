@@ -247,6 +247,7 @@
   "ixbtgames/122117",
   "ixbtgames/122118",
   "ixbtgames/122119",
+  "ixbtgames/122120",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -602,6 +603,12 @@
    "title": "🎮 Sony возвращает деньги за GTA VI из-за бага на PS5",
    "id": "ixbtgames/122118",
    "at": "2026-11-30T03:05+03:00"
+  },
+  {
+   "src": "GTA VI: The Album стал первым игровым саундтреком в истории, сумевшим возглавить чарт Billboard 200\nНовинка продолжает ставить разные рекорды.",
+   "title": "🎵 GTA VI: The Album возглавил Billboard 200",
+   "id": "ixbtgames/122120",
+   "at": "2026-11-30T03:35+03:00"
   }
  ],
  "queue": [
