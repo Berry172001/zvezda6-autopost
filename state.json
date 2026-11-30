@@ -23,6 +23,7 @@
   "GTA6_6/1105",
   "GTA6_6/1106",
   "GTA6_6/1107",
+  "GTA6_6/1109",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -94,6 +95,7 @@
   "dtfru/71565",
   "dtfru/71566",
   "dtfru/71567",
+  "dtfru/71568",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -109,6 +111,7 @@
   "gta6deluxe/2524",
   "gta6deluxe/2525",
   "gta6deluxe/2526",
+  "gta6deluxe/2527",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -774,6 +777,19 @@
    ],
    "src": "🐪\nЛегендарное интро Вайс-Сити воссоздали в GTA 6\nЮтубер Bearly Regal \"освежил\" начальные титры из GTA Vice City в шестёрке\nРазница в 24 года\n— от лоуполи графики до близкой к реализму\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🎬 Интро Vice City пересобрали в GTA 6",
+   "big": true
+  },
+  {
+   "id": "GTA6_6/1109",
+   "text": "❗️ <b>Проект Whiplash выпустил первую сборку ПК-порта</b>\n\n▫️ <b>55.9 МБ</b> через торрент; билды под AMD и NVIDIA\n▫️ Linux не поддерживается - сделают позже\n▫️ Нужна своя копия - доставайте где хотите; лаунчер\n▫️ По умолчанию: <b>1440p</b> с апскейлом до <b>4К</b>, включен рей-трейсинг\n▫️ Первый запуск - \"прогрев\" кэша шейдеров для комфорта\n\nСсылок нет из соображений безопасности - к портам относитесь осторожно\n\n<blockquote>👍 - Попробовать сборку\n👎 - Не рисковать</blockquote>\n\n🇺🇸 ❗️ <b>The Whiplash project released the first PC port build</b>\n\n▫️ <b>55.9 MB</b> via torrent; builds for AMD and NVIDIA\n▫️ No Linux support - later\n▫️ Your own copy is needed - get it wherever; launcher\n▫️ Defaults: <b>1440p</b> upscaled to <b>4K</b>, ray tracing on\n▫️ First launch - shader cache warm-up for comfort\n\nNo links for safety - be careful\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/pCL2K5gcYHv5Pk8x4JEdz1rAAE68WmJyInQaPVFTSXJpvQloZx6jtFi0CkUtQjbTgDAARJTSPQPdBUVdq3OliAvSQ1s8hN64BpXLBV_mjpFasYzKiNJgFVCZ67TFRmJjqzkzPRTLfPIGCEijU_Rbq16GouaLsKvZ69x3Vwp2PWoX0EzKbvSV0hZvnu0ZhH4Vb9vYnIWWYHEMnGVw33s6_NQB5haopTF4cMzfAGoJ-LxWxfk9rO7YbzF5NVp9UG5dcBHhHdbS8226H6z32F0QY1kfZPj8fpbZ5bTpbxgLIztwxXYHrL3_bg8rwuLexxtjJrX_9Xf2htkNW_g-zdXrHw.jpg"
+    ]
+   ],
+   "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
   }
  ]
