@@ -95,6 +95,7 @@
   "gta6deluxe/2521",
   "gta6deluxe/2523",
   "gta6deluxe/2524",
+  "gta6deluxe/2525",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -313,6 +314,7 @@
   "vgtimes/95063",
   "vgtimes/95064",
   "vgtimes/95066",
+  "vgtimes/95069",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -651,6 +653,12 @@
    "title": "🚔 Копы в GTA 6 так просто не отстают",
    "id": "gta6news/3367",
    "at": "2026-11-30T06:22+03:00"
+  },
+  {
+   "src": "Инсайдер намекнул на выход нового контента для GTA VI\nПохоже, что дело не ограничится развитием GTA Online.",
+   "title": "🤫 Инсайдер: не только GTA Online",
+   "id": "ixbtgames/122129",
+   "at": "2026-11-30T06:37+03:00"
   }
  ],
  "queue": [
@@ -679,19 +687,6 @@
    "src": "🐪\nЛегендарное интро Вайс-Сити воссоздали в GTA 6\nЮтубер Bearly Regal \"освежил\" начальные титры из GTA Vice City в шестёрке\nРазница в 24 года\n— от лоуполи графики до близкой к реализму\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🎬 Интро Vice City пересобрали в GTA 6",
    "big": true
-  },
-  {
-   "id": "ixbtgames/122129",
-   "text": "🤫 <b>Инсайдер: не только GTA Online</b>\n\nИнсайдер намекнул на свежий контент для GTA VI, и развитием GTA Online дело явно не ограничится.\n\nПохоже, одним онлайном тут точно не обойдётся.\n\nЯ уже мысленно составляю список того, что хотел бы там увидеть.\n\n<blockquote>🤔 - Верю, что контент будет\n👀 - Жду подробностей</blockquote>\n\n🇺🇸 🤫 <b>Insider: Not Just GTA Online</b>\n\nAn insider hinted at fresh content for GTA VI, and it looks like it won't stop at GTA Online development.\n\nSeems like online alone won't cut it here.\n\nI'm already mentally building a list of what I'd want to see in there.\n\n<blockquote>🤔 - I believe more content is coming\n👀 - Waiting for details</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/PPMcUmTkwQ2p3K3lTvxKEBbn_hL7x3DLVXYoVlux9TYzKmA2D1POxQuS5_GhNOgF4npttvonP1lxMSsBB6QnuWS2QYYrJ9iqYLgb1KymhFPEr_edgHRxLiEl3q28k_F06TJZPCm1kmbZfnsao8F7deV2L9oT3l285d4dmGrGGow0rme30aKjl4CFQTmNQ0SuoSkE0-7slKJVZG65ued7_lE0UdalLsabfRQzBE0OYW4K-9HKTRRb_N4RUHIlCJ0Q8Dy9h042rRjOdvY-OYOe9FyX7kjji46J1USPdpjaZ-ZyotaJy-fUFURV5BrYgB5__XGLnmeQsftSbLkQVgWCww.jpg"
-    ]
-   ],
-   "src": "Инсайдер намекнул на выход нового контента для GTA VI\nПохоже, что дело не ограничится развитием GTA Online.",
-   "title": "🤫 Инсайдер: не только GTA Online",
-   "big": false
   }
  ]
 }
