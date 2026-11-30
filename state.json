@@ -81,6 +81,7 @@
   "cybers/40660",
   "cybers/40662",
   "cybers/40663",
+  "cybers/40667",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -125,6 +126,7 @@
   "dtfru/71582",
   "dtfru/71583",
   "dtfru/71584",
+  "dtfru/71586",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -146,6 +148,7 @@
   "gta6deluxe/2532",
   "gta6deluxe/2538",
   "gta6deluxe/2547",
+  "gta6deluxe/2548",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -398,6 +401,7 @@
   "ixbtgames/122187",
   "ixbtgames/122188",
   "ixbtgames/122189",
+  "ixbtgames/122190",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -956,6 +960,12 @@
    "title": "🎮 Автор RTX-ремастера GTA IV показал геймплей Call of Duty",
    "id": "ixbtgames/122187",
    "at": "2026-11-30T21:48+03:00"
+  },
+  {
+   "src": "⚡️\nНа The Game Awards 2026 стартовало народное голосование за игру года.\nВ список попали сразу 30 тайтлов, среди которых GTA VI, Resident Evil Requiem, 007 First Light, ARC Raiders, CoD: MW4 и даже Genshin Impact.\nПроголосовать можно —\nздесь\n.\n🎮\nКиберТопор — Подписаться",
+   "title": "⚡️ The Game Awards 2026: голосование за игру года",
+   "id": "cybers/40667",
+   "at": "2026-11-30T22:18+03:00"
   }
  ],
  "queue": [
@@ -997,6 +1007,19 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
+  },
+  {
+   "id": "ixbtgames/122190",
+   "text": "🏈 <b>«Лусия это оценит»: героиню GTA VI использовали для разогрева на матче NFL</b>\n\nГероиню GTA VI использовали для «разогрева» зрителей на трибунах матча NFL.\n\nВиртуальная девушка попросила пошуметь в реальности.\n\n<blockquote>🤔 - Оригинальный разогрев\n🤨 - Странновато</blockquote>\n\n🇺🇸 🏈 <b>\"Lucia would approve\": GTA VI's heroine hyped up an NFL crowd</b>\n\nGTA VI's heroine was used to \"warm up\" the crowd in the stands at an NFL game.\n\nThe virtual girl asked people to make some noise in real life.\n\n<blockquote>🤔 - Original warm-up\n🤨 - Weird</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/nz65s8xahfn9dZh6X_t_-lkdjOmxXwN3N-7wdMVp6gmgJx4-iQV8giNMFaGQr4h-J5-REuY5JPB-8loQWj2Hl8g0yRwcUAB6gChxFVH6lTYA_hfLnkY8eMRVqtWmbualWv3fLYa3K_mHkNis7ams1HTYrOph8Iq9qKQBveWvH8IBjS-p4mTFMFmel11yosHQEmbPa-kbrsRBjlipZW_I7KsZeWe9PHfi4D-yumJnR2G3o0-AZQLPc851gVKWx37j38GYyLhbdlPpZRk6teEJgstFAL2ZAfGUb80I6yB8ESJVTghmTttWwRG5MTO3WgbZwIY96vySpZ0I5Vs9GJnxrA.jpg"
+    ]
+   ],
+   "src": "«Лусия это оценит»: героиню GTA VI использовали для «разогрева» зрителей на трибунах матча NFL\nВиртуальная девушка попросила пошуметь в реальности.",
+   "title": "🏈 «Лусия это оценит»: героиню GTA VI использовали для разогрева на матче NFL",
+   "big": false
   }
  ]
 }
