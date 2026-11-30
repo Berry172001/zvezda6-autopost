@@ -119,7 +119,8 @@ PROMPT = """Ты ведёшь телеграм-канал про GTA 6 «Шес�
 def fmt_part(post, poll_emojis=None):
     post = re.sub(r"</?(?!b>|/b>|blockquote>|/blockquote>)[a-z][^>]*>", "", post)   # лишние теги
     post = re.sub(r"\n\s*🌴[^\n]*(•|Навигатор|Шестая|GTA 6\s*(\n|$)).*$", "", "\n" + post, flags=re.S).strip()   # чужая подпись (не эмодзи заголовка)
-    post = post.replace("—", "-").replace("–", "-")                                 # без длинных тире
+    post = post.replace("—", "-").replace("–", "-")
+    post = re.sub(r"[ 	 ]{2,}", " ", post)                                      # колонки из пробелов (мемы) → один пробел                                 # без длинных тире
     for tag in ("b", "blockquote"):                                                   # незакрытые теги
         if post.count(f"<{tag}>") != post.count(f"</{tag}>"): post = re.sub(f"</?{tag}>", "", post)
     # голосование: 2 строки, эмодзи только разрешённые (в английском — те же, что в русском: реакции общие)
