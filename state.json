@@ -50,6 +50,7 @@
   "GTA6info/3034",
   "GTA6info/3035",
   "GTA6info/3037",
+  "GTA6info/3039",
   "cybers/40608",
   "cybers/40617",
   "cybers/40618",
@@ -157,6 +158,7 @@
   "gta6deluxe/2538",
   "gta6deluxe/2547",
   "gta6deluxe/2548",
+  "gta6deluxe/2549",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -225,6 +227,7 @@
   "igromania/87632",
   "igromania/87633",
   "igromania/87634",
+  "igromania/87635",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -442,6 +445,7 @@
   "ixbtgames/122208",
   "ixbtgames/122209",
   "ixbtgames/122210",
+  "ixbtgames/122211",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -464,6 +468,7 @@
   "kanobu_ru/31902",
   "kanobu_ru/31903",
   "kanobu_ru/31909",
+  "kanobu_ru/31910",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -541,7 +546,8 @@
   "viceloot/138",
   "viceloot/140",
   "viceloot/143",
-  "viceloot/146"
+  "viceloot/146",
+  "viceloot/147"
  ],
  "posted": [
   {
@@ -1023,6 +1029,12 @@
    "title": "👀 Скрытый диалог Кэла из Extended Look",
    "id": "gta6news/3377",
    "at": "2026-12-01T03:07+03:00"
+  },
+  {
+   "src": "🆗\nВ США появился свой Джейсон Дюваль\n— там задержали 21-летнего парня, который представлялся именем главного героя GTA\nЧел угнал тачку, избил водителя, сбил пешехода, проник в два жилых дома и в одном из них заявил хозяйке, что он Джейсон Дюваль и пришёл её спасти...\nПри задержании у него нашли шесть пакетиков с кокой и огнестрел\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "🆗 В США появился свой Джейсон Дюваль",
+   "id": "gta6deluxe/2549",
+   "at": "2026-12-01T10:42+03:00"
   }
  ],
  "queue": [
@@ -1064,6 +1076,32 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
+  },
+  {
+   "id": "ixbtgames/122211",
+   "text": "😱 <b>PS5 массово перегреваются после запуска GTA VI</b>\n\nПольский сервис по ремонту консолей сообщил о наплыве владельцев PS5 и Xbox после выхода GTA VI и прекратил приём новых устройств до конца <b>2026</b> года.\n\n<blockquote>😱 - это массовая проблема\n🤔 - единичные случаи</blockquote>\n\n🇺🇸 😱 <b>PS5s are massively overheating after GTA VI launch</b>\n\nA Polish console repair service reported a surge of PS5 and Xbox owners after GTA VI's release and stopped accepting new devices until the end of <b>2026</b>.\n\n<blockquote>😱 - it's a widespread problem\n🤔 - isolated cases</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/quibEPkZ8cW-ax0nuNgfYSwXyK_GzujD-DakpwTiy-Jl3soY9gkphemVH2WCLPD2D4oRYx9eatcmM28-NtuS-O-8HwO6T1IVM-vgpyxpCvQCgC8ac7qC7LquMLmwTsRtHScjrjo47Hc6w_6hTxo-Rnun5EPl3uiDKdbTRRAjLJiwyvkhqplqe2HN14tidgKxaCc1VEVQt7Df-uszeaJj1ILnWGtI2CrTqcEcSIAXIiXLoxpq02pJ-3IwTjoErueGiSNe604h4Mqdk10FFdgAFmRr7Ts4z3ALXeaHaBcnjYm85_0d9IUpfQ-3aakgInk5ellkVPHrY-NKtIOlMafnig.jpg"
+    ]
+   ],
+   "src": "PS5 массово перегреваются и выходят из строя после запуска GTA VI – сервисы не справляются\nПольский сервис по ремонту консолей сообщил о наплыве владельцев PS5 и Xbox после выхода GTA VI прекратил приём новых устройств до конца 2026 года.",
+   "title": "😱 PS5 массово перегреваются после запуска GTA VI",
+   "big": false
+  },
+  {
+   "id": "GTA6info/3039",
+   "text": "📣 <b>Rockstar Games: спасибо за поддержку GTA VI</b>\n\nRockstar Games поблагодарила сообщество за огромную поддержку Grand Theft Auto VI.\n\n«Мы почтены номинацией на премию Players' Voice на The Game Awards», - пишет Rockstar.\n\n▫️ Голосовать за GTAVI можно в первом раунде\n▫️ До <b>03:00 завтра</b> по римскому времени\n\n<blockquote>🔥 - Отдам голос\n🤔 - Гляну список</blockquote>\n\n🇺🇸 📣 <b>Rockstar Games: thanks for supporting GTA VI</b>\n\nRockstar Games thanked the community for its enormous support of Grand Theft Auto VI.\n\n\"We're honored to be nominated for the Players' Voice award at The Game Awards,\" Rockstar said.\n\n▫️ Round 1 voting for GTAVI is open\n▫️ Until <b>3:00 AM tomorrow</b> (Rome time)\n\n<blockquote>🔥 - I'll vote\n🤔 - I'll check the list</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/uL1oh8OY3qKsJ_aYEcEvKD4fvMOry6t8smGGc53AqQQcPHIRM9QBAPQYDq2JQ-_uhKYRJND1Dy3szTVFSg6zpZnrwK4pyy5cKx-dJIjk8l2YR79LgWV7Gacf6YMtvJfy_ZKxcBd28gqszX7YThOes_2BxJlfMze7qZmoE-XQKHcjOV5pBGws-bffNCKKJFmtsAKS3Esy3z0hPcG8wyPDMBZ0H1z_UmyFRcIf_0EXILYCrLzRJOvpN4q4HbXZ64hAaiNx-deyVNe_mDjNeO63IYKZB-Iep-Vb5Mdzm2p5_PHmbV0_MnngMKBH9aBNZb4AxaadNzJvmH7nDg5RBzcHFg.jpg"
+    ]
+   ],
+   "src": "➖\n📣\n#Twitter\n📣\n➖\n🔸\nRockstar Games\ncomunica:\nGrazie alla community per l'enorme supporto a Grand Theft Auto VI.\nSiamo onorati di essere candidati per il premio Players' Voice a thegameawards.\nPuoi votare per GTAVI nel Round 1, fino alle 03:00 di domani (ora di Roma) su\nhttps://thegameawards.com/brackets/players-voice-1\n🎯\n@GTA6info",
+   "title": "📣 Rockstar Games: спасибо за поддержку GTA VI",
+   "big": false
   }
  ]
 }
