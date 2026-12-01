@@ -235,6 +235,7 @@
   "gta6news/3379",
   "gta6news/3380",
   "gta6news/3382",
+  "gta6news/3383",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -347,6 +348,7 @@
   "igry_na_pk_onlayn/23597",
   "igry_na_pk_onlayn/23598",
   "igry_na_pk_onlayn/23599",
+  "igry_na_pk_onlayn/23600",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -574,6 +576,7 @@
   "ixbtgames/122268",
   "ixbtgames/122270",
   "ixbtgames/122271",
+  "ixbtgames/122272",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1298,6 +1301,12 @@
    "title": "🗿 GTA VI в тройке лучших игр 2026 по версии TIME",
    "id": "dtfru/71620",
    "at": "2026-12-01T23:24+03:00"
+  },
+  {
+   "src": "A picture of the GTA 6 cast posing in front of Jason &amp; Lucia’s billboard in Times Square, NYC.\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "📸 Актёры GTA 6 у билборда Джейсона и Лусии",
+   "id": "gta6news/3383",
+   "at": "2026-12-01T23:49+03:00"
   }
  ],
  "queue": [
