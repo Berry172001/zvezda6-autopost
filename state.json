@@ -137,6 +137,7 @@
   "dtfru/71589",
   "dtfru/71590",
   "dtfru/71591",
+  "dtfru/71592",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -229,6 +230,7 @@
   "igromania/87633",
   "igromania/87634",
   "igromania/87635",
+  "igromania/87636",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -1047,6 +1049,12 @@
    "title": "😱 PS5 массово перегреваются после запуска GTA VI",
    "id": "ixbtgames/122211",
    "at": "2026-12-01T10:57+03:00"
+  },
+  {
+   "src": "➖\n📣\n#Twitter\n📣\n➖\n🔸\nRockstar Games\ncomunica:\nGrazie alla community per l'enorme supporto a Grand Theft Auto VI.\nSiamo onorati di essere candidati per il premio Players' Voice a thegameawards.\nPuoi votare per GTAVI nel Round 1, fino alle 03:00 di domani (ora di Roma) su\nhttps://thegameawards.com/brackets/players-voice-1\n🎯\n@GTA6info",
+   "title": "📣 Rockstar Games: спасибо за поддержку GTA VI",
+   "id": "GTA6info/3039",
+   "at": "2026-12-01T11:12+03:00"
   }
  ],
  "queue": [
@@ -1090,19 +1098,6 @@
    "big": true
   },
   {
-   "id": "GTA6info/3039",
-   "text": "📣 <b>Rockstar Games: спасибо за поддержку GTA VI</b>\n\nRockstar Games поблагодарила сообщество за огромную поддержку Grand Theft Auto VI.\n\n«Мы почтены номинацией на премию Players' Voice на The Game Awards», - пишет Rockstar.\n\n▫️ Голосовать за GTAVI можно в первом раунде\n▫️ До <b>03:00 завтра</b> по римскому времени\n\n<blockquote>🔥 - Отдам голос\n🤔 - Гляну список</blockquote>\n\n🇺🇸 📣 <b>Rockstar Games: thanks for supporting GTA VI</b>\n\nRockstar Games thanked the community for its enormous support of Grand Theft Auto VI.\n\n\"We're honored to be nominated for the Players' Voice award at The Game Awards,\" Rockstar said.\n\n▫️ Round 1 voting for GTAVI is open\n▫️ Until <b>3:00 AM tomorrow</b> (Rome time)\n\n<blockquote>🔥 - I'll vote\n🤔 - I'll check the list</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/uL1oh8OY3qKsJ_aYEcEvKD4fvMOry6t8smGGc53AqQQcPHIRM9QBAPQYDq2JQ-_uhKYRJND1Dy3szTVFSg6zpZnrwK4pyy5cKx-dJIjk8l2YR79LgWV7Gacf6YMtvJfy_ZKxcBd28gqszX7YThOes_2BxJlfMze7qZmoE-XQKHcjOV5pBGws-bffNCKKJFmtsAKS3Esy3z0hPcG8wyPDMBZ0H1z_UmyFRcIf_0EXILYCrLzRJOvpN4q4HbXZ64hAaiNx-deyVNe_mDjNeO63IYKZB-Iep-Vb5Mdzm2p5_PHmbV0_MnngMKBH9aBNZb4AxaadNzJvmH7nDg5RBzcHFg.jpg"
-    ]
-   ],
-   "src": "➖\n📣\n#Twitter\n📣\n➖\n🔸\nRockstar Games\ncomunica:\nGrazie alla community per l'enorme supporto a Grand Theft Auto VI.\nSiamo onorati di essere candidati per il premio Players' Voice a thegameawards.\nPuoi votare per GTAVI nel Round 1, fino alle 03:00 di domani (ora di Roma) su\nhttps://thegameawards.com/brackets/players-voice-1\n🎯\n@GTA6info",
-   "title": "📣 Rockstar Games: спасибо за поддержку GTA VI",
-   "big": false
-  },
-  {
    "id": "mir_gta6/1090",
    "text": "😳 <b>Случайных встреч в GTA 6 около 500</b>\n\nВ GTA 4 их было <b>31</b>, в пятой части - <b>63</b>.\n\nА в GTA 6 их в районе <b>500</b>.\n\n<blockquote>🤯 - хочу все 500\n🤨 - многовато</blockquote>\n\n🇺🇸 😳 <b>Around 500 random encounters in GTA 6</b>\n\nGTA 4 had <b>31</b>, the fifth game had <b>63</b>.\n\nGTA 6 has around <b>500</b>.\n\n<blockquote>🤯 - I want all 500\n🤨 - that's too many</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
    "media": [
@@ -1113,6 +1108,19 @@
    ],
    "src": "В GTA 4 было 31 случайных встреч, в 5 части их было 63.\nА в GTA 6 их в районе 500\n😳",
    "title": "😳 Случайных встреч в GTA 6 около 500",
+   "big": false
+  },
+  {
+   "id": "dtfru/71592",
+   "text": "🎮 <b>GTA VI забрала 40% игрового времени на PS5 в США</b>\n\nЗа неделю релиза в США на GTA VI пришлось <b>40%</b> всего игрового времени на PS5.\n\nНа Xbox Series X|S во всём мире - столько же.\n\n<blockquote>🔥 - полностью заслуженно\n🤨 - цифры дутые</blockquote>\n\n🇺🇸 🎮 <b>GTA VI took 40% of all PS5 playtime in the US</b>\n\nIn its release week, GTA VI accounted for <b>40%</b> of all gaming time on PS5 in the US.\n\nOn Xbox Series X|S worldwide - the same.\n\n<blockquote>🔥 - fully deserved\n🤨 - the numbers are inflated</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/CD_OmxJdCDg1LjsZP1euqXq410gPd2CJIweZ8bYIeyCqIW56kz6bzDtcb2SUXWM6RJQCMuciKmiHcGNwaqQQmcC4scbpS-Tw3a8RrAnemvG7vZ3xMKK1tHPsEZm2dKfGwNf1nv_yYL1pojE2aZyQwfvIHt8OUEhwvBbf1KxSmnPqtQJmpX5Q1LkDR25WKRJmRovDUl6LOc66i3iRvY7v68CvnZwwtL2NliqpgRy9AVSJN3ALdUPjMQI82bXlZCUX-NfexZkVZW-BYrjf7F8iT-JIzCCotPoDCEYFjIUqqAYCDVD4pslEe-4ngw0HHTbGRSURWJFbjIIPfRe4XFmCKA.jpg"
+    ]
+   ],
+   "src": "На GTA VI за неделю релиза в США пришлось 40% всего игрового времени на PS5\nНа Xbox Series X|S во всём мире — столько же.",
+   "title": "🎮 GTA VI забрала 40% игрового времени на PS5 в США",
    "big": false
   }
  ]
