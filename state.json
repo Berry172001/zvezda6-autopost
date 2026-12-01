@@ -456,6 +456,8 @@
   "ixbtgames/122214",
   "ixbtgames/122215",
   "ixbtgames/122216",
+  "ixbtgames/122217",
+  "ixbtgames/122218",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1065,6 +1067,12 @@
    "title": "😳 Случайных встреч в GTA 6 около 500",
    "id": "mir_gta6/1090",
    "at": "2026-12-01T11:27+03:00"
+  },
+  {
+   "src": "На GTA VI за неделю релиза в США пришлось 40% всего игрового времени на PS5\nНа Xbox Series X|S во всём мире — столько же.",
+   "title": "🎮 GTA VI забрала 40% игрового времени на PS5 в США",
+   "id": "dtfru/71592",
+   "at": "2026-12-01T11:43+03:00"
   }
  ],
  "queue": [
@@ -1106,19 +1114,6 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
-  },
-  {
-   "id": "dtfru/71592",
-   "text": "🎮 <b>GTA VI забрала 40% игрового времени на PS5 в США</b>\n\nЗа неделю релиза в США на GTA VI пришлось <b>40%</b> всего игрового времени на PS5.\n\nНа Xbox Series X|S во всём мире - столько же.\n\n<blockquote>🔥 - полностью заслуженно\n🤨 - цифры дутые</blockquote>\n\n🇺🇸 🎮 <b>GTA VI took 40% of all PS5 playtime in the US</b>\n\nIn its release week, GTA VI accounted for <b>40%</b> of all gaming time on PS5 in the US.\n\nOn Xbox Series X|S worldwide - the same.\n\n<blockquote>🔥 - fully deserved\n🤨 - the numbers are inflated</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/CD_OmxJdCDg1LjsZP1euqXq410gPd2CJIweZ8bYIeyCqIW56kz6bzDtcb2SUXWM6RJQCMuciKmiHcGNwaqQQmcC4scbpS-Tw3a8RrAnemvG7vZ3xMKK1tHPsEZm2dKfGwNf1nv_yYL1pojE2aZyQwfvIHt8OUEhwvBbf1KxSmnPqtQJmpX5Q1LkDR25WKRJmRovDUl6LOc66i3iRvY7v68CvnZwwtL2NliqpgRy9AVSJN3ALdUPjMQI82bXlZCUX-NfexZkVZW-BYrjf7F8iT-JIzCCotPoDCEYFjIUqqAYCDVD4pslEe-4ngw0HHTbGRSURWJFbjIIPfRe4XFmCKA.jpg"
-    ]
-   ],
-   "src": "На GTA VI за неделю релиза в США пришлось 40% всего игрового времени на PS5\nНа Xbox Series X|S во всём мире — столько же.",
-   "title": "🎮 GTA VI забрала 40% игрового времени на PS5 в США",
-   "big": false
   }
  ]
 }
