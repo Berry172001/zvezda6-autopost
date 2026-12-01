@@ -161,6 +161,7 @@
   "dtfru/71601",
   "dtfru/71602",
   "dtfru/71604",
+  "dtfru/71606",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -268,6 +269,7 @@
   "igromania/87641",
   "igromania/87642",
   "igromania/87643",
+  "igromania/87644",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -636,6 +638,7 @@
   "vgtimes/95103",
   "vgtimes/95110",
   "vgtimes/95111",
+  "vgtimes/95113",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -1202,6 +1205,12 @@
    "title": "🤕 Неофициальные порты GTA 6 и Ocarina of Time: мнение",
    "id": "vgtimes/95110",
    "at": "2026-12-01T16:31+03:00"
+  },
+  {
+   "src": "По оценкам аналитиков, продажи GTA 6 уже\nпревысили\n57 млн копий. Среди других самых успешных новинок 2026 года:\n•  Meccha Chameleon — 20 млн копий;\n•  EA Sports FC 27 — 14,2 млн копий;\n•  How to Fish — 12,2 млн копий;\n•  Forza Horizon 6 — 9 млн копий;\n•  Resident Evil Requiem — 8,8 млн копий.\nРелиз GTA 6 также негативно сказался на доходах Steam — показатели ноября 2026-го немного уступают уровню 2025-го. Впрочем, за 11 месяцев сервис Valve уже заработал практически столько же, сколько за весь прошлый год, так что у Steam всё будет отлично.",
+   "title": "💰 GTA 6 - 57 млн",
+   "id": "igromania/87644",
+   "at": "2026-12-01T19:36+03:00"
   }
  ],
  "queue": [
