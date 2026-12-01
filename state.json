@@ -28,6 +28,7 @@
   "GTA6_6/1111",
   "GTA6_6/1112",
   "GTA6_6/1113",
+  "GTA6_6/1115",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -288,6 +289,7 @@
   "igry_na_pk_onlayn/23588",
   "igry_na_pk_onlayn/23589",
   "igry_na_pk_onlayn/23590",
+  "igry_na_pk_onlayn/23591",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -535,6 +537,7 @@
   "mir_gta6/1089",
   "mir_gta6/1090",
   "mir_gta6/1091",
+  "mir_gta6/1092",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -563,6 +566,7 @@
   "vgtimes/95100",
   "vgtimes/95101",
   "vgtimes/95102",
+  "vgtimes/95103",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -1170,6 +1174,19 @@
    ],
    "src": "Моддинг GTA VI, обстановка: в игру завезли Балерину Капучину, которая летит на самолёте Бомбардиро Крокодило.\nПК-бояре, вы довольны?\n🎮\nКиберТопор — Подписаться",
    "title": "🎮 В GTA VI завезли Балерину Капучино",
+   "big": true
+  },
+  {
+   "id": "igry_na_pk_onlayn/23591",
+   "text": "😄 <b>У Rockstar отличное чувство юмора</b>\n\nВ GTA VI на вас могут напасть грабители, которые похожи на модельки Джейсона и Люсии из сливов <b>2022</b> года.\n\nВстречали их?\n\n<blockquote>❤ - Встречал их\n👀 - Не попадались</blockquote>\n\n🇺🇸 😄 <b>Rockstar have a great sense of humor</b>\n\nIn GTA VI, robbers that look like the Jason and Lucia models from the <b>2022</b> leaks can attack you.\n\nHave you met them?\n\n<blockquote>❤ - Met them\n👀 - Haven't run into them</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/LLszFByrXsDJILKSoBZ9MppvjZJkZWgizPJHKt-JZ0PxMclTBm-kPbuDVxV2B_7c0YAYyfYhAD3uJ2rSP5HjG2xAoGbdBwf7_gNjtIzZCuqM2dUwk_dsxDqHntBSI7zTJkALGA7tiPFEleOo9nUs1ONeJ0W67zvKFZ8hcc8r2NOgrr9SsTmYtIT5iOY9-hPPSmTB-GrH64h-w6x4gFsZ0JdzvMI6kwjteVmgbOYAiIqTXlBPN_ZJKN8Xa8j53WkfilCLE-_9SduIqgwLXBYD4o9czykdesnwI-IUldKmr0Cp0GLXrgH1Ogxo2kLTjQriFLv6fMQoY6x0me6iNYI35Q"
+    ]
+   ],
+   "src": "😄\nRockstar имеют отличное чувство юмора\nВ\nGTA VI\nна вас могут напасть грабители, которые похожи на\nмодельки Джейсона и Люсии\nиз сливов 2022 года\nВстречали их?\n🎮\nИгры ПК",
+   "title": "😄 У Rockstar отличное чувство юмора",
    "big": true
   }
  ]
