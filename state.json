@@ -136,6 +136,7 @@
   "dtfru/71588",
   "dtfru/71589",
   "dtfru/71590",
+  "dtfru/71591",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -278,6 +279,7 @@
   "igry_na_pk_onlayn/23586",
   "igry_na_pk_onlayn/23587",
   "igry_na_pk_onlayn/23588",
+  "igry_na_pk_onlayn/23589",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -446,6 +448,9 @@
   "ixbtgames/122209",
   "ixbtgames/122210",
   "ixbtgames/122211",
+  "ixbtgames/122212",
+  "ixbtgames/122213",
+  "ixbtgames/122214",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -503,6 +508,7 @@
   "mir_gta6/1087",
   "mir_gta6/1088",
   "mir_gta6/1089",
+  "mir_gta6/1090",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1035,6 +1041,12 @@
    "title": "🆗 В США появился свой Джейсон Дюваль",
    "id": "gta6deluxe/2549",
    "at": "2026-12-01T10:42+03:00"
+  },
+  {
+   "src": "PS5 массово перегреваются и выходят из строя после запуска GTA VI – сервисы не справляются\nПольский сервис по ремонту консолей сообщил о наплыве владельцев PS5 и Xbox после выхода GTA VI прекратил приём новых устройств до конца 2026 года.",
+   "title": "😱 PS5 массово перегреваются после запуска GTA VI",
+   "id": "ixbtgames/122211",
+   "at": "2026-12-01T10:57+03:00"
   }
  ],
  "queue": [
@@ -1078,19 +1090,6 @@
    "big": true
   },
   {
-   "id": "ixbtgames/122211",
-   "text": "😱 <b>PS5 массово перегреваются после запуска GTA VI</b>\n\nПольский сервис по ремонту консолей сообщил о наплыве владельцев PS5 и Xbox после выхода GTA VI и прекратил приём новых устройств до конца <b>2026</b> года.\n\n<blockquote>😱 - это массовая проблема\n🤔 - единичные случаи</blockquote>\n\n🇺🇸 😱 <b>PS5s are massively overheating after GTA VI launch</b>\n\nA Polish console repair service reported a surge of PS5 and Xbox owners after GTA VI's release and stopped accepting new devices until the end of <b>2026</b>.\n\n<blockquote>😱 - it's a widespread problem\n🤔 - isolated cases</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/quibEPkZ8cW-ax0nuNgfYSwXyK_GzujD-DakpwTiy-Jl3soY9gkphemVH2WCLPD2D4oRYx9eatcmM28-NtuS-O-8HwO6T1IVM-vgpyxpCvQCgC8ac7qC7LquMLmwTsRtHScjrjo47Hc6w_6hTxo-Rnun5EPl3uiDKdbTRRAjLJiwyvkhqplqe2HN14tidgKxaCc1VEVQt7Df-uszeaJj1ILnWGtI2CrTqcEcSIAXIiXLoxpq02pJ-3IwTjoErueGiSNe604h4Mqdk10FFdgAFmRr7Ts4z3ALXeaHaBcnjYm85_0d9IUpfQ-3aakgInk5ellkVPHrY-NKtIOlMafnig.jpg"
-    ]
-   ],
-   "src": "PS5 массово перегреваются и выходят из строя после запуска GTA VI – сервисы не справляются\nПольский сервис по ремонту консолей сообщил о наплыве владельцев PS5 и Xbox после выхода GTA VI прекратил приём новых устройств до конца 2026 года.",
-   "title": "😱 PS5 массово перегреваются после запуска GTA VI",
-   "big": false
-  },
-  {
    "id": "GTA6info/3039",
    "text": "📣 <b>Rockstar Games: спасибо за поддержку GTA VI</b>\n\nRockstar Games поблагодарила сообщество за огромную поддержку Grand Theft Auto VI.\n\n«Мы почтены номинацией на премию Players' Voice на The Game Awards», - пишет Rockstar.\n\n▫️ Голосовать за GTAVI можно в первом раунде\n▫️ До <b>03:00 завтра</b> по римскому времени\n\n<blockquote>🔥 - Отдам голос\n🤔 - Гляну список</blockquote>\n\n🇺🇸 📣 <b>Rockstar Games: thanks for supporting GTA VI</b>\n\nRockstar Games thanked the community for its enormous support of Grand Theft Auto VI.\n\n\"We're honored to be nominated for the Players' Voice award at The Game Awards,\" Rockstar said.\n\n▫️ Round 1 voting for GTAVI is open\n▫️ Until <b>3:00 AM tomorrow</b> (Rome time)\n\n<blockquote>🔥 - I'll vote\n🤔 - I'll check the list</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
    "media": [
@@ -1101,6 +1100,19 @@
    ],
    "src": "➖\n📣\n#Twitter\n📣\n➖\n🔸\nRockstar Games\ncomunica:\nGrazie alla community per l'enorme supporto a Grand Theft Auto VI.\nSiamo onorati di essere candidati per il premio Players' Voice a thegameawards.\nPuoi votare per GTAVI nel Round 1, fino alle 03:00 di domani (ora di Roma) su\nhttps://thegameawards.com/brackets/players-voice-1\n🎯\n@GTA6info",
    "title": "📣 Rockstar Games: спасибо за поддержку GTA VI",
+   "big": false
+  },
+  {
+   "id": "mir_gta6/1090",
+   "text": "😳 <b>Случайных встреч в GTA 6 около 500</b>\n\nВ GTA 4 их было <b>31</b>, в пятой части - <b>63</b>.\n\nА в GTA 6 их в районе <b>500</b>.\n\n<blockquote>🤯 - хочу все 500\n🤨 - многовато</blockquote>\n\n🇺🇸 😳 <b>Around 500 random encounters in GTA 6</b>\n\nGTA 4 had <b>31</b>, the fifth game had <b>63</b>.\n\nGTA 6 has around <b>500</b>.\n\n<blockquote>🤯 - I want all 500\n🤨 - that's too many</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/UGCFcPwZQnkrBl6aRm5A3wXgaRzns7b1rO0pOUkFTgx48fVgUDwd8EUGKty701QB8aZpNmlMasGWRkfaSwb6zekQjEPmOxX78zfbRX6pvfoLio0BbMokzSpTJRlB54R8fz54pBKZuHYYf4jijnvAvuYH2Nz0hps2Bk7xxXMifdwe5bhp9wUyxWiP3kU81s8LY4oQrYkZ-csyQgzungoMZpy33iA_8BfbgbtkPUbwBlf7rFD3Qgx5jy2gBta0sdXnX4vOf7lsHdXSEV4di3OwP-zBqTXprnadNAswQ1iCOn7rWo4vp2KHGB0WW7rOyq941tL00rA1i1taDsHMhtyc7A.jpg"
+    ]
+   ],
+   "src": "В GTA 4 было 31 случайных встреч, в 5 части их было 63.\nА в GTA 6 их в районе 500\n😳",
+   "title": "😳 Случайных встреч в GTA 6 около 500",
    "big": false
   }
  ]
