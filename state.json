@@ -139,6 +139,7 @@
   "dtfru/71590",
   "dtfru/71591",
   "dtfru/71592",
+  "dtfru/71593",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -466,6 +467,8 @@
   "ixbtgames/122222",
   "ixbtgames/122223",
   "ixbtgames/122224",
+  "ixbtgames/122225",
+  "ixbtgames/122226",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -490,6 +493,7 @@
   "kanobu_ru/31909",
   "kanobu_ru/31910",
   "kanobu_ru/31919",
+  "kanobu_ru/31920",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -525,6 +529,7 @@
   "mir_gta6/1088",
   "mir_gta6/1089",
   "mir_gta6/1090",
+  "mir_gta6/1091",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1088,6 +1093,12 @@
    "title": "💥 GTA VI может получить сюжетные DLC",
    "id": "gta6deluxe/2550",
    "at": "2026-12-01T12:13+03:00"
+  },
+  {
+   "src": "Игроки считают титры GTA VI косвенным доказательством того, что Rockstar работает над сиквелом L.A. Noire\nПока теория звучит убедительно.",
+   "title": "🔍 Титры GTA VI - намёк на сиквел L.A. Noire?",
+   "id": "dtfru/71593",
+   "at": "2026-12-01T12:28+03:00"
   }
  ],
  "queue": [
