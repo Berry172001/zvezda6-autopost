@@ -197,6 +197,7 @@
   "gta6deluxe/2554",
   "gta6deluxe/2555",
   "gta6deluxe/2556",
+  "gta6deluxe/2557",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -555,6 +556,11 @@
   "ixbtgames/122258",
   "ixbtgames/122259",
   "ixbtgames/122260",
+  "ixbtgames/122261",
+  "ixbtgames/122262",
+  "ixbtgames/122263",
+  "ixbtgames/122264",
+  "ixbtgames/122265",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1247,6 +1253,12 @@
    "title": "🤣 «Гейбу не придётся продавать яхту»",
    "id": "ixbtgames/122255",
    "at": "2026-12-01T21:15+03:00"
+  },
+  {
+   "src": "🔫\nВ GTA VI нашли способ ДУБЛИРОВАТЬ и продавать машины\n— для бага понадобится всего один свободный гараж и телефон Джейсона\nКак повторить:\n😀\nПриезжайте в любой свободный гараж и на машине, которую хотите скопировать\n😀\nЗаезжайте внутрь, припаркуйте автомобиль и снова садитесь за руль\n😀\nВыезжайте из гаража и открывайте телефон\n😀\nЗапускайте приложение\nScooter Bros\n, переходите в раздел и выбирайте любую машину которая стоит в ДРУГОМ гараже\n😀\nНажимайте «Заказать» через BuckMe. Если вы оказались на крыше своей машины, то вы всё сделали верно\n😀\nВозвращайтесь в гараж — внутри вас должна ждать копия а",
+   "title": "🔫 Баг на дублирование и продажу машин в GTA VI",
+   "id": "gta6deluxe/2556",
+   "at": "2026-12-01T21:38+03:00"
   }
  ],
  "queue": [
@@ -1355,23 +1367,6 @@
    "big": true
   },
   {
-   "id": "gta6deluxe/2556",
-   "text": "🔫 <b>Баг на дублирование и продажу машин в GTA VI</b>\n\n▫️ Приезжайте в <b>один</b> свободный гараж на машине, припаркуйтесь и садитесь за руль\n▫️ Выезжайте, откройте телефон Джейсона и запустите Scooter Bros\n▫️ Выберите машину из другого гаража и нажмите «Заказать» через BuckMe\n▫️ На крыше? Всё верно. Вернитесь в гараж, там копия. Садитесь и выезжайте наружу\n\nДве одинаковые машины вместо одной\n\n<blockquote>👍 - Попробую\n👎 - Не буду</blockquote>\n\n🇺🇸 🔫 <b>GTA VI glitch to duplicate and sell cars</b>\n\n▫️ Drive to one empty garage in car to copy, park and get back in\n▫️ Drive out, open Jason's phone and launch Scooter Bros\n▫️ Pick car from another garage and tap Order via BuckMe\n▫️ On roof? It worked. Return to garage, get in copy and drive outside\n\nTwo identical cars instead of one\n\n<blockquote>👍 - Try the glitch\n👎 - Won't risk it</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/483dcead8a.mp4?token=N76OEpVNWWZ5if0lvQx4N-fmwgCrSNm-MmoVI4XP9hwxI1Goa567epzOnIWTV0RJjr5ouXPqN-Lv66-XvKfVtiUpGdxO0K9NY9gW0McAMwe8urtGIdgUojpf0h1YnGM4Ry_mwfYgyyWANo9341xyGW1ZuHUyL0yCJA-afRuYzvkvkaojfbZQxLglVCclBV08oP49upZ0VddvdNRFOsasuJjZRNailMXB3_HJIPM9UrPz6KbZRYiBB64ULHIO_21k--eDSUv7NRcj0bTeipiz_6o7vxbffgMS-U81bhlA-5Egw3ylBIqcXDOgzta3Ed7etUhobaYweMCAezYbXDCx1gFOmTdk_VaijMyqMEpuP9jLzrSuzmp4H0d8WoRSkw0ZWe-u5INlNB-4AjYmS-aM2pGZHHiYhNvpc_jbncWbeuRMSjkgw5SL-pNJUduNIJPHLsEqUG3XPVXgh0FjdZcUk0ysfQFTQ_hdQabBbF9vScYeNL1Bp7oThSTKTB06TZjqqMfeVKNPxV9rihkEDOXQwvkfiewd6T_ZsdsdufOTG2nmMwa97Vyh-gzESlIrjcjnisR1xM3rxATVdOO2W05JmYxkvQC-x-NRdmiEBosQJYJvdGyADX70G4N5Sn-uILvSCFQqn6ymZ6jLfpWaSToz9zJXfDAkKQpcOU0K_oZhmYE"
-    ],
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/483dcead8a.mp4?token=N76OEpVNWWZ5if0lvQx4N-fmwgCrSNm-MmoVI4XP9hwxI1Goa567epzOnIWTV0RJjr5ouXPqN-Lv66-XvKfVtiUpGdxO0K9NY9gW0McAMwe8urtGIdgUojpf0h1YnGM4Ry_mwfYgyyWANo9341xyGW1ZuHUyL0yCJA-afRuYzvkvkaojfbZQxLglVCclBV08oP49upZ0VddvdNRFOsasuJjZRNailMXB3_HJIPM9UrPz6KbZRYiBB64ULHIO_21k--eDSUv7NRcj0bTeipiz_6o7vxbffgMS-U81bhlA-5Egw3ylBIqcXDOgzta3Ed7etUhobaYweMCAezYbXDCx1gFOmTdk_VaijMyqMEpuP9jLzrSuzmp4H0d8WoRSkw0ZWe-u5INlNB-4AjYmS-aM2pGZHHiYhNvpc_jbncWbeuRMSjkgw5SL-pNJUduNIJPHLsEqUG3XPVXgh0FjdZcUk0ysfQFTQ_hdQabBbF9vScYeNL1Bp7oThSTKTB06TZjqqMfeVKNPxV9rihkEDOXQwvkfiewd6T_ZsdsdufOTG2nmMwa97Vyh-gzESlIrjcjnisR1xM3rxATVdOO2W05JmYxkvQC-x-NRdmiEBosQJYJvdGyADX70G4N5Sn-uILvSCFQqn6ymZ6jLfpWaSToz9zJXfDAkKQpcOU0K_oZhmYE"
-    ]
-   ],
-   "src": "🔫\nВ GTA VI нашли способ ДУБЛИРОВАТЬ и продавать машины\n— для бага понадобится всего один свободный гараж и телефон Джейсона\nКак повторить:\n😀\nПриезжайте в любой свободный гараж и на машине, которую хотите скопировать\n😀\nЗаезжайте внутрь, припаркуйте автомобиль и снова садитесь за руль\n😀\nВыезжайте из гаража и открывайте телефон\n😀\nЗапускайте приложение\nScooter Bros\n, переходите в раздел и выбирайте любую машину которая стоит в ДРУГОМ гараже\n😀\nНажимайте «Заказать» через BuckMe. Если вы оказались на крыше своей машины, то вы всё сделали верно\n😀\nВозвращайтесь в гараж — внутри вас должна ждать копия а",
-   "title": "🔫 Баг на дублирование и продажу машин в GTA VI",
-   "big": false
-  },
-  {
    "id": "ixbtgames/122258",
    "text": "👀 <b>Rockstar исправила любимый баг, фанаты ломают камеру заново</b>\n\nRockstar исправила любимый баг фанатов GTA VI. Но игроки нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица.\n\nОфициальный режим с видом от первого лица пока так и не добавили.\n\n<blockquote>🤔 - Нужен официальный вид от первого лица\n🤨 - Хватает фанатского способа</blockquote>\n\n🇺🇸 👀 <b>Rockstar fixed the fan-favorite bug, players break the camera anew</b>\n\nRockstar fixed the fan-favorite bug in GTA VI. But players found a new way to \"break\" the camera to get a first-person view.\n\nThe official first-person mode still hasn't been added.\n\n<blockquote>🤔 - Add an official first-person view\n🤨 - The fan method is enough</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
    "media": [
@@ -1395,6 +1390,51 @@
    ],
    "src": "MGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5\nИгроки смогут пройти новинку с полной локализацией.",
    "title": "🎮 GTA VI с русской озвучкой на PlayStation 5",
+   "big": false
+  },
+  {
+   "id": "gta6deluxe/2557",
+   "text": "🚗 <b>Собрали новую пачку машин из GTA VI</b>\n\nЕдем дальше: лутаем и переоформляем на себя.\n\nТут есть Ford Raptor в американском флаге, Camaro, Jeep, Honda в леопарде, розовая BMW и автодом с надувным фламинго на крыше. Сохраняем себе и показываем кентам.\n\n<blockquote>🔥 - тачки огонь\n🤣 - цирк на колёсах</blockquote>\n\n🇺🇸 🚗 <b>Collected a new batch of cars from GTA VI</b>\n\nRolling on: we loot them and claim them as our own.\n\nThere's a Ford Raptor with an American flag, a Camaro, a Jeep, a leopard-print Honda, a pink BMW, and an RV with an inflatable flamingo on the roof. We keep them and show them off to the boys.\n\n<blockquote>🔥 - dope cars\n🤣 - a circus on wheels</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Q0nIhDMcdHUQSiuyQR-TPtckJ3CEdpDH8DUkn66k6q3sGQgmBC366yHrA9HZkfyWkflx9pqmMjFJcO9VGMvk6d2jiSjM8yOLKeCdjXqCpNhATtKoQnu-8sPCG3ppa_H3v8k_bQ8DFyIVtu9HECs05YJv-bo1jDp8AbtIO96edMaju1PZw5R3BpC-t9ipBucaW1w4vqZ39B7o5d9pjqGO_QALM8oYBuAQbK1vEna25aYH-NG7zRHUQFSW1TQCG5UyvRAVo6aoLmQZRrEiTnOBJb2FdI0oOfElysfsGDkIMXEoB3vFjQ0DLHXo9G8gD2CRc6sETjuGkn_FWAaoRQh81A.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/joH_8dPut5Iv1Qwrn3HRn0u_KAZ5G4_ltuNjraxuLWtsWyV9SrMTxUMzP2W_VmQj6DQ-zZfkA2cAPUlbkq0KHDwtxDRGtntYRu8_Vjoo8AxmEKceXQSzG52vc4nQqyEvMdNuizRSxMPpPmIsgaWOzTjftwIisPWSKQpFshHKvLzgrGzeyAUqEj56_lCsMnsgpszfTIuMgYdWPg1FRyvhzYHdcfyzZ2oTO6NlPiYDdJ4pxODbbf37hH5JnzA8K3ebxVS9IUR88ZhU4BPRWN4wmtKeQXvmXhdgxY64qsN5t_a0u_m8OWoe42txN3qEV1xLmIgC6pjvDGNxEjbCv-Y0oA.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Y6FJBHPE6tm_BUz8dJA8H5TkG1sJPlZQu0pYKEjkqHHFoyDINpzNY1M7Zt1AsJFUh120rSUDxAddDyJ6EyWtvj5lXUV2mMUF3m_yGsaiGdmpi9BNe-KMz2s6Rtp-ecpt-8OZ3MhdsHwvhizSX5-pIxJkn1D2r__wO4HWZ1lo0O3Lyg51JvcoN-pfpxAZKQQ7xOobhfrcqWa5nJpweD6LuqCYi4k-rtWzWn48dCny7TUVI3ZaQKgmOub7zoFF6zPkv1hYI1VvzJKN9Jr2zj5418wt4DmSGJb7DQXJnefUNgTAN3u8izaGeO00yPVFOEqKE9uEc9v1ccR7rmR4uvTV-Q.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/oU8nJdPqnN9OOjitGLCdcsV5jEXuuXydcHAd2OpYXk-JJ7G3hrxk0ekn8gJbB7YTTWFfGVhzTuB7yKls0S9RynM_8sPEP92UmXaJSagbVCd8Ns6YaWEIoM-ou8OXYhDp3Y6cx-ba8izwRTiCWK2ILxdOml7T5Fmo0TUgoIjpZZzuHRxTJDWfdW3FFmKEm8eEWDyZoLYJxeXFdUZTaL2S5jRqkDTWVlWmpgLIDqMwNeqbGQ87NphlexnkdN8LCAzrRw_fpcBa1n2JVZUhL3m9jsQ-CJb_iNiczCpNGPCoo5Xg0ZPlLeyqpACziC_QbyvgbXgV7z68hJ_sXRBJXKFyFQ.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/cdimnkn71oqa0t1oxZvN1WFqFyBUI_HvZbtaYUvMdfXwHPOLIJ0BKa97NHTjkYir_sT12Qr9ymE117Um9KZdYnlMmzqZLEhyA2z40yw2oqgZ9tqC4Qh9ljWV1m3y7lKAoEmeb08pfMiksj_e50825v5W_HQtCdPYXsNJYw74-NcFtNDnNOinS9Cserdjcb3pzuHXDlO9rlo2vu4GpLk0CVViWrMdMZkInqKBI76rkzlpF-tXpY3fybVNl7srVH5gt4B0EmXgc845phRqkYId5tsByouMHcmSe8uvtemHQ6Il5Xv0L3sIyu8AqIZPIrqxMy6ooIMgKWJoTWNYgHf3rg.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Y8DXPzo5qDsL8kFBR02zTM9t42Mjdqbthjgv6vGxLtDufOfQgrpo5YaMCq9FxiPMSdZaTu41DarG4LLemErDEIjaaq7HbFaJn5s4ocIyMq6TRk831hd5R48XlZuOSCJEYoNXJhVglUPy_ITRvU7DF24N1NDRgKJ49JABwC7nRMy7kfGfWP4uvsr_TqC2slXqJ5mSvej17CawrfFkIjPnn4MGnk4h9tapvIie8K7KA10l8Qia4Mq8X797IEOOajxsadPIwAGFzWwQyKNLX6Qg-QBi2a8HTLq7S1rw_xL1pNU8mw108j2pIfvuErJVYrGHXNhCPVkSBkaqitwQDSPoMg.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/cwKad5QIFHuKr5eAHL9f6HBuxLTWXRO8CKS9-Q6MZUNs4GvsPucPH_SN_fc7DzLAVkc4UfChVRIlJTtoyI6sJ6JTXCFbAgtMxqFKqCZZ8X7LfGZG0w-ZYEkSgjCeeQ3MR_GXHpSufe9JMxPSFu7g9oV7rehoVXw0tCvK1Q7ZN23kpFav7TrzVeYpWmfvU-FJbEuDeERUrgDJVYyQE5uiggi9qDyDumO5HLX_cAAzx1v0Pxc1ypxtruHuf-K4QqMxdjxCQ7zSkQVqzI-5t8V0ATt9hyZAedCCeQgXJ3oU9Oo0kDb60KCGVcYHwoOpVf4BAOhoFL2vCedlyX8hQQypBA.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/gWfMDhU-t2265TjdIoodpIxm4DXkpNmfFP9CIgeq6mEN5qnD8pY955AVWLdMvUnq4cMWULaF0il48FfxQ1Qnj2TPQ7nkuWpiRYWPA1qEx7h4mO3AIY2oQ4te70G9Rbntc0wuhpKaZWfH6jSbGfXsKVY703Lm6Gp36uZ9oOXMUMeDRpOTX5KcBXy9AerUjKDr4430Mrx4hR_T6RgxirJ15Q7fHjf8e3ZbnizBR2lNaR_ICpQCgXaZRN3q0qwQNol593nWNXf0KtHFDaQQ4mOVrmYNDwsPl4MJFq14-RL3E83N2FF3-0Wks9u6ePSgbuGFdPFL_fqQq7s_NW8PqMxfpg.jpg"
+    ],
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/C1Bv2SUX-xC1uV8nR636c5JT7k_thzXbwMyCTCLtIh2ofePx2lSaaDJBznjRgIXtaKtgeTFIZds5fTrDQMXQLsTCVd1Hadtjrm2TcMtXf66l4L87jCQaYW9XCFA97HA8pW1aUt3UYodTQGq7ozP8lKKOjutfvcbt4Pd_ZWF2T5ofUomU7xCmjqgRWyD84sVKEefDU4QcpvyaQMJbzC2bN0Y9J75SpE-UZvabIFfixZOKG5ACguME6jjGuViOIAv5OMcZJLhPX7RcEgOozwbfGpcpO5qwNnh8thKPdy2PQ0p0Fzpk6XDIAfKvIj4VpbOVo6PJB_Q9qgmEponPycZIew.jpg"
+    ]
+   ],
+   "src": "🤪\nЕдем дальше: собрали новую пачку машин из GTA VI — лутаем и переоформляем на себя  Тут есть Ford Raptor в американском флаге, Camaro, Jeep, Honda в леопарде, розовая BMW и автодом с надувным фламинго на крыше  / сохраняем себе и показываем кентам /\n😀\nПодписаться…",
+   "title": "🚗 Собрали новую пачку машин из GTA VI",
    "big": false
   }
  ]
