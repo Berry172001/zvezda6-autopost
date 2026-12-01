@@ -87,6 +87,7 @@
   "cybers/40668",
   "cybers/40669",
   "cybers/40670",
+  "cybers/40671",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -453,6 +454,8 @@
   "ixbtgames/122212",
   "ixbtgames/122213",
   "ixbtgames/122214",
+  "ixbtgames/122215",
+  "ixbtgames/122216",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -476,6 +479,7 @@
   "kanobu_ru/31903",
   "kanobu_ru/31909",
   "kanobu_ru/31910",
+  "kanobu_ru/31919",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -1055,6 +1059,12 @@
    "title": "📣 Rockstar Games: спасибо за поддержку GTA VI",
    "id": "GTA6info/3039",
    "at": "2026-12-01T11:12+03:00"
+  },
+  {
+   "src": "В GTA 4 было 31 случайных встреч, в 5 части их было 63.\nА в GTA 6 их в районе 500\n😳",
+   "title": "😳 Случайных встреч в GTA 6 около 500",
+   "id": "mir_gta6/1090",
+   "at": "2026-12-01T11:27+03:00"
   }
  ],
  "queue": [
@@ -1096,19 +1106,6 @@
    "src": "❗️\nПроект Whiplash выпустил первую сборку ПК-порта\n➖\n55.9 МБ через торрент\n➖\nОтдельные билды под AMD и NVIDIA\n➖\nНет поддержки Linux - сделают позже\n➖\nНужна своя копия игры - доставайте откуда хотите\n➖\nСвой лаунчер\n➖\nДефолтные настройки:\n1440p с апскейлом до 4К, включен рей-трейсинг\n➖\nПри первом запуске необходим \"прогрев\" кэша шейдеров для комфортной игры\nСсылки не предоставляем в целях безопасности —\nрекомендуем относиться к портам с осторожностью\n🌴\nGTA 6\n•\nНавигатор",
    "title": "❗️ Проект Whiplash выпустил первую сборку ПК-порта",
    "big": true
-  },
-  {
-   "id": "mir_gta6/1090",
-   "text": "😳 <b>Случайных встреч в GTA 6 около 500</b>\n\nВ GTA 4 их было <b>31</b>, в пятой части - <b>63</b>.\n\nА в GTA 6 их в районе <b>500</b>.\n\n<blockquote>🤯 - хочу все 500\n🤨 - многовато</blockquote>\n\n🇺🇸 😳 <b>Around 500 random encounters in GTA 6</b>\n\nGTA 4 had <b>31</b>, the fifth game had <b>63</b>.\n\nGTA 6 has around <b>500</b>.\n\n<blockquote>🤯 - I want all 500\n🤨 - that's too many</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/UGCFcPwZQnkrBl6aRm5A3wXgaRzns7b1rO0pOUkFTgx48fVgUDwd8EUGKty701QB8aZpNmlMasGWRkfaSwb6zekQjEPmOxX78zfbRX6pvfoLio0BbMokzSpTJRlB54R8fz54pBKZuHYYf4jijnvAvuYH2Nz0hps2Bk7xxXMifdwe5bhp9wUyxWiP3kU81s8LY4oQrYkZ-csyQgzungoMZpy33iA_8BfbgbtkPUbwBlf7rFD3Qgx5jy2gBta0sdXnX4vOf7lsHdXSEV4di3OwP-zBqTXprnadNAswQ1iCOn7rWo4vp2KHGB0WW7rOyq941tL00rA1i1taDsHMhtyc7A.jpg"
-    ]
-   ],
-   "src": "В GTA 4 было 31 случайных встреч, в 5 части их было 63.\nА в GTA 6 их в районе 500\n😳",
-   "title": "😳 Случайных встреч в GTA 6 около 500",
-   "big": false
   },
   {
    "id": "dtfru/71592",
