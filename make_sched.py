@@ -71,6 +71,9 @@ POSTS = [
    ["🔥 - These cars are fire", "👍 - Saved it"])),
 ]
 start = datetime.datetime(2026, 12, 2, 8, 0, tzinfo=datetime.timezone(datetime.timedelta(hours=3)))
+# уже были в канале (проверено по всем постам 1-173): программист, ачивка, перепрохождение, фото актёров, мод-меню, виньетка
+SKIP = {"viceloot/138", "viceloot/140", "GTA6_6/1107", "gta6news/3379", "viceloot/143", "GTA6_6/1113"}
+POSTS = [x for x in POSTS if x[0] not in SKIP]
 out = []
 for k, (src, text) in enumerate(POSTS):
     n = len(re.sub(r"<[^>]+>", "", text)); assert n <= 1024, (src, n)
