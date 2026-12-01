@@ -288,6 +288,9 @@ def main():
         if why: log("  мимо", p["id"], "—", why); continue
         recent = st["posted"][-60:] + [dict(src=q["src"], title=q["title"]) for q in queue]
         if re.search(r"(?i)новости недели|в новом (видео|выпуске)|смотрите (наше|новое) видео|скачать приложение", t): log("  реклама/чужое видео:", p["id"]); continue
+        if re.search(r"(?i)собрали (новую |очередную )?пачку", t): log("  подборка машин (текст источника не совпадает с картинками):", p["id"]); continue
+        if not p["videos"] and not p["big"] and re.search(r"(?i)(показал\w*|опубликовал\w*|вышел|выложил\w*|появил\w*)[^.\n]{0,40}(геймпле\w*|видео|ролик\w*|трейлер\w*|запис\w*)|озвучк", t):
+            log("  новость про видео, а у источника только картинка:", p["id"]); continue
         if is_dup(t, recent, key): log("дубль:", p["id"]); continue
         good = lambda o: o.strip().upper().startswith("SKIP") or (
             "<b>" in o and "вариант" not in o.lower() and not re.search(BAD_RELEASE, o) and not (re.search(r"(?i)онлайн|online", o) and not re.search(r"(?i)онлайн|online", t)) and not (re.search(r"(?i)(нас|нам|мы)", o.split("EN:")[0]) and not re.search(r"(?i)(нас|нам|мы)", t)) and not bad_extra(o, t) and 80 < len(o) < 1400 and bool(clean(o)))
