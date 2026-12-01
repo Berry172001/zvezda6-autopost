@@ -102,6 +102,7 @@
   "cybers/40679",
   "cybers/40680",
   "cybers/40681",
+  "cybers/40682",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -199,6 +200,7 @@
   "gta6deluxe/2555",
   "gta6deluxe/2556",
   "gta6deluxe/2557",
+  "gta6deluxe/2566",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -563,6 +565,7 @@
   "ixbtgames/122264",
   "ixbtgames/122265",
   "ixbtgames/122266",
+  "ixbtgames/122267",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -638,6 +641,7 @@
   "mir_gta6/1095",
   "mir_gta6/1096",
   "mir_gta6/1097",
+  "mir_gta6/1098",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1267,6 +1271,12 @@
    "title": "👀 Rockstar исправила любимый баг, фанаты ломают камеру заново",
    "id": "ixbtgames/122258",
    "at": "2026-12-01T21:53+03:00"
+  },
+  {
+   "src": "MGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5\nИгроки смогут пройти новинку с полной локализацией.",
+   "title": "🎮 GTA VI с русской озвучкой на PlayStation 5",
+   "id": "ixbtgames/122259",
+   "at": "2026-12-01T22:08+03:00"
   }
  ],
  "queue": [
@@ -1373,19 +1383,6 @@
    "src": "🫡\nСолид Снейка в Вайс-Сити заказывали?\nGTA 6 это\nвсе игры в одной\n— и стелс, и гонки, и рыбалка, и симс...\n❤️\n- с модами на ПК будет еще лучше\n⚡\n- Жду не дождусь РП проектов\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🫡 Солид Снейка в Вайс-Сити заказывали?",
    "big": true
-  },
-  {
-   "id": "ixbtgames/122259",
-   "text": "🎮 <b>GTA VI с русской озвучкой на PlayStation 5</b>\n\nMGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5.\n\nИгроки смогут пройти новинку с <b>полной локализацией</b>.\n\n<blockquote>👍 - Полная русская озвучка это топ\n🤨 - Лучше с субтитрами</blockquote>\n\n🇺🇸 🎮 <b>GTA VI with Russian voiceover on PlayStation 5</b>\n\nMGV Dubbing showed GTA VI gameplay with Russian dubbing on PlayStation 5.\n\nPlayers will be able to finish the new game with full localization.\n\n<blockquote>👍 - Full Russian dubbing is top tier\n🤨 - Better with subtitles</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/r7ooG1HwTKkfnDZy25yGRaG9MzYIo5s3JztOjjo2FWwRLa_rnAPJVML5bXeQ0Nkyl04YhJOmA54lEB8XPqq-h0nsLtIbsAqAarNA9VDd79asn0ePv5afPt6lJ5Mu-qz3GRxt9onBVolM6pmgLx2kV26wpPwhEHsXY8uanM3VOKd6Gvf95ZTyloaHlVHqIJBM1VpBsDl7O1wzOi9GKuutdU1bFiVKlPPQehEBsO3RJ3MAtc2u_7hrN2TXvw92UeQaTlhzPll3FBtELC6cL8HGif__pWaHO0aZzL7fiSfGfbdL7SqS6fQ7J9fGUXdC30c5JjO_WY_Uf-_kn5UZGgskQw.jpg"
-    ]
-   ],
-   "src": "MGV Dubbing показала геймплей GTA VI с русской озвучкой на PlayStation 5\nИгроки смогут пройти новинку с полной локализацией.",
-   "title": "🎮 GTA VI с русской озвучкой на PlayStation 5",
-   "big": false
   },
   {
    "id": "gta6deluxe/2557",
