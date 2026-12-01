@@ -103,6 +103,7 @@
   "cybers/40680",
   "cybers/40681",
   "cybers/40682",
+  "cybers/40683",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -170,6 +171,7 @@
   "dtfru/71608",
   "dtfru/71609",
   "dtfru/71619",
+  "dtfru/71620",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -571,6 +573,7 @@
   "ixbtgames/122267",
   "ixbtgames/122268",
   "ixbtgames/122270",
+  "ixbtgames/122271",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1289,6 +1292,12 @@
    "title": "🚗 Собрали новую пачку машин из GTA VI",
    "id": "gta6deluxe/2557",
    "at": "2026-12-01T22:23+03:00"
+  },
+  {
+   "src": "GTA VI, 007 First Light и Cairn вошли в тройку лучших игр 2026 года по версии журнала TIME\nВ список также попали RE Requiem, Control Resonant и Marvel's Wolverine.",
+   "title": "🗿 GTA VI в тройке лучших игр 2026 по версии TIME",
+   "id": "dtfru/71620",
+   "at": "2026-12-01T23:24+03:00"
   }
  ],
  "queue": [
