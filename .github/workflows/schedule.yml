@@ -1,6 +1,8 @@
 name: schedule
 on:
   workflow_dispatch:
+    inputs:
+      script: { default: schedule_posts.py }
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -10,7 +12,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -q telethon hachoir
-      - run: python schedule_posts.py
+      - run: python ${{ inputs.script || 'schedule_posts.py' }}
         env:
           TG_API_ID: ${{ secrets.TG_API_ID }}
           TG_API_HASH: ${{ secrets.TG_API_HASH }}
