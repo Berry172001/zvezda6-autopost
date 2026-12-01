@@ -169,6 +169,7 @@
   "gta6deluxe/2549",
   "gta6deluxe/2550",
   "gta6deluxe/2551",
+  "gta6deluxe/2552",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -240,6 +241,7 @@
   "igromania/87635",
   "igromania/87636",
   "igromania/87637",
+  "igromania/87638",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -293,6 +295,7 @@
   "igry_na_pk_onlayn/23589",
   "igry_na_pk_onlayn/23590",
   "igry_na_pk_onlayn/23591",
+  "igry_na_pk_onlayn/23592",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -1119,6 +1122,12 @@
    "title": "🔍 Титры GTA VI - намёк на сиквел L.A. Noire?",
    "id": "dtfru/71593",
    "at": "2026-12-01T12:28+03:00"
+  },
+  {
+   "src": "Ветеран Rockstar Оббе Вермей\nне верит\nв скорый выход Red Dead Redemption 3.\nПо его словам, сейчас студии нужно сосредоточиться на выпуске PC-версии GTA 6. Кроме того, Rockstar предстоит выпустить онлайн-режим боевика. При этом Вермей уверен, что команда уже точно знает, какая игра выйдет следующей.\n«Я бы удивился, если бы это была RDR 3, но, вероятно, у них есть какой-то другой проект», — сказал Вермей.",
+   "title": "🤔 Ветеран Rockstar не верит в скорый выход RDR 3",
+   "id": "igromania/87638",
+   "at": "2026-12-01T14:14+03:00"
   }
  ],
  "queue": [
