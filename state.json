@@ -167,6 +167,7 @@
   "dtfru/71606",
   "dtfru/71607",
   "dtfru/71608",
+  "dtfru/71609",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -561,6 +562,7 @@
   "ixbtgames/122263",
   "ixbtgames/122264",
   "ixbtgames/122265",
+  "ixbtgames/122266",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1259,6 +1261,12 @@
    "title": "🔫 Баг на дублирование и продажу машин в GTA VI",
    "id": "gta6deluxe/2556",
    "at": "2026-12-01T21:38+03:00"
+  },
+  {
+   "src": "Rockstar исправила любимый баг фанатов GTA VI, но они нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица\nОфициальный режим с видом от первого лица пока так и не добавили.",
+   "title": "👀 Rockstar исправила любимый баг, фанаты ломают камеру заново",
+   "id": "ixbtgames/122258",
+   "at": "2026-12-01T21:53+03:00"
   }
  ],
  "queue": [
@@ -1365,19 +1373,6 @@
    "src": "🫡\nСолид Снейка в Вайс-Сити заказывали?\nGTA 6 это\nвсе игры в одной\n— и стелс, и гонки, и рыбалка, и симс...\n❤️\n- с модами на ПК будет еще лучше\n⚡\n- Жду не дождусь РП проектов\n🌴\nGTA 6\n•\nНавигатор",
    "title": "🫡 Солид Снейка в Вайс-Сити заказывали?",
    "big": true
-  },
-  {
-   "id": "ixbtgames/122258",
-   "text": "👀 <b>Rockstar исправила любимый баг, фанаты ломают камеру заново</b>\n\nRockstar исправила любимый баг фанатов GTA VI. Но игроки нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица.\n\nОфициальный режим с видом от первого лица пока так и не добавили.\n\n<blockquote>🤔 - Нужен официальный вид от первого лица\n🤨 - Хватает фанатского способа</blockquote>\n\n🇺🇸 👀 <b>Rockstar fixed the fan-favorite bug, players break the camera anew</b>\n\nRockstar fixed the fan-favorite bug in GTA VI. But players found a new way to \"break\" the camera to get a first-person view.\n\nThe official first-person mode still hasn't been added.\n\n<blockquote>🤔 - Add an official first-person view\n🤨 - The fan method is enough</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/lWF1u0iFA__ve3u_wOF_dsFM886tQq-kwfVDqwpbC5j44-s2RiSEhAWrN3jq60lYugbQ9sp-nZieY-2B-XNlg3aoCFPnKz3hCdgfAtzwuqZdXzWQd2jlu90oNAAoAy876ifnBv8MUzHODAoZxKBbLDGrl5gzIgpAsL-Lpvm4_OVKHcxIIh3H94O653sA5q4ksdJE8B-lHw-A3QVEBF8L3FtaTkYFo8dlXcnWIuckPG_t6Gzz8GhuizCqxG18pn6C2fqAXswukmGHWTGddGyV-7MVp7Tqm73NBW-3eELv3BunkxIMFfRTqodSzlxSQaMm4PlCQte1Sa-MpoA3kQz58w.jpg"
-    ]
-   ],
-   "src": "Rockstar исправила любимый баг фанатов GTA VI, но они нашли новый способ «сломать» камеру, чтобы сделать вид от первого лица\nОфициальный режим с видом от первого лица пока так и не добавили.",
-   "title": "👀 Rockstar исправила любимый баг, фанаты ломают камеру заново",
-   "big": false
   },
   {
    "id": "ixbtgames/122259",
