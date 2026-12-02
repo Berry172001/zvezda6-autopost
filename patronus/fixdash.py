@@ -33,5 +33,11 @@ async def main():
                     print("ждём", e.seconds, flush=True); await asyncio.sleep(e.seconds + 3)
             n += 1; print("ПРАВКА", m.date, flush=True)
             await asyncio.sleep(4)
+        # уже вышедшие посты канала (последние 30)
+        for m in await c.get_messages(ch, limit=30):
+            p = by.get(m.date.replace(minute=0, second=0, microsecond=0))
+            if p and m.message and "—" in m.message and "text" in p:
+                new = p["text"] + SIG
+                await c.edit_message(ch, m.id, new, parse_mode="html", link_preview=False); n += 1; print("ПРАВКА ВЫШЕДШЕГО", m.id, flush=True)
         print("исправлено:", n)
 asyncio.run(main())
