@@ -106,6 +106,7 @@
   "cybers/40682",
   "cybers/40683",
   "cybers/40692",
+  "cybers/40693",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -296,6 +297,7 @@
   "igromania/87646",
   "igromania/87647",
   "igromania/87648",
+  "igromania/87653",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -607,6 +609,7 @@
   "ixbtgames/122289",
   "ixbtgames/122290",
   "ixbtgames/122291",
+  "ixbtgames/122292",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1454,21 +1457,13 @@
    "title": "🫠 Разраба ПК-порта чуть не уволили за рабочий аккаунт Claude",
    "id": "GTA6_6/1121",
    "at": "2026-12-02T10:11+03:00"
-  }
- ],
- "queue": [
+  },
   {
-   "id": "ixbtgames/122291",
-   "text": "🎮 <b>Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств</b>\n\nИгроку удалось пройти сюжетную кампанию GTA VI, не совершив убийств и потратив на необычное испытание <b>45 часов</b>.\n\nОн переигрывал миссии, использовал полицию и избегал столкновений.\n\n<blockquote>🤯 - Невероятно круто\n🤨 - Странная затея</blockquote>\n\n🇺🇸 🎮 <b>A player did the impossible in GTA VI: finished the whole campaign without any kills</b>\n\nA player managed to finish GTA VI's story campaign without killing anyone, spending <b>45 hours</b> on the unusual challenge.\n\nHe replayed missions, used the police, and avoided confrontations.\n\n<blockquote>🤯 - Insanely impressive\n🤨 - A weird idea</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/ucBWGqRZEpRHcO5fZViCzSd7ic9AfSb4kVWl15jKKY5Nv3dLU3VO7bPGA54pkRRflstTWdQx29kAN4tWK1AC3zZPzqhp7ZAJbLjtOupvUs_yV58GFHIe3iup00r9rZW_ICvqduBj2EJNBLrv2VZtfXP2YYyJdS_mbLzuPFdPsDLJMx5VbckBuQLpnDkQ4ORVViSbrUuBeNSyzWkkc7at10GuCiRHFCymY1gpSb3V7r6dsZAP-x9soGWBu9Vaa3ZbC1VacAx907SLCmQ3fZgv0rgKenUdoNBJTo7Yr7G2IUXQGzpdWBVCH0zoAiqsbEMgzsH8dUJfHp176zWxO-cAOw.jpg"
-    ]
-   ],
    "src": "Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств\nИгроку удалось пройти сюжетную кампанию GTA VI, не совершив убийств и потратив на необычное испытание 45 часов. Он переигрывал миссии, использовал полицию и избегал столкновений.",
    "title": "🎮 Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств",
-   "big": false
+   "id": "ixbtgames/122291",
+   "at": "2026-12-02T10:26+03:00"
   }
- ]
+ ],
+ "queue": []
 }
