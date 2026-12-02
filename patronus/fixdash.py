@@ -1,6 +1,6 @@
 # Правит уже стоящие в «Отложенных» посты: текст берётся из plan.json/plan0.json (уже без длинных тире) по времени поста.
 import os, json, asyncio, datetime, random
-from telethon import TelegramClient, types, functions
+from telethon import TelegramClient, types, functions, errors
 from telethon.sessions import StringSession
 from telethon.extensions import html
 from schedule import SIG, TARGET, HERE  # noqa
@@ -26,8 +26,12 @@ async def main():
                 print("ОПРОС", m.date, flush=True); continue
             if not m.message or "—" not in m.message or "text" not in p: continue
             new = p["text"] + SIG
-            await c(functions.messages.EditMessageRequest(peer=ch, id=m.id, message=html.parse(new)[0], entities=html.parse(new)[1], schedule_date=m.date, no_webpage=True))
+            while True:
+                try:
+                    await c(functions.messages.EditMessageRequest(peer=ch, id=m.id, message=html.parse(new)[0], entities=html.parse(new)[1], schedule_date=m.date, no_webpage=True)); break
+                except errors.FloodWaitError as e:
+                    print("ждём", e.seconds, flush=True); await asyncio.sleep(e.seconds + 3)
             n += 1; print("ПРАВКА", m.date, flush=True)
-            await asyncio.sleep(1)
+            await asyncio.sleep(4)
         print("исправлено:", n)
 asyncio.run(main())
