@@ -23,10 +23,11 @@ async def main():
                     p = it["poll"]
                     poll = types.Poll(id=random.getrandbits(62), question=types.TextWithEntities(p["q"], []),
                                       answers=[types.PollAnswer(types.TextWithEntities(o, []), bytes([i])) for i, o in enumerate(p["options"])],
-                                      quiz=True, public_voters=False, hash=0)
-                    media = types.InputMediaPoll(poll=poll, correct_answers=[bytes([p["correct"]])], solution=p.get("explain"), solution_entities=[])
+                                      quiz="correct" in p, public_voters=False, hash=0, multiple_choice=p.get("multi"))
+                    media = (types.InputMediaPoll(poll=poll, correct_answers=[p["correct"]], solution=p.get("explain"), solution_entities=[])
+                             if "correct" in p else types.InputMediaPoll(poll=poll))
                     await c.send_message(ch, file=media, schedule=at)
-                    print("ОК", it["at"][11:16], "викторина", flush=True); continue
+                    print("ОК", it["at"][11:16], "опрос", flush=True); continue
                 text = it["text"] + SIG
                 files = []
                 if it.get("file"):
