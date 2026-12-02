@@ -9,6 +9,8 @@ SIG = ('\n\n⚡️ <a href="https://t.me/PATRONUS_YT">Патронус</a> • '
        '<a href="https://www.youtube.com/@PatronusHP">YouTube</a> • '
        '<a href="https://t.me/+A5TfDnatywIyOTVi">Чат</a>')
 HERE = os.path.dirname(os.path.abspath(__file__))
+import sys; sys.path.insert(0, HERE)
+from nodash import fix  # без длинных тире
 
 async def main():
     plan = json.load(open(os.path.join(HERE, "plan.json"), encoding="utf-8"))
@@ -33,7 +35,7 @@ async def main():
                              if "correct" in p else types.InputMediaPoll(poll=poll))
                     await c.send_message(ch, file=media, schedule=at)
                     print("ОК", it["at"][11:16], "опрос", flush=True); continue
-                text = it["text"] + SIG
+                text = fix(it["text"]) + SIG
                 files = []
                 if it.get("file"):
                     files = [os.path.join(HERE, "media", it["file"])]
@@ -61,4 +63,5 @@ async def main():
                 print("ОШИБКА", it["at"][11:16], repr(e), flush=True)
             await asyncio.sleep(2)
 
-asyncio.run(main())
+if __name__ == "__main__":
+    asyncio.run(main())
