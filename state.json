@@ -61,6 +61,8 @@
   "GTA6info/3035",
   "GTA6info/3037",
   "GTA6info/3039",
+  "GTA6info/3040",
+  "GTA6info/3041",
   "cybers/40608",
   "cybers/40617",
   "cybers/40618",
@@ -720,6 +722,7 @@
   "ixbtgames/122329",
   "ixbtgames/122330",
   "ixbtgames/122331",
+  "ixbtgames/122332",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1686,6 +1689,12 @@
    "title": "🎮 GTA: San Andreas теперь можно поиграть прямо в браузере",
    "id": "cybers/40717",
    "at": "2026-12-02T23:28+03:00"
+  },
+  {
+   "src": "➖\n🔺\n#News\n🔺\n➖\n🔸\nScoperta una nuova\npubblicità natalizia\nnelle radio di GTA 6!\nSulla stazione\nWKTT\nè comparso uno\nspot dedicato al Thanksgiving\n, pubblicità che non era presente durante la settimana di lancio. La scoperta fa pensare a possibili contenuti legati alle\nfestività\n, ma Rockstar\nnon\nha ancora confermato\neventi natalizi\n.\n🎯\n@GTA6info",
+   "title": "📻 Найдена новая рождественская реклама на радио GTA 6",
+   "id": "GTA6info/3040",
+   "at": "2026-12-03T02:00+03:00"
   }
  ],
  "queue": []
