@@ -34,6 +34,7 @@
   "GTA6_6/1118",
   "GTA6_6/1119",
   "GTA6_6/1120",
+  "GTA6_6/1121",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -174,6 +175,7 @@
   "dtfru/71619",
   "dtfru/71620",
   "dtfru/71621",
+  "dtfru/71622",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -240,6 +242,7 @@
   "gta6news/3383",
   "gta6news/3384",
   "gta6news/3386",
+  "gta6news/3387",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -292,6 +295,7 @@
   "igromania/87645",
   "igromania/87646",
   "igromania/87647",
+  "igromania/87648",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -602,6 +606,7 @@
   "ixbtgames/122288",
   "ixbtgames/122289",
   "ixbtgames/122290",
+  "ixbtgames/122291",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1443,7 +1448,27 @@
    "title": "🔍 GTA VI стала выглядеть хуже после обновления?",
    "id": "ixbtgames/122290",
    "at": "2026-12-02T09:56+03:00"
+  },
+  {
+   "src": "🫠\nРазраб ПК-порта пользовался рабочим аккаунтом Claude — его чуть не уволили\nОдин из\nавторов проекта Foxhound\nпризнаётся, что его компания отключила его от подписки на Claude после того, как заметила\nстранную активность и над чем он работает\nЧел реально попытался портировать GTA 6 на аккаунте компании\n🫤\n🫤\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🫠 Разраба ПК-порта чуть не уволили за рабочий аккаунт Claude",
+   "id": "GTA6_6/1121",
+   "at": "2026-12-02T10:11+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "ixbtgames/122291",
+   "text": "🎮 <b>Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств</b>\n\nИгроку удалось пройти сюжетную кампанию GTA VI, не совершив убийств и потратив на необычное испытание <b>45 часов</b>.\n\nОн переигрывал миссии, использовал полицию и избегал столкновений.\n\n<blockquote>🤯 - Невероятно круто\n🤨 - Странная затея</blockquote>\n\n🇺🇸 🎮 <b>A player did the impossible in GTA VI: finished the whole campaign without any kills</b>\n\nA player managed to finish GTA VI's story campaign without killing anyone, spending <b>45 hours</b> on the unusual challenge.\n\nHe replayed missions, used the police, and avoided confrontations.\n\n<blockquote>🤯 - Insanely impressive\n🤨 - A weird idea</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/ucBWGqRZEpRHcO5fZViCzSd7ic9AfSb4kVWl15jKKY5Nv3dLU3VO7bPGA54pkRRflstTWdQx29kAN4tWK1AC3zZPzqhp7ZAJbLjtOupvUs_yV58GFHIe3iup00r9rZW_ICvqduBj2EJNBLrv2VZtfXP2YYyJdS_mbLzuPFdPsDLJMx5VbckBuQLpnDkQ4ORVViSbrUuBeNSyzWkkc7at10GuCiRHFCymY1gpSb3V7r6dsZAP-x9soGWBu9Vaa3ZbC1VacAx907SLCmQ3fZgv0rgKenUdoNBJTo7Yr7G2IUXQGzpdWBVCH0zoAiqsbEMgzsH8dUJfHp176zWxO-cAOw.jpg"
+    ]
+   ],
+   "src": "Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств\nИгроку удалось пройти сюжетную кампанию GTA VI, не совершив убийств и потратив на необычное испытание 45 часов. Он переигрывал миссии, использовал полицию и избегал столкновений.",
+   "title": "🎮 Игрок совершил невозможное в GTA VI: прошёл всю кампанию без убийств",
+   "big": false
+  }
+ ]
 }
