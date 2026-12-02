@@ -189,6 +189,7 @@
   "dtfru/71625",
   "dtfru/71628",
   "dtfru/71629",
+  "dtfru/71630",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -652,6 +653,7 @@
   "ixbtgames/122302",
   "ixbtgames/122303",
   "ixbtgames/122304",
+  "ixbtgames/122305",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -773,6 +775,7 @@
   "vgtimes/95123",
   "vgtimes/95124",
   "vgtimes/95125",
+  "vgtimes/95126",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -1575,6 +1578,12 @@
    "title": "📉 GTA VI оказалась полезнее полиции",
    "id": "mir_gta6/1100",
    "at": "2026-12-02T15:30+03:00"
+  },
+  {
+   "src": "Аналитики: на фоне релиза GTA VI в Steam впервые за долгое время упала выручка за ноябрь\nИгра Rockstar отвлекла пользователей ПК.",
+   "title": "📉 Аналитики: на фоне релиза GTA VI в Steam упала выручка за ноябрь",
+   "id": "dtfru/71630",
+   "at": "2026-12-02T16:01+03:00"
   }
  ],
  "queue": []
