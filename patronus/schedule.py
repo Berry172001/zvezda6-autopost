@@ -22,7 +22,7 @@ async def main():
                 if "poll" in it:
                     p = it["poll"]
                     poll = types.Poll(id=random.getrandbits(62), question=types.TextWithEntities(p["q"], []),
-                                      answers=[types.PollAnswer(types.TextWithEntities(o, []), bytes([i])) for i, o in enumerate(p["options"])],
+                                      answers=[types.PollAnswer(types.TextWithEntities(o, []), str(i).encode()) for i, o in enumerate(p["options"])],
                                       quiz="correct" in p, public_voters=False, hash=0, multiple_choice=p.get("multi"))
                     media = (types.InputMediaPoll(poll=poll, correct_answers=[p["correct"]], solution=p.get("explain"), solution_entities=[])
                              if "correct" in p else types.InputMediaPoll(poll=poll))
