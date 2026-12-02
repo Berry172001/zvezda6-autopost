@@ -14,14 +14,16 @@ async def main():
     plan = json.load(open(os.path.join(HERE, "plan.json"), encoding="utf-8"))
     async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
         ch = await c.get_entity(TARGET)
+        only = os.environ.get("ONLY", "")
         for it in plan:
+            if only and it["at"] not in only.split(","): continue
             at = datetime.datetime.fromisoformat(it["at"])
             try:
                 if "poll" in it:
                     p = it["poll"]
                     poll = types.Poll(id=random.getrandbits(62), question=types.TextWithEntities(p["q"], []),
                                       answers=[types.PollAnswer(types.TextWithEntities(o, []), bytes([i])) for i, o in enumerate(p["options"])],
-                                      quiz=True, public_voters=False)
+                                      quiz=True, public_voters=False, hash=0)
                     media = types.InputMediaPoll(poll=poll, correct_answers=[bytes([p["correct"]])], solution=p.get("explain"), solution_entities=[])
                     await c.send_message(ch, file=media, schedule=at)
                     print("ОК", it["at"][11:16], "викторина", flush=True); continue
