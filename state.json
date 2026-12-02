@@ -180,6 +180,7 @@
   "dtfru/71621",
   "dtfru/71622",
   "dtfru/71623",
+  "dtfru/71624",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -738,6 +739,7 @@
   "vgtimes/95115",
   "vgtimes/95117",
   "vgtimes/95121",
+  "vgtimes/95123",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -1486,21 +1488,13 @@
    "title": "⚠️ Бан портов GTA 6 на ПК",
    "id": "GTA6_6/1123",
    "at": "2026-12-02T12:13+03:00"
-  }
- ],
- "queue": [
+  },
   {
-   "id": "gta6deluxe/2569",
-   "text": "🥰 <b>В GTA 6 собакены скорбят по погибшим хозяевам</b>\n\nВот щас чёта глаза намокли...\n\nКогда их двуногий отходит в мир иной, они не убегают, а останавливаются рядом с телом человека и начинают скулить либо выть, смотря на бездыханное тело.\n\n<blockquote>😭 - Рыдаю\n❤ - Умиляюсь</blockquote>\n\n🇺🇸 🥰 <b>In GTA 6, doggos grieve for their dead owners</b>\n\nRight now my eyes are getting a little watery...\n\nWhen their two-legged human passes away, they don't run off. They stop next to the person's body and start whimpering or howling, looking at the lifeless body.\n\n<blockquote>😭 - I'm sobbing\n❤ - Adorable</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/f5d6a8f8df.mp4?token=nUpK8FD56cmpIeF4LDT_G95hoVlD8235a1HLxRMektQ04fFYB5bx1OpW5i0IlW7Da-m7rKtkOi0DBHvLHaXUJ906NgyrdpVdf_UUaptW5bfsPFfuLWT0fUsKjMJUi7wFWOwL7f6X0A5IZIpUkRJvPMVcFzB86mie52RiwuOu5qh0OEyTtsFxXaRjEi4Ty1lVB-W40LEPQQdpF_zcTpYxJGX4zxPG2zXshgDq_V1_ondCYoI1GcBALdwVyZCE0q2ecd0Pq3kwR0NOifFWRnwMLT3cfd8Sa7ZTHj1PFiVXOKJYRNVA62sDUVp1VxWLlMFiHwqhb4w-4sOjJ475V-4gUQ"
-    ]
-   ],
    "src": "🥰\nВот щас чёта глаза намокли...\nВ GTA 6 собакены скорбят по своим погибшим хозяевам\nКогда их двуногий отходит в мир иной, они не убегают, а останавливаются рядом с телом человека и начинают скулить либо выть, смотря на бездыханное тело\n🥀\n😀\nПодписаться\n|\nНаш чат\n😀",
    "title": "🥰 В GTA 6 собакены скорбят по погибшим хозяевам",
-   "big": false
+   "id": "gta6deluxe/2569",
+   "at": "2026-12-02T12:28+03:00"
   }
- ]
+ ],
+ "queue": []
 }
