@@ -72,6 +72,7 @@
   "GTA6info/3042",
   "GTA6info/3043",
   "GTA6info/3044",
+  "GTA6info/3045",
   "cybers/40608",
   "cybers/40617",
   "cybers/40618",
@@ -881,6 +882,7 @@
   "ixbtgames/122396",
   "ixbtgames/122397",
   "ixbtgames/122398",
+  "ixbtgames/122399",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -2011,6 +2013,12 @@
    "title": "👀 GTA VI вторую неделю возглавляет японский чарт физических продаж",
    "id": "ixbtgames/122394",
    "at": "2026-12-03T22:16+03:00"
+  },
+  {
+   "src": "😂\nLe cutscene in tempo reale di GTA 6 restano imbattute.\n🎯\n@GTA6info",
+   "title": "😂 Катсцены в реальном времени в GTA 6 - по-прежнему непревзойдённые",
+   "id": "GTA6info/3045",
+   "at": "2026-12-04T01:03+03:00"
   }
  ],
  "queue": []
