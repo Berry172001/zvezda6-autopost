@@ -483,6 +483,7 @@
   "igry_na_pk_onlayn/23620",
   "igry_na_pk_onlayn/23621",
   "igry_na_pk_onlayn/23622",
+  "igry_na_pk_onlayn/23623",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -803,6 +804,7 @@
   "ixbtgames/122362",
   "ixbtgames/122363",
   "ixbtgames/122364",
+  "ixbtgames/122365",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -850,6 +852,7 @@
   "kanobu_ru/31986",
   "kanobu_ru/31987",
   "kanobu_ru/31989",
+  "kanobu_ru/31990",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -1888,6 +1891,12 @@
    "title": "🚫 Rockstar отказалась от быстро устаревающих мемов в GTA VI",
    "id": "mir_gta6/1113",
    "at": "2026-12-03T15:56+03:00"
+  },
+  {
+   "src": "Автор порта GTA VI уедет за решетку и будет вынужден заплатить штраф в $600 тысяч за использование уязвимости Claude — слух\nRockstar Games тут ни при чем",
+   "title": "⚖️ Автора порта GTA VI ждёт тюрьма и штраф $600 тысяч",
+   "id": "ixbtgames/122365",
+   "at": "2026-12-03T16:26+03:00"
   }
  ],
  "queue": []
