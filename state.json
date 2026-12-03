@@ -225,6 +225,7 @@
   "dtfru/71649",
   "dtfru/71650",
   "dtfru/71651",
+  "dtfru/71652",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -380,6 +381,7 @@
   "igromania/87672",
   "igromania/87673",
   "igromania/87674",
+  "igromania/87675",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -461,6 +463,7 @@
   "igry_na_pk_onlayn/23617",
   "igry_na_pk_onlayn/23618",
   "igry_na_pk_onlayn/23619",
+  "igry_na_pk_onlayn/23620",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -869,6 +872,7 @@
   "mir_gta6/1106",
   "mir_gta6/1108",
   "mir_gta6/1109",
+  "mir_gta6/1110",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1812,6 +1816,12 @@
    "title": "😀 Основателя порта GTA 6 на ПК АРЕСТОВАЛИ",
    "id": "gta6deluxe/2596",
    "at": "2026-12-03T12:23+03:00"
+  },
+  {
+   "src": "Rockstar рассматривала трёх играбельных героев в GTA VI, а также возвращение к одному протагонисту\nИдея влюблённой пары показалась студии самой интересной.",
+   "title": "👀 Rockstar рассматривала трёх героев в GTA VI",
+   "id": "dtfru/71652",
+   "at": "2026-12-03T13:09+03:00"
   }
  ],
  "queue": []
