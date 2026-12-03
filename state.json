@@ -252,6 +252,7 @@
   "dtfru/71663",
   "dtfru/71665",
   "dtfru/71666",
+  "dtfru/71667",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -299,6 +300,7 @@
   "gta6deluxe/2601",
   "gta6deluxe/2602",
   "gta6deluxe/2603",
+  "gta6deluxe/2608",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -857,6 +859,8 @@
   "ixbtgames/122385",
   "ixbtgames/122386",
   "ixbtgames/122387",
+  "ixbtgames/122388",
+  "ixbtgames/122389",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1966,6 +1970,12 @@
    "title": "🛍️ Новые товары GTA VI в Rockstar Store",
    "id": "GTA6info/3043",
    "at": "2026-12-03T20:30+03:00"
+  },
+  {
+   "src": "Стартовал второй этап голосования The Game Awards 2026 в категории «Голос игроков» — на победу претендуют десять тайтлов\nСреди них — 007 First Light, Control Resonant, GTA VI и RE Requiem.",
+   "title": "🏆 Голос игроков The Game Awards 2026: стартовал второй этап",
+   "id": "dtfru/71667",
+   "at": "2026-12-03T21:30+03:00"
   }
  ],
  "queue": []
