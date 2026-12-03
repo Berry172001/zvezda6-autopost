@@ -127,6 +127,7 @@
   "cybers/40716",
   "cybers/40717",
   "cybers/40718",
+  "cybers/40722",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -217,6 +218,7 @@
   "dtfru/71645",
   "dtfru/71646",
   "dtfru/71647",
+  "dtfru/71648",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -447,6 +449,7 @@
   "igry_na_pk_onlayn/23615",
   "igry_na_pk_onlayn/23616",
   "igry_na_pk_onlayn/23617",
+  "igry_na_pk_onlayn/23618",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -753,6 +756,7 @@
   "ixbtgames/122348",
   "ixbtgames/122349",
   "ixbtgames/122350",
+  "ixbtgames/122351",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -847,6 +851,7 @@
   "mir_gta6/1104",
   "mir_gta6/1105",
   "mir_gta6/1106",
+  "mir_gta6/1108",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1764,6 +1769,12 @@
    "title": "🎮 GTA 6 - лидер розницы",
    "id": "igromania/87672",
    "at": "2026-12-03T10:52+03:00"
+  },
+  {
+   "src": "Игрок показал GTA VI в виртуальной реальности на PS VR2\nЭнтузиаст показал, как GTA 6 работает в шлеме PlayStation VR2: экспериментальный проект позволяет исследовать Вайс-Сити от первого лица и не требует подключения компьютера.",
+   "title": "🎮 Игрок показал GTA VI в виртуальной реальности на PS VR2",
+   "id": "ixbtgames/122351",
+   "at": "2026-12-03T11:07+03:00"
   }
  ],
  "queue": []
