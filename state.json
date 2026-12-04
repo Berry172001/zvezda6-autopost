@@ -304,6 +304,7 @@
   "dtfru/71694",
   "dtfru/71695",
   "dtfru/71696",
+  "dtfru/71698",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -360,6 +361,7 @@
   "gta6deluxe/2622",
   "gta6deluxe/2631",
   "gta6deluxe/2632",
+  "gta6deluxe/2639",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -606,6 +608,7 @@
   "igry_na_pk_onlayn/23642",
   "igry_na_pk_onlayn/23643",
   "igry_na_pk_onlayn/23644",
+  "igry_na_pk_onlayn/23645",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -1012,6 +1015,8 @@
   "ixbtgames/122449",
   "ixbtgames/122450",
   "ixbtgames/122451",
+  "ixbtgames/122452",
+  "ixbtgames/122453",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1069,6 +1074,7 @@
   "kanobu_ru/32006",
   "kanobu_ru/32011",
   "kanobu_ru/32012",
+  "kanobu_ru/32016",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -2237,7 +2243,27 @@
    "title": "💞 Слово Лусии - закон!",
    "id": "GTA6_6/1143",
    "at": "2026-12-04T20:05+03:00"
+  },
+  {
+   "src": "🏆\nЛегендарная механика глайда вернулсь в GTA VI\n— чел смог поднять BMX в воздух и пролететь на нём пол карты\nПри этом на мотоциклах, похоже, глайдить теперь невозможно, а вот на велике этот глитч оставили\n😀\nПодписаться\n|\nНаш чат\n😀",
+   "title": "🏆 Легендарная механика глайда вернулась в GTA VI",
+   "id": "gta6deluxe/2639",
+   "at": "2026-12-04T21:06+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "ixbtgames/122453",
+   "text": "😭 <b>Стримерша Call of Duty вернула деньги за GTA VI</b>\n\nОна не разобралась с управлением и решила вернуть игру из-за «моральных принципов».\n\nЗнакомство девушки с новинкой прошло не очень удачно.\n\n<blockquote>👍 - Правильно, что вернула\n🤣 - Надо было разобраться с управлением</blockquote>\n\n🇺🇸 😭 <b>A Call of Duty streamer refunded GTA VI</b>\n\nShe couldn't figure out the controls and decided to return the game over her \"moral principles.\"\n\nHer introduction to the new game didn't go very well.\n\n<blockquote>👍 - She was right to return it\n🤣 - She should've figured out the controls</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/Yqdf-6XD5S-iMgQX56iwc1mgH7Sjsc8bldrf7W-uhY1JvsM9GZN04w4Le-DZoG3vxlhQWqgpftndILtLKQbrmlObHUmC4iIyhjlR3ydDLlXaW9o6Dj79ebEpSkuysGTf21jOiibMQFhMRTsqHTKDrLyj0Nmyn-pH-K64Oh4LyMD08M4xHky38AomxYMIQlHLQT--O6jYutIOl86Rb2SHzKnJxym-MYkKzauvLcVyQT7T4PCHlFwZZI5QaD5vZSsQdvtd9gPwc8a3g9qSgmwdv1SJe_3pWKq71zM9DJ0G1MljAMn8uHeSf4EdhW2adAoIdMoMmID4egveq6DENhgf1g.jpg"
+    ]
+   ],
+   "src": "Стримерша Call of Duty вернула деньги за GTA VI из-за «моральных принципов» — она не разобралась с управлением\nЗнакомство девушки с новинкой прошло не очень удачно.",
+   "title": "😭 Стримерша Call of Duty вернула деньги за GTA VI",
+   "big": false
+  }
+ ]
 }
