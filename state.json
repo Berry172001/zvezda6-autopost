@@ -392,6 +392,7 @@
   "gta6news/3394",
   "gta6news/3395",
   "gta6news/3396",
+  "gta6news/3398",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -1106,6 +1107,7 @@
   "mir_gta6/1117",
   "mir_gta6/1118",
   "mir_gta6/1119",
+  "mir_gta6/1120",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -1169,6 +1171,7 @@
   "vgtimes/95182",
   "vgtimes/95186",
   "vgtimes/95187",
+  "vgtimes/95197",
   "viceloot/112",
   "viceloot/114",
   "viceloot/115",
@@ -2188,6 +2191,12 @@
    "title": "🙂 В GTA 6 насчитывается примерно 33 000 NPC",
    "id": "viceloot/164",
    "at": "2026-12-04T15:31+03:00"
+  },
+  {
+   "src": "🎵\nМузыку из GTA 6 исполнят вживую на The Game Awards\nГлавная игровая церемония года пройдёт в ночь с 10 на 11 декабря.\n🌆\nLibertyCity. Подписаться",
+   "title": "🎵 Музыку из GTA 6 исполнят вживую на The Game Awards",
+   "id": "vgtimes/95197",
+   "at": "2026-12-04T17:48+03:00"
   }
  ],
  "queue": []
