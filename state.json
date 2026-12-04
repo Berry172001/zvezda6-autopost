@@ -296,6 +296,7 @@
   "dtfru/71690",
   "dtfru/71691",
   "dtfru/71693",
+  "dtfru/71694",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -351,6 +352,7 @@
   "gta6deluxe/2620",
   "gta6deluxe/2622",
   "gta6deluxe/2631",
+  "gta6deluxe/2632",
   "gta6news/3331",
   "gta6news/3332",
   "gta6news/3333",
@@ -995,6 +997,7 @@
   "ixbtgames/122444",
   "ixbtgames/122445",
   "ixbtgames/122446",
+  "ixbtgames/122447",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1114,6 +1117,7 @@
   "mir_gta6/1118",
   "mir_gta6/1119",
   "mir_gta6/1120",
+  "mir_gta6/1121",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -2204,6 +2208,12 @@
    "title": "🎵 Музыку из GTA 6 исполнят вживую на The Game Awards",
    "id": "vgtimes/95197",
    "at": "2026-12-04T17:48+03:00"
+  },
+  {
+   "src": "скидывайте в комменты своих Джейсона и Люсию, посмотрим у кого как выглядят\n🐒",
+   "title": "🐒 Как выглядят ваши Джейсон и Лусия?",
+   "id": "mir_gta6/1121",
+   "at": "2026-12-04T19:04+03:00"
   }
  ],
  "queue": []
