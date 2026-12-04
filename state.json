@@ -46,6 +46,7 @@
   "GTA6_6/1132",
   "GTA6_6/1136",
   "GTA6_6/1137",
+  "GTA6_6/1138",
   "GTA6info/3004",
   "GTA6info/3005",
   "GTA6info/3006",
@@ -563,6 +564,7 @@
   "igry_na_pk_onlayn/23635",
   "igry_na_pk_onlayn/23636",
   "igry_na_pk_onlayn/23637",
+  "igry_na_pk_onlayn/23638",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -948,6 +950,8 @@
   "ixbtgames/122428",
   "ixbtgames/122429",
   "ixbtgames/122430",
+  "ixbtgames/122431",
+  "ixbtgames/122432",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -2113,7 +2117,27 @@
    "title": "👀 В GTA 6 нашли кучу отсылок на «Во все тяжкие» и «Лучше звоните Солу»",
    "id": "gta6deluxe/2609",
    "at": "2026-12-04T11:28+03:00"
+  },
+  {
+   "src": "🚘\nЧто происходит, когда пытаешься не расхреначить дорогую тачку\nТру ГТА момент\n🌴\nGTA 6\n•\nНавигатор",
+   "title": "🚘 Что происходит, когда пытаешься не расхреначить дорогую тачку",
+   "id": "GTA6_6/1138",
+   "at": "2026-12-04T14:15+03:00"
   }
  ],
- "queue": []
+ "queue": [
+  {
+   "id": "ixbtgames/122432",
+   "text": "👀 <b>Инсайдеры раскрыли детали GTA VI Online</b>\n\nИнсайдеры раскрыли детали GTA VI Online: под угрозой популярный способ фарма денег.\n\nПредполагается, что избежать угрозы PvP будет сложнее.\n\n<blockquote>🤔 - Обход найдут\n😡 - Фарм прикроют</blockquote>\n\n🇺🇸 👀 <b>Insiders reveal GTA VI Online details</b>\n\nInsiders have revealed details about GTA VI Online: a popular money-farming method is under threat.\n\nIt is expected to be harder to avoid the threat of PvP.\n\n<blockquote>🤔 - They'll find a workaround\n😡 - They'll shut the farming down</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
+   "media": [
+    [
+     "photo",
+     "https://cdn4.telesco.pe/file/EydUZpVegl2FUuqkqcMC0UQbW_-R6DoWpjs6spu97vxjIs3e1DJ_ZzzEBUDZfnO1h6NFdMHCsn5SeW52a906Nnw5wOGAtBxN-CMaaWnsHRCYbA_U7vaMsDeacYA4om3VXyeG5d3gIbq8yYizKI9T4yvwFGUHJE29Wazzw679uM8f_z1TJwAm7OiF5ZGcn9QZXHYar76dA9VKqYGo2GnXlHzz9zqSin6afIxOpHbbnBpycfbjPGMIDLG7JcquQHSsLfaKJzsDKWXynpH8WS2ZuIxwWXLybD3luVO5eh4bzuv-XwxxzRug6Tkdd1UVjEDSsKclJZcXXweMOLe0hukF5g.jpg"
+    ]
+   ],
+   "src": "Инсайдеры раскрыли детали GTA VI Online — под угрозой популярный способ фарма денег\nПредполагается, что избежать угрозы PvP будет сложнее.",
+   "title": "👀 Инсайдеры раскрыли детали GTA VI Online",
+   "big": false
+  }
+ ]
 }
