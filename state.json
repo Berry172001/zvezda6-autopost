@@ -284,6 +284,7 @@
   "dtfru/71684",
   "dtfru/71685",
   "dtfru/71686",
+  "dtfru/71687",
   "gta6deluxe/2476",
   "gta6deluxe/2484",
   "gta6deluxe/2485",
@@ -572,6 +573,7 @@
   "igry_na_pk_onlayn/23636",
   "igry_na_pk_onlayn/23637",
   "igry_na_pk_onlayn/23638",
+  "igry_na_pk_onlayn/23639",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -1019,6 +1021,7 @@
   "kanobu_ru/32002",
   "kanobu_ru/32003",
   "kanobu_ru/32004",
+  "kanobu_ru/32006",
   "mir_gta6/1036",
   "mir_gta6/1038",
   "mir_gta6/1039",
@@ -2155,21 +2158,13 @@
    "title": "🏠 Деваха отгрохала дом Джейсона из GTA 6 в The Sims 4",
    "id": "gta6deluxe/2619",
    "at": "2026-12-04T15:15+03:00"
-  }
- ],
- "queue": [
+  },
   {
-   "id": "viceloot/164",
-   "text": "🙂 <b>В GTA 6 насчитывается примерно 33 000 NPC</b>\n\nМир игры буквально переполнен персонажами: Rockstar подготовила десятки тысяч неигровых героев, которые встречаются на улицах Леониды.\n\nДа в твоём селе людей живёт меньше.\n\n<blockquote>🤯 - Вот это масштаб мира\n😁 - Да в селе людей живёт меньше</blockquote>\n\n🇺🇸 🙂 <b>GTA VI has around 33,000 NPCs</b>\n\nThe game's world is literally packed with characters: Rockstar prepared tens of thousands of non-playable characters that you run into on the streets of Leonida.\n\nYeah, fewer people live in your village.\n\n<blockquote>🤯 - Now that's a huge world\n😁 - Yeah, fewer people live in your village</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "photo",
-     "https://cdn4.telesco.pe/file/Uvqb-jn9G_Zpt0zXgzDa61BEknIBgql-uRg4W5-i8KprsBcXUvW1jDTCbY3JHIH3LYA7COfEwlVfeygeJWdgLux-J5_j3AFAI9wwuMbXnvXmbu4orrt5jXTxSV64VZK2ij1-YpcI3-s3t-MP9GUT-PFlKrJqYm0u6MhXtE_guOy_GBPk-66FF3H_aEVwJvY8cn6j0e2SL4Gvr5pDfW_lGaUSBsUkM4lYWGKuSj9jemsOOyVtiyvjsIl9QBLoJ4Zuyv09nsngVbKp52K7015cK4JLVubH-8CAONpoAnXTghjWAOq6mJL5oQFCbhzZjm4cwTXvMz8ihOMOWGJAewK6Ag.jpg"
-    ]
-   ],
    "src": "🙂\nВ GTA 6 насчитывается примерно 33 000 NPC\nМир игры буквально переполнен персонажами: Rockstar подготовила десятки тысяч неигровых героев, которые встречаются на улицах Леониды.\nДа в твоём селе людей живёт меньше\n☕\n6⃣\nВсё про мир GTA VI -\n@gtaworld",
    "title": "🙂 В GTA 6 насчитывается примерно 33 000 NPC",
-   "big": false
+   "id": "viceloot/164",
+   "at": "2026-12-04T15:31+03:00"
   }
- ]
+ ],
+ "queue": []
 }
