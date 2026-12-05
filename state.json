@@ -429,6 +429,7 @@
   "gta6news/3399",
   "gta6news/3401",
   "gta6news/3402",
+  "gta6news/3403",
   "igromania/87587",
   "igromania/87588",
   "igromania/87589",
@@ -648,6 +649,7 @@
   "igry_na_pk_onlayn/23652",
   "igry_na_pk_onlayn/23653",
   "igry_na_pk_onlayn/23654",
+  "igry_na_pk_onlayn/23655",
   "ixbtgames/122044",
   "ixbtgames/122045",
   "ixbtgames/122046",
@@ -1099,6 +1101,7 @@
   "ixbtgames/122494",
   "ixbtgames/122495",
   "ixbtgames/122496",
+  "ixbtgames/122497",
   "kanobu_ru/31867",
   "kanobu_ru/31873",
   "kanobu_ru/31874",
@@ -1224,6 +1227,7 @@
   "mir_gta6/1122",
   "mir_gta6/1123",
   "mir_gta6/1124",
+  "mir_gta6/1125",
   "vgtimes/95034",
   "vgtimes/95037",
   "vgtimes/95038",
@@ -2377,6 +2381,12 @@
    "title": "❓ «Мы хотели, чтобы деньги в игре имели значение» - Роб Нельсон",
    "id": "GTA6_6/1145",
    "at": "2026-12-05T14:02+03:00"
+  },
+  {
+   "src": "Fact: You can actually use the police car’s search light in GTA 6.\n(u/zino_ben_m)\n#gta6\n✔️\nsource:\n@gtaonline",
+   "title": "🔦 Факт: в GTA 6 реально работает прожектор полицейской машины",
+   "id": "gta6news/3403",
+   "at": "2026-12-05T15:33+03:00"
   }
  ],
  "queue": []
