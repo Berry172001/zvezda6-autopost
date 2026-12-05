@@ -83,6 +83,7 @@
   "GTA6info/3043",
   "GTA6info/3044",
   "GTA6info/3045",
+  "GTA6info/3046",
   "cybers/40608",
   "cybers/40617",
   "cybers/40618",
@@ -187,6 +188,7 @@
   "cybers/40775",
   "cybers/40776",
   "cybers/40777",
+  "cybers/40778",
   "dtfru/71537",
   "dtfru/71538",
   "dtfru/71539",
@@ -2398,6 +2400,12 @@
    "title": "🔦 Факт: в GTA 6 реально работает прожектор полицейской машины",
    "id": "gta6news/3403",
    "at": "2026-12-05T15:33+03:00"
+  },
+  {
+   "src": "➖\n🔺\n#News\n🔺\n➖\n🔸\nOltre 39 milioni di giocatori su PS5!\nSony ha confermato che GTA 6 ha superato i\n39 milioni di giocatori\nunici su PlayStation 5.\nInoltre, durante i primi giorni sono state accumulate ben\n683 milioni di ore di gioco\n. Numeri davvero impressionanti!\n🎯\n@GTA6info",
+   "title": "🔥 Больше 39 миллионов игроков на PS5",
+   "id": "GTA6info/3046",
+   "at": "2026-12-05T17:34+03:00"
   }
  ],
  "queue": []
