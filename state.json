@@ -571,6 +571,7 @@
   "igromania/87714",
   "igromania/87715",
   "igromania/87716",
+  "igromania/87717",
   "igry_na_pk_onlayn/23531",
   "igry_na_pk_onlayn/23532",
   "igry_na_pk_onlayn/23533",
@@ -2553,21 +2554,13 @@
    "title": "🤿 Дайвинг-набор - новый абуз ухода от полиции после ограбления",
    "id": "GTA6_6/1151",
    "at": "2026-12-06T13:16+03:00"
-  }
- ],
- "queue": [
+  },
   {
-   "id": "cybers/40789",
-   "text": "⚡️ <b>GTA 6 стала полностью играбельной на ПК, правда есть нюанс</b>\n\nЭнтузиасты выпустили сборку CNF для ПК. На RTX 4060 она выдаёт стабильные <b>30 FPS</b> при <b>16 ГБ</b> памяти.\n\nАртефактов почти нет.\n\nАвторы хотят оптимизировать сборку:\n▫️ 40-50 FPS на RTX 3060.\n▫️ Производительность на средних ПК.\n▫️ Качество картинки.\n\nЖдём.\n\n<blockquote>🔥 - Сборка CNF уже играбельна\n🤔 - Ждём оптимизации</blockquote>\n\n🇺🇸 ⚡️ <b>GTA 6 is fully playable on PC, but there's a catch</b>\n\nEnthusiasts released a CNF build for PC. On RTX 4060 it delivers stable <b>30 FPS</b> with <b>16 GB</b> of memory.\n\nAlmost no artifacts and missing textures.\n\nThe authors want to optimize the build:\n▫️ 40-50 FPS on RTX 3060.\n▫️ Performance on mid-range PCs.\n▫️ Image quality.\n\nWaiting.\n\n<blockquote>🔥 - CNF build is already playable\n🤔 - Waiting for optimization</blockquote>\n\n🌴 <a href=\"https://t.me/zvezda6_gta\">Шестая Звезда</a> • <a href=\"https://www.youtube.com/@6zvezda6\">YouTube</a> • <a href=\"https://t.me/+O8kdG43IFwoxMjIy\">Чат</a>",
-   "media": [
-    [
-     "video",
-     "https://cdn4.telesco.pe/file/82c06a4299.mp4?token=ldC4Ro50H0TOvAu1rJleGHvE3dbiO5Oyn3Euiyw0VjHnnqaBlvUGyyehBNMV4iWTty4Cl6tCQcTdHmDBrHkcQEcUgt8TbV4LPj_sfwvj4Xu0Eye-BuyO5f02bjX7SbRnU6UKeVjj05Hw7evcby_5lszpBMZmu4CEOnuK-fP_u1WlTOQmgxP-4qvqipgTikjjdj4ahtkD_boin6kwVtQJ8p-Go6pMfXxUpqDZ9omrcpC_88jLMPmZld4Aw4BxrFPNEUFJZ6CTaJkpYNKRq3MUkEcvkqWmBvfiL7Stif5flqdxXsHaRL07zlIs-vxSQXufTsNcpQK7rulnc-EBPZ3VpA"
-    ]
-   ],
    "src": "⚡️\nGTA 6 стала полностью играбельной на ПК, правда есть нюанс.\nЭнтузиасты выпустили сборку CNF, которая позволяет играть в GTA 6 на ПК. На RTX 4060 она выдаёт стабильные 30 FPS при 16 ГБ оперативной памяти.\nПри этом серьёзных графических артефактов и пропадающих текстур практически нет.\nТеперь авторы сборки хотят заняться её оптимизацией:\n— Добиться 40–50 FPS на RTX 3060.\n— Улучшить производительность на средних ПК.\n— Сохранить стабильность и качество картинки.\nЖдём.\n🎮\nКиберТопор — Подписаться",
    "title": "⚡️ GTA 6 стала полностью играбельной на ПК, правда есть нюанс",
-   "big": false
+   "id": "cybers/40789",
+   "at": "2026-12-06T13:32+03:00"
   }
- ]
+ ],
+ "queue": []
 }
