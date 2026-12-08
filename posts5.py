@@ -53,23 +53,9 @@ POSTS = [
    ["🐅 - Ставлю на тигра", "🐊 - Аллигатор сильнее"],
    "🐅 <b>A tiger vs. an alligator</b>\n\nA player caught a tiger and took it to the swamps to make it fight an alligator. The fight really happened, though it didn't last long.",
    ["🐅 - My money's on the tiger", "🐊 - The alligator is stronger"])),
- ("gta6deluxe/2681", P("🌀 <b>Как открыть сильнейшие ураганы в GTA 6</b>
-
-Нужно пройти 2 побочные миссии в укреплённом комплексе Фредди на севере округа Леонард, у озера.
-
-▫️ Обойдите мины и дроны, доберитесь до двери бункера. Через 2-7 игровых дней придёт СМС
-▫️ Вернитесь с оружием и пройдите экскурсию по бункеру с Фредди
-
-Уйдёте от Фредди - сразу попадёте в ураган. Потом ураганы иногда будут случаться в свободной игре.",
+ ("gta6deluxe/2681", P("🌀 <b>Как открыть сильнейшие ураганы в GTA 6</b>\n\nНужно пройти 2 побочные миссии в укреплённом комплексе Фредди на севере округа Леонард, у озера.\n\n▫️ Обойдите мины и дроны, доберитесь до двери бункера. Через 2-7 игровых дней придёт СМС\n▫️ Вернитесь с оружием и пройдите экскурсию по бункеру с Фредди\n\nУйдёте от Фредди - сразу попадёте в ураган. Потом ураганы иногда будут случаться в свободной игре.",
    ["🌪 - Хочу ураган", "😨 - Лучше без него"],
-   "🌀 <b>How to unlock the strongest hurricanes in GTA 6</b>
-
-You need to finish 2 side missions at Freddie's fortified compound north of Leonard County, by the lake.
-
-▫️ Avoid mines and drones and reach the bunker door. A text arrives in 2-7 in-game days
-▫️ Come back armed and take Freddie's bunker tour
-
-Leave Freddie and you're caught in a hurricane. After that, hurricanes sometimes appear in free roam.",
+   "🌀 <b>How to unlock the strongest hurricanes in GTA 6</b>\n\nYou need to finish 2 side missions at Freddie's fortified compound north of Leonard County, by the lake.\n\n▫️ Avoid mines and drones and reach the bunker door. A text arrives in 2-7 in-game days\n▫️ Come back armed and take Freddie's bunker tour\n\nLeave Freddie and you're caught in a hurricane. After that, hurricanes sometimes appear in free roam.",
    ["🌪 - I want a hurricane", "😨 - Better without it"])),
  ("GTA6_6/1166", P("⛽️ <b>Бензин кончается только у игрока</b>\n\nИгрок простоял у заправки целый игровой день и выяснил, что NPC не заправляются.",
    ["🤨 - Нечестно", "🤷 - Мелочь"],

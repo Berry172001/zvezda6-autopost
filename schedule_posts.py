@@ -13,6 +13,8 @@ async def main():
         for it in plan:
             src, num = it["src"].split("/"); num = int(num)
             at = datetime.datetime.fromisoformat(it["at"])
+            if at <= datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=10):
+                print("ПРОШЛОЕ ВРЕМЯ, ПРОПУСК", it["src"], it["at"], flush=True); continue
             try:
                 m = await c.get_messages(src, ids=num)
                 if not m: print("НЕТ ИСТОЧНИКА", it["src"]); continue
