@@ -2,7 +2,7 @@
 import os, asyncio
 from telethon import TelegramClient
 from telethon.sessions import StringSession
-IDS = [int(x) for x in os.environ.get("IDS", "283,237,242").split(",")]
+IDS = [int(x) for x in os.environ.get("IDS", "317,318").split(",")]
 async def main():
     async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
         ch = await c.get_entity("zvezda6_gta")
