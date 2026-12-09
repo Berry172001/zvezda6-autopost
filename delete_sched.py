@@ -3,7 +3,7 @@ import os, asyncio, datetime
 from telethon import TelegramClient
 from telethon.sessions import StringSession
 from telethon.tl.functions.messages import GetScheduledHistoryRequest, DeleteScheduledMessagesRequest
-BEFORE = datetime.datetime.fromisoformat(os.environ.get("BEFORE", "2026-12-13T21:00:00+00:00"))
+BEFORE = datetime.datetime.fromisoformat(os.environ.get("BEFORE", "2026-01-01T00:00:00+00:00"))
 async def main():
     async with TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"]) as c:
         ch = await c.get_entity("zvezda6_gta")
