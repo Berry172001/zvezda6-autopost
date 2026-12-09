@@ -1,0 +1,38 @@
+# 09.12: посты на 10.12 (8 шт.). Только новости 08–09.12, сверены со всеми постами канала и отложкой 14–15.12.
+from autopost import SIGN
+q = lambda p: "<blockquote>" + "\n".join(p) + "</blockquote>"
+P = lambda ru, rp, en, ep: f"{ru}\n\n{q(rp)}\n\n🇺🇸 {en}\n\n{q(ep)}\n\n{SIGN}"
+POSTS = [
+ ("gta6deluxe/2694", P("❗️ <b>Слух: GTA 6 для ПК могут анонсировать на The Game Awards</b>\n\nНа странице Rockstar North в SteamDB почти одновременно появились 42 тестовых приложения с одинаковым номером изменений. Инсайдеры считают, что это подготовка к анонсу ПК-версии. Официально Rockstar ничего не подтверждала.",
+   ["🔥 - Жду анонс", "🤔 - Опять пустые слухи"],
+   "❗️ <b>Rumor: GTA 6 for PC could be announced at The Game Awards</b>\n\n42 test apps showed up almost at the same time on Rockstar North's SteamDB page, all with the same changelist number. Insiders believe it's prep for a PC announcement. Rockstar hasn't confirmed anything.",
+   ["🔥 - Can't wait", "🤔 - Just another rumor"])),
+ ("GTA6_6/1165", P("⚙️ <b>Вышел новый патч для GTA 6 на PS5 и Xbox</b>\n\nЧто исправили:\n▫️ Джейсон и Лусия больше не потеют постоянно\n▫️ NPC больше не оживают после смерти\n▫️ Вылеты и сбои автосохранения\n▫️ Прорисовку машин, воды и травы\n▫️ Трюки снова засчитываются\n▫️ Розыск больше не дают, если рядом нет ни свидетелей, ни копов\n\nЗаодно закрыли вирусный баг на деньги с сумками и баг с гаражом в режиме от первого лица.",
+   ["👍 - Наконец-то", "😢 - Жаль баг на деньги"],
+   "⚙️ <b>New GTA 6 patch is out on PS5 and Xbox</b>\n\nWhat's fixed:\n▫️ Jason and Lucia are no longer sweaty all the time\n▫️ NPCs no longer come back to life after dying\n▫️ Crashes and autosave issues\n▫️ Level of detail for cars, water and grass\n▫️ Stunts are counted again\n▫️ No more wanted level when there are no witnesses or cops around\n\nThe viral money glitch with stash bags and the first-person garage glitch were patched too.",
+   ["👍 - Finally", "😢 - RIP money glitch"])),
+ ("viceloot/181", P("😮 <b>Актёр Кэла Хэмптона оказался героем старого мема</b>\n\nБобби Мойнихан, который подарил голос и внешность приятелю Джейсона, в 2010 году попал в вирусное видео: мужчина в ужасе разбивает монитор после скримера. Оказалось, это была постановка шоу Saturday Night Live. Спустя 16 лет комик стал персонажем GTA 6.",
+   ["😂 - Помню этот мем", "😮 - Не знал"],
+   "😮 <b>Cal Hampton's actor turns out to be the star of an old meme</b>\n\nBobby Moynihan, who gave Jason's buddy his voice and look, went viral back in 2010: a guy smashing his monitor in terror after a jump scare. It turned out to be a Saturday Night Live sketch. 16 years later, the comedian is a GTA 6 character.",
+   ["😂 - I remember that meme", "😮 - Didn't know that"])),
+ ("viceloot/184", P("😱 <b>Игроку не хватило 43 секунд до $166 000 в челлендже MrBeast</b>\n\nУчастник должен был честно заработать деньги в GTA 6 и выжить с шестью звёздами розыска. Его персонаж погиб почти у финиша. MrBeast всё равно подарил маме парня $25 000 на её кондитерскую и пообещал ему второй шанс.",
+   ["😭 - Так обидно", "🔥 - MrBeast красавчик"],
+   "😱 <b>A player fell 43 seconds short of $166,000 in a MrBeast challenge</b>\n\nThe contestant had to legally earn money in GTA 6 and survive with a six-star wanted level. His character died right before the finish. MrBeast still gave the guy's mom $25,000 for her bakery and promised him a second chance.",
+   ["😭 - So painful", "🔥 - MrBeast is a legend"])),
+ ("gta6deluxe/2710", P("🛫 <b>Как получить личный джет в GTA 6 бесплатно</b>\n\nПройдите задания Cellerica за Лусию (3-я глава):\n▫️ Помогите Энди доставить три посылки\n▫️ Переведите ей взнос $5 000 (вернётся)\n▫️ Сходите с ней в контору на знакомство\n▫️ Верните угнанный фургон основательнице\n▫️ Пройдите финальную миссию после звонка Бейли и Сесилии\n\nДжет будет всегда стоять у ангара на частной полосе в Бельвиле, рядом с домом Энди. Розыск за полёты не дают.",
+   ["✈️ - Уже лечу", "😎 - Возьму на заметку"],
+   "🛫 <b>How to get a private jet in GTA 6 for free</b>\n\nComplete Lucia's Cellerica quests (Chapter 3):\n▫️ Help Andy deliver three packages\n▫️ Send her the $5,000 fee (you'll get it back)\n▫️ Go with her to the office to meet the team\n▫️ Recover the stolen van for the founder\n▫️ Finish the final mission after Bailey and Cecilia call\n\nThe jet will always be parked by the hangar at the private airstrip in Belville, near Andy's house. Flying it won't get you a wanted level.",
+   ["✈️ - On my way", "😎 - Good to know"])),
+ ("gta6deluxe/2709", P("🕊 <b>Разработчик увековечил имя отца в GTA 6</b>\n\nОтец разработчика по фамилии Чхетри умер 1 марта 2022 года, когда тот работал над игрой. Теперь его имя есть на мемориале в GTA 6. Чхетри поблагодарил Rockstar: «Надеюсь, папа смотрит на меня с небес и гордится мной».",
+   ["❤️ - Очень трогательно", "🙏 - Светлая память"],
+   "🕊 <b>A developer immortalized his father's name in GTA 6</b>\n\nDeveloper Chhetri's father passed away on March 1, 2022, while he was working on the game. Now his name is on a memorial in GTA 6. Chhetri thanked Rockstar: \"I hope Dad is looking down from heaven, smiling and proud of me.\"",
+   ["❤️ - So touching", "🙏 - Rest in peace"])),
+ ("gta6deluxe/2706", P("⚡️ <b>В GTA 6 нашли баг на бессмертие</b>\n\n▫️ Приезжайте на любую гонку дронов\n▫️ Заплатите взнос $250 у фургона\n▫️ Подбегите к мужчине с планшетом и толкните его\n▫️ Вернитесь к фургону, откройте дверь и ждите, пока NPC подойдёт\n▫️ Когда он рядом, запускайте гонку\n\nПосле этого персонаж перестаёт получать урон. Rockstar может закрыть баг в следующем патче.",
+   ["😈 - Режим бога, го", "🤔 - Скоро пофиксят"],
+   "⚡️ <b>A god mode glitch was found in GTA 6</b>\n\n▫️ Go to any drone race\n▫️ Pay the $250 entry fee at the van\n▫️ Run up to the guy with the tablet and shove him\n▫️ Go back to the van, open the door and wait for the NPC to come over\n▫️ When he's close, start the race\n\nAfter that, your character stops taking damage. Rockstar may patch it in the next update.",
+   ["😈 - God mode, let's go", "🤔 - Patch incoming"])),
+ ("gta6deluxe/2696", P("🔫 <b>Все притоны для налётов в GTA 6 на картах</b>\n\nВ игре 40 притонов, их держат 8 банд и другие преступники. Один из них доступен только в Ultimate Edition. Сохраняйте, чтобы зачистить все территории.",
+   ["💾 - Сохранил", "🔥 - Уже все зачистил"],
+   "🔫 <b>Every stash house to raid in GTA 6, on maps</b>\n\nThere are 40 stash houses run by 8 gangs and other criminals. One of them is Ultimate Edition only. Save this to clear every territory.",
+   ["💾 - Saved", "🔥 - Already cleared them all"])),
+]
