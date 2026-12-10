@@ -1,0 +1,38 @@
+# 10.12: посты на 11.12 (8 шт.). Только новости 09-10.12, сверены со всеми постами канала и отложкой.
+from autopost import SIGN
+q = lambda p: "<blockquote>" + "\n".join(p) + "</blockquote>"
+P = lambda ru, rp, en, ep: f"{ru}\n\n{q(rp)}\n\n🇺🇸 {en}\n\n{q(ep)}\n\n{SIGN}"
+POSTS = [
+ ("mir_gta6/1156", P("📈 <b>GTA 6 продалась тиражом 60 млн копий за три недели</b>\n\nПо оценке Alinea Analytics, игра взяла эту отметку за 21 день после релиза. Для сравнения: GTA 5 понадобилось на это 869 дней. А у шестой части ещё впереди ПК-версия и GTA Online.",
+   ["🔥 - Легенда", "😮 - Вот это цифры"],
+   "📈 <b>GTA 6 sold 60 million copies in three weeks</b>\n\nAccording to Alinea Analytics, the game hit that mark just 21 days after launch. For comparison, GTA 5 took 869 days. And GTA 6 still has the PC version and GTA Online ahead.",
+   ["🔥 - Legendary", "😮 - Insane numbers"])),
+ ("GTA6_6/1171", P("🎮 <b>GTA 6 запустили на PS4, и автора забанили прямо в эфире</b>\n\nЭнтузиаст портировал игру на PS4 из слитого билда CyberLeek. Игра выдавала 15-20 FPS с кучей просадок, но работала. Прямо во время трансляции его аккаунт PSN заблокировали.",
+   ["😂 - Сам напросился", "😮 - А ведь работало"],
+   "🎮 <b>GTA 6 got running on PS4, and the creator got banned live on stream</b>\n\nA modder ported the game to PS4 from the leaked CyberLeek build. It ran at 15 to 20 FPS with lots of drops, but it worked. His PSN account was banned right in the middle of the stream.",
+   ["😂 - Saw that coming", "😮 - But it worked"])),
+ ("GTA6_6/1172", P("💻 <b>В консольной GTA 6 нашли настройки ПК-версии</b>\n\nИнструмент ps5-mvfg для взломанных PS5, который открывает генерацию кадров, показал скрытые пункты меню: выбор видеоадаптера, выбор устройства вывода, вертикальная синхронизация, асинхронные вычисления. Подсказка внизу прямо говорит, что это настройки для ПК-версии.",
+   ["🔥 - ПК уже близко", "🤔 - Это ещё ничего не значит"],
+   "💻 <b>PC settings found in the console version of GTA 6</b>\n\nThe ps5-mvfg tool for jailbroken PS5s, which unlocks frame generation, revealed hidden menu options: graphics adapter, output device, vertical sync, async compute. The hint at the bottom says outright that these settings are for the PC version.",
+   ["🔥 - PC is coming", "🤔 - Doesn't mean anything yet"])),
+ ("GTA6_6/1173", P("🌐 <b>GTA Online для шестой части: новые подробности от Kotaku</b>\n\n▫️ Режим в активной разработке, но к выпуску пока не готов\n▫️ Запуск стоит ждать не раньше лета 2027 года\n▫️ Rockstar не хочет повторить провальный старт онлайна GTA 5 в 2013 году\n▫️ Изначально бету онлайна планировали через полгода после релиза\n▫️ Карту делали с расчётом на онлайн, в ней ещё куча неиспользованных мест",
+   ["❤️ - Жду онлайн", "⚡️ - Мне и сюжета хватает"],
+   "🌐 <b>GTA 6 Online: new details from Kotaku</b>\n\n▫️ The mode is in active development but not ready to launch yet\n▫️ Don't expect it before summer 2027\n▫️ Rockstar doesn't want to repeat the rough GTA 5 Online launch of 2013\n▫️ The original plan was an Online beta six months after release\n▫️ The map was built with Online in mind, with lots of locations still unused",
+   ["❤️ - Can't wait for Online", "⚡️ - Story mode is enough"])),
+ ("gta6deluxe/2726", P("📱 <b>В телефон из GTA 6 поставили полноценную iOS</b>\n\nМоддер запустил на игровом смартфоне настоящую iOS 27: в нём можно поиграть в Subway Surfers и Temple Run, посмотреть YouTube и переписываться. Мод уже можно скачать.",
+   ["🤯 - Моддеры безумцы", "😂 - Телефон в телефоне"],
+   "📱 <b>Someone put a full iOS on the in-game phone in GTA 6</b>\n\nA modder got real iOS 27 running on the in-game smartphone: you can play Subway Surfers and Temple Run, watch YouTube and send messages. The mod is already available to download.",
+   ["🤯 - Modders are insane", "😂 - A phone inside a phone"])),
+ ("gta6deluxe/2721", P("🎬 <b>Travis Scott снимает клип с актрисой, сыгравшей Лусию</b>\n\nTravis Scott, Манни Л. Перес и съёмочную группу заметили на улицах Майами. Похоже, это клип на трек, который завирусился после финала первой главы GTA 6.",
+   ["🔥 - Жду клип", "🎧 - Трек и так в плейлисте"],
+   "🎬 <b>Travis Scott is shooting a music video with Lucia's actress</b>\n\nTravis Scott, Manni L. Perez and a film crew were spotted on the streets of Miami. It looks like a video for the track that went viral after the GTA 6 Chapter 1 finale.",
+   ["🔥 - Can't wait", "🎧 - Already on repeat"])),
+ ("gta6deluxe/2727", P("🚗 <b>Как пустить машину ехать без водителя</b>\n\nЗажми тормоз (L2) и газ (R2), затем дважды нажми треугольник, чтобы выйти. Машина сама поедет вперёд, туда, куда смотрела.",
+   ["😂 - Пойду пробовать", "🤯 - Не знал"],
+   "🚗 <b>How to make a car drive off with no driver</b>\n\nHold brake (L2) and gas (R2), then press triangle twice to get out. The car keeps driving forward in the direction it was facing.",
+   ["😂 - Gonna try it", "🤯 - Didn't know that"])),
+ ("gta6deluxe/2735", P("💞 <b>Как меняются сцены от отношений Джейсона и Лусии</b>\n\nИгрок наглядно сравнил одну и ту же сцену при разном уровне отношений героев. Похоже, таких моментов в игре немало, но это первое настолько наглядное сравнение.",
+   ["❤️ - Качаю отношения", "😮 - Не замечал разницы"],
+   "💞 <b>How scenes change with Jason and Lucia's relationship</b>\n\nA player compared the same scene at different relationship levels. There are probably plenty of moments like this in the game, but this is the first side-by-side comparison this clear.",
+   ["❤️ - Leveling it up", "😮 - Never noticed"])),
+]
