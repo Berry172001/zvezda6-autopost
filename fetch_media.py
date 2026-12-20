@@ -1,5 +1,5 @@
 # Скачать видео из постов в out/ (артефакт workflow). POSTS="канал/id,канал/id"
-import os, asyncio
+import os, asyncio, subprocess
 from telethon import TelegramClient
 from telethon.sessions import StringSession
 async def main():
@@ -11,6 +11,10 @@ async def main():
         if m and m.media:
             f = await m.download_media(file=f"out/{ch}_{i}")
             print("ok", p, f, flush=True)
+            if f and f.endswith(".mp4"):
+                o = f[:-4] + "_480.mp4"
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", f, "-vf", "scale=-2:480", "-c:v", "libx264", "-crf", "30", "-preset", "veryfast", "-c:a", "aac", "-b:a", "64k", o])
+                os.remove(f); print("сжато", o, os.path.getsize(o), flush=True)
         else: print("нет медиа", p)
     await c.disconnect()
 asyncio.run(main())
