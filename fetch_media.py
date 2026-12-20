@@ -1,0 +1,16 @@
+# Скачать видео из постов в out/ (артефакт workflow). POSTS="канал/id,канал/id"
+import os, asyncio
+from telethon import TelegramClient
+from telethon.sessions import StringSession
+async def main():
+    c = TelegramClient(StringSession(os.environ["TG_SESSION"]), int(os.environ["TG_API_ID"]), os.environ["TG_API_HASH"])
+    await c.start(); os.makedirs("out", exist_ok=True)
+    for p in os.environ["POSTS"].split(","):
+        ch, i = p.strip().split("/")
+        m = await c.get_messages(ch, ids=int(i))
+        if m and m.media:
+            f = await m.download_media(file=f"out/{ch}_{i}")
+            print("ok", p, f, flush=True)
+        else: print("нет медиа", p)
+    await c.disconnect()
+asyncio.run(main())
