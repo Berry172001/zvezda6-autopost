@@ -37,7 +37,9 @@ async def main():
                     print("ОК", it["at"][11:16], "опрос", flush=True); continue
                 text = fix(it["text"]) + SIG
                 files = []
-                if it.get("file"):
+                if it.get("files"):
+                    files = [os.path.join(HERE, "media", f) for f in it["files"]]
+                elif it.get("file"):
                     files = [os.path.join(HERE, "media", it["file"])]
                 elif it.get("src"):
                     src, num = it["src"].split("/"); num = int(num)
